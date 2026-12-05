@@ -20,7 +20,7 @@ def home(request):
         {"slug": "resistance", "name": "Resistance", "pages": 5, "desc": "IPOB"},
         {"slug": "europe", "name": "Europe", "pages": 5, "desc": "African diaspora"},
         {"slug": "arabs", "name": "Arabs", "pages": 5, "desc": "Arab-African"},
-        {"slug": "about", "name": "About", "pages": 5, "desc": "What Mkomigbo is"},
+        {"slug": "about", "name": "About", "pages": 5, "desc": "What Nkomigbo is"},
         {"slug": "people", "name": "People", "pages": 5, "desc": "Equiano to Adichie"},
         {"slug": "spirituality", "name": "Igbo Spirituality", "pages": 7, "desc": "EKE ORIE AFO NKWO - 4 Elements, Deities, Shrines, Cults, Secret Societies"},
         {"slug": "persons", "name": "Persons", "pages": 5, "desc": "Biographical"},

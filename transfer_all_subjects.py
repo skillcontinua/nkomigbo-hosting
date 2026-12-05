@@ -29,7 +29,7 @@ SUBJECTS_21_PLUS_NSIBIDI = [
     {"slug":"governance","name":"Igbo Governance","description":"Ochi ochichi - Umunna, Eze","icon":"⚖️","nav_order":19},
     {"slug":"language2","name":"Language2","description":"Second language data","icon":"📚","nav_order":20},
     {"slug":"esoteric","name":"Esoteric","description":"Esoteric knowledge","icon":"🔮","nav_order":21},
-    {"slug":"thesis","name":"MkomIgbo Thesis","description":"CH Fallacy Thesis PDF","icon":"🎓","nav_order":22},
+    {"slug":"thesis","name":"Nkomigbo Thesis","description":"CH Fallacy Thesis PDF","icon":"🎓","nav_order":22},
 ]
 
 def run():

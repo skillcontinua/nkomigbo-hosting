@@ -17,7 +17,7 @@ class Post(models.Model):
     subject_name = models.CharField(max_length=100, blank=True)
     is_hot_topic = models.BooleanField(default=False)
     is_monetized = models.BooleanField(default=True)
-    author = models.ForeignKey(User, on_delete=models.CASCADE)
+    author = models.ForeignKey(User, on_delete=models.CASCADE, related_name='community_posts')
     views = models.IntegerField(default=0)
     likes = models.IntegerField(default=0)
     revenue_usd = models.FloatField(default=0.0)
