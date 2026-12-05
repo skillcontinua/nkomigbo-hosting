@@ -65,3 +65,8 @@ SITE_NAME = "Nkomigbo"
 OLD_NAME = "Mkomigbo"
 SITE_TAGLINE = "Nko mi Igbo - Meditation on Igbo"
 STATICFILES_STORAGE = 'whitenoise.storage.CompressedManifestStaticFilesStorage'
+
+# Paystack Payment Configuration (set live keys in Render Environment Variables)
+PAYSTACK_PUBLIC_KEY = os.environ.get('PAYSTACK_PUBLIC_KEY', '')
+PAYSTACK_SECRET_KEY = os.environ.get('PAYSTACK_SECRET_KEY', '')
+AMUZHI_CERT_PRICE_NGN = int(os.environ.get('AMUZHI_CERT_PRICE_NGN', '2500'))

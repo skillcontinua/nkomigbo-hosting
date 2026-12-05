@@ -165,3 +165,108 @@ class AmuzhiTide(models.Model):
 
     class Meta:
         ordering = ['date']
+import uuid
+
+ELEMENT_MAP = {
+    'Eke': {'element': 'Fire (Ọkụ)', 'direction': 'East', 'archetype': 'Pioneer, Creator & Initiator'},
+    'Orie': {'element': 'Water (Mmiri)', 'direction': 'West', 'archetype': 'Trader, Harmonizer & Communicator'},
+    'Afo': {'element': 'Earth (Ala)', 'direction': 'North', 'archetype': 'Builder, Healer & Custodian'},
+    'Nkwo': {'element': 'Air (Ikuku)', 'direction': 'South', 'archetype': 'Seer, Philosopher & Strategist'},
+}
+
+DAY_NAME_MAP = {
+    'Eke': {'M': 'Nwaeke / Okeke', 'F': 'Mgbọeke / Adaeke', 'N': 'Nwaeke'},
+    'Orie': {'M': 'Okorie / Nwaorie', 'F': 'Mgbọrie / Adaorie', 'N': 'Nwaorie'},
+    'Afo': {'M': 'Okafọ / Nwaafọ', 'F': 'Mgbọafọ / Adaafọ', 'N': 'Nwaafọ'},
+    'Nkwo': {'M': 'Nwankwọ / Okonkwọ', 'F': 'Mgbọnkwọ / Adankwọ', 'N': 'Nwankwọ'},
+}
+
+def compute_amuzhi_birth_profile(birth_date, gender='N'):
+    """Compute exact Igbo Market Day, Elemental Affinity, Amuzhi Ọnwa, Igbo Year, and Moon Phase."""
+    ref = date(2024, 1, 3)  # Eke anchor (Dec 5, 2026 = Nkwo)
+    market_day = MARKET_CYCLE[(birth_date - ref).days % 4]
+    elem_info = ELEMENT_MAP[market_day]
+    day_names = DAY_NAME_MAP[market_day]
+    traditional_name = day_names.get(gender, day_names['N'])
+
+    # Determine which Amuzhi year contains birth_date (starts 3rd week Feb)
+    start_this_year = igbo_year_start_new_moon(birth_date.year)
+    if birth_date >= start_this_year:
+        amuzhi_greg_year = birth_date.year
+        year_start = start_this_year
+    else:
+        amuzhi_greg_year = birth_date.year - 1
+        year_start = igbo_year_start_new_moon(amuzhi_greg_year)
+
+    is_leap = is_gregorian_leap_year(amuzhi_greg_year)
+    day_offset = (birth_date - year_start).days
+    if day_offset < 0:
+        day_offset = 0
+
+    igbo_month_num = 13
+    igbo_day_num = 28
+    cursor = 0
+    for m_idx in range(1, 14):
+        m_len = days_in_igbo_month(m_idx, is_leap)
+        if cursor <= day_offset < cursor + m_len:
+            igbo_month_num = m_idx
+            igbo_day_num = (day_offset - cursor) + 1
+            break
+        cursor += m_len
+
+    m_meta = MONTH_REGISTRY[igbo_month_num]
+    moon = moon_phase_info(birth_date)
+    # Nri calendar year offset (+1009 alignment where 2026 CE = 1035 Igbo Nri era)
+    igbo_year = amuzhi_greg_year - 991
+
+    return {
+        'market_day': market_day,
+        'element': elem_info['element'],
+        'direction': elem_info['direction'],
+        'archetype': elem_info['archetype'],
+        'traditional_name': traditional_name,
+        'igbo_month_num': igbo_month_num,
+        'igbo_month_name': m_meta['name'],
+        'igbo_month_gloss': m_meta['gloss'],
+        'igbo_month_theme': m_meta['theme'],
+        'igbo_day_num': igbo_day_num,
+        'igbo_year': igbo_year,
+        'moon_symbol': moon['symbol'],
+        'moon_stage': moon['stage'],
+        'moon_illum': moon['illum'],
+        'weekday_gregorian': birth_date.strftime('%A'),
+    }
+
+
+class AmuzhiCertificate(models.Model):
+    GENDER_CHOICES = [('M', 'Male (Nwoke)'), ('F', 'Female (Nwanyị)'), ('N', 'Neutral / Unspecified')]
+    certificate_id = models.CharField(max_length=32, unique=True, db_index=True)
+    full_name = models.CharField(max_length=160)
+    gender = models.CharField(max_length=1, choices=GENDER_CHOICES, default='N')
+    birth_date = models.DateField()
+    email = models.EmailField()
+    market_day = models.CharField(max_length=16)
+    element = models.CharField(max_length=40)
+    traditional_name = models.CharField(max_length=80)
+    igbo_month_name = models.CharField(max_length=60)
+    igbo_day_num = models.IntegerField(default=1)
+    igbo_year = models.IntegerField(default=1035)
+    moon_stage = models.CharField(max_length=60)
+    moon_symbol = models.CharField(max_length=16, default='🌕')
+    paystack_reference = models.CharField(max_length=100, unique=True, db_index=True)
+    amount_ngn = models.IntegerField(default=2500)
+    is_paid = models.BooleanField(default=False)
+    created_at = models.DateTimeField(auto_now_add=True)
+
+    def save(self, *args, **kwargs):
+        if not self.certificate_id:
+            self.certificate_id = f"NK-AMZ-{date.today().year}-{uuid.uuid4().hex[:6].upper()}"
+        if not self.paystack_reference:
+            self.paystack_reference = f"NKAMZ_{uuid.uuid4().hex[:14].upper()}"
+        super().save(*args, **kwargs)
+
+    def __str__(self):
+        return f"{self.certificate_id} - {self.full_name} ({self.market_day})"
+
+    class Meta:
+        ordering = ['-created_at']

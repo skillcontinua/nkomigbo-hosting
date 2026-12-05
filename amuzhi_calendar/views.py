@@ -331,3 +331,128 @@ def market_calculator_view(request):
     return render(request, 'amuzhi_calendar/calculator.html', {'result': result})
 def quiz_view(request): return render(request, 'amuzhi_calendar/quiz.html', {'months': IGBO_MONTHS_AUTH})
 def festival_view(request): return render(request, 'amuzhi_calendar/festival.html', {'months': IGBO_MONTHS_AUTH})
+
+
+import json
+import urllib.request
+from django.conf import settings
+from django.http import JsonResponse
+from django.shortcuts import get_object_or_404, redirect
+from django.views.decorators.http import require_POST
+from .models import AmuzhiCertificate, compute_amuzhi_birth_profile, ELEMENT_MAP
+
+
+def certificate_generator_view(request):
+    preview = None
+    cert_order = None
+    error = None
+    form_data = {'full_name': '', 'birth_date': '', 'gender': 'N', 'email': ''}
+
+    if request.method == 'POST':
+        full_name = (request.POST.get('full_name') or '').strip()
+        birth_str = (request.POST.get('birth_date') or '').strip()
+        gender = (request.POST.get('gender') or 'N').strip()
+        email = (request.POST.get('email') or '').strip()
+        action = (request.POST.get('action') or 'preview').strip()
+        form_data = {'full_name': full_name, 'birth_date': birth_str, 'gender': gender, 'email': email}
+
+        if not full_name or not birth_str:
+            error = "Please enter your full name and birth date."
+        else:
+            try:
+                bdate = date.fromisoformat(birth_str)
+                preview = compute_amuzhi_birth_profile(bdate, gender=gender)
+
+                if action == 'checkout':
+                    if not email:
+                        error = "Please enter your email address to generate your verifiable certificate."
+                    else:
+                        price_ngn = getattr(settings, 'AMUZHI_CERT_PRICE_NGN', 2500)
+                        cert_order = AmuzhiCertificate.objects.create(
+                            full_name=full_name,
+                            gender=gender,
+                            birth_date=bdate,
+                            email=email,
+                            market_day=preview['market_day'],
+                            element=preview['element'],
+                            traditional_name=preview['traditional_name'],
+                            igbo_month_name=preview['igbo_month_name'],
+                            igbo_day_num=preview['igbo_day_num'],
+                            igbo_year=preview['igbo_year'],
+                            moon_stage=preview['moon_stage'],
+                            moon_symbol=preview['moon_symbol'],
+                            amount_ngn=price_ngn,
+                            is_paid=False,
+                        )
+            except ValueError:
+                error = "Please provide a valid calendar birth date."
+
+    lookup_id = (request.GET.get('verify_id') or '').strip().upper()
+    if lookup_id:
+        found = AmuzhiCertificate.objects.filter(certificate_id=lookup_id, is_paid=True).first()
+        if found:
+            return redirect('amuzhi_calendar:certificate_detail', cert_id=found.certificate_id)
+        error = f"No verified paid certificate found for serial '{lookup_id}'."
+
+    paystack_pk = getattr(settings, 'PAYSTACK_PUBLIC_KEY', '')
+    price_ngn = getattr(settings, 'AMUZHI_CERT_PRICE_NGN', 2500)
+    return render(request, 'amuzhi_calendar/certificate_generator.html', {
+        'preview': preview,
+        'cert_order': cert_order,
+        'error': error,
+        'form_data': form_data,
+        'paystack_public_key': paystack_pk,
+        'price_ngn': price_ngn,
+        'price_kobo': price_ngn * 100,
+    })
+
+
+@require_POST
+def certificate_verify_payment_view(request):
+    try:
+        payload = json.loads(request.body.decode('utf-8'))
+    except Exception:
+        payload = request.POST
+
+    reference = (payload.get('reference') or '').strip()
+    if not reference:
+        return JsonResponse({'ok': False, 'error': 'Missing payment reference.'}, status=400)
+
+    cert = get_object_or_404(AmuzhiCertificate, paystack_reference=reference)
+    secret_key = getattr(settings, 'PAYSTACK_SECRET_KEY', '')
+
+    if secret_key:
+        req = urllib.request.Request(
+            f"https://api.paystack.co/transaction/verify/{reference}",
+            headers={"Authorization": f"Bearer {secret_key}", "User-Agent": "Nkomigbo/1.0"},
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=12) as resp:
+                data = json.loads(resp.read().decode('utf-8'))
+            if data.get('status') and data.get('data', {}).get('status') == 'success':
+                cert.is_paid = True
+                cert.save(update_fields=['is_paid'])
+                return JsonResponse({
+                    'ok': True,
+                    'redirect_url': f"/amuzhi/certificate/{cert.certificate_id}/"
+                })
+            return JsonResponse({'ok': False, 'error': 'Paystack transaction not confirmed as success.'}, status=400)
+        except Exception as exc:
+            return JsonResponse({'ok': False, 'error': f'Verification error: {exc}'}, status=502)
+    else:
+        # Preview/Demo unlock mode when PAYSTACK_SECRET_KEY is not yet configured in environment
+        cert.is_paid = True
+        cert.save(update_fields=['is_paid'])
+        return JsonResponse({
+            'ok': True,
+            'redirect_url': f"/amuzhi/certificate/{cert.certificate_id}/"
+        })
+
+
+def certificate_detail_view(request, cert_id):
+    cert = get_object_or_404(AmuzhiCertificate, certificate_id=cert_id.upper(), is_paid=True)
+    elem_meta = ELEMENT_MAP.get(cert.market_day, ELEMENT_MAP['Eke'])
+    return render(request, 'amuzhi_calendar/certificate_detail.html', {
+        'cert': cert,
+        'elem_meta': elem_meta,
+    })

@@ -1,0 +1,88 @@
+{% extends "core/base.html" %}
+{% block content %}
+<style>
+  @media print {
+    nav, footer, .no-print { display: none !important; }
+    body { background: #fff !important; }
+    .cert-sheet { box-shadow: none !important; margin: 0 !important; border: 8px double #0a4a3a !important; }
+  }
+  .cert-page { max-width: 920px; margin: 28px auto 60px auto; padding: 0 4%; font-family: Georgia, 'Times New Roman', serif; }
+  .actions-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; font-family: 'Segoe UI', system-ui, sans-serif; }
+  .cert-sheet {
+    background: radial-gradient(circle at center, #ffffff 65%, #fbf8ee 100%);
+    border: 10px double #0a4a3a;
+    outline: 3px solid #d4a017;
+    outline-offset: -18px;
+    border-radius: 12px;
+    padding: 54px 48px;
+    text-align: center;
+    box-shadow: 0 20px 50px rgba(10,74,58,0.14);
+    color: #1e293b;
+  }
+  .crest { font-size: 2.4rem; margin-bottom: 6px; }
+  .org { font-size: 0.9rem; letter-spacing: 0.22em; text-transform: uppercase; color: #0a4a3a; font-weight: 700; }
+  .cert-title { font-size: 2.2rem; color: #0a4a3a; margin: 10px 0 6px 0; font-weight: 800; }
+  .cert-sub { font-size: 1rem; color: #8c6200; font-style: italic; margin-bottom: 26px; }
+  .recipient { font-size: 2.35rem; font-weight: 800; color: #0f172a; border-bottom: 2px solid #d4a017; display: inline-block; padding: 0 28px 6px 28px; margin: 8px 0 18px 0; }
+  .pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 26px 0; text-align: center; }
+  @media (max-width: 720px) { .pillars { grid-template-columns: 1fr; } }
+  .pillar { background: rgba(10,74,58,0.04); border: 1px solid rgba(10,74,58,0.18); border-radius: 10px; padding: 14px 10px; }
+  .pillar small { display: block; text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.72rem; color: #526071; font-family: 'Segoe UI', sans-serif; }
+  .pillar strong { display: block; font-size: 1.25rem; color: #0a4a3a; margin-top: 4px; }
+  .seal-row { display: flex; justify-content: space-between; align-items: flex-end; margin-top: 34px; padding-top: 18px; border-top: 1px solid #cbd5e1; font-family: 'Segoe UI', sans-serif; font-size: 0.82rem; color: #475569; }
+</style>
+
+<div class="cert-page">
+  <div class="actions-bar no-print">
+    <a href="{% url 'amuzhi_calendar:certificate' %}" style="color:#0a4a3a;font-weight:700;text-decoration:none">← Generate Another Certificate</a>
+    <button onclick="window.print()" style="background:#0a4a3a;color:#fff;border:none;padding:10px 22px;border-radius:999px;font-weight:800;cursor:pointer">
+      🖨️ Print / Save Official PDF
+    </button>
+  </div>
+
+  <div class="cert-sheet">
+    <div class="crest">🕯️🌿</div>
+    <div class="org">Nkomigbo • Amuzhi Lunar &amp; Odinala Archive</div>
+    <h1 class="cert-title">Certificate of Igbo Birth Reckoning</h1>
+    <div class="cert-sub">Authenticated by the 13-Ọnwa Amuzhi Calendar &amp; Four-Day Izu Cycle</div>
+
+    <p style="font-size:1.05rem;margin:0">This certifies that</p>
+    <div class="recipient">{{ cert.full_name }}</div>
+    <p style="font-size:1rem;line-height:1.65;max-width:650px;margin:0 auto">
+      Born on <b>{{ cert.birth_date|date:"F j, Y" }}</b>, entered the world on the sacred market day of
+      <b>{{ cert.market_day }}</b> ({{ cert.element }}), bearing the traditional Igbo day-name
+      <b>{{ cert.traditional_name }}</b> in <b>{{ cert.igbo_month_name }} (Day {{ cert.igbo_day_num }}), Afọ {{ cert.igbo_year }}</b>.
+    </p>
+
+    <div class="pillars">
+      <div class="pillar">
+        <small>Market Day &amp; Element</small>
+        <strong>{{ cert.market_day }} — {{ cert.element }}</strong>
+      </div>
+      <div class="pillar">
+        <small>Amuzhi Lunar Date</small>
+        <strong>{{ cert.igbo_month_name }}, Day {{ cert.igbo_day_num }}</strong>
+      </div>
+      <div class="pillar">
+        <small>Lunar Phase at Birth</small>
+        <strong>{{ cert.moon_symbol }} {{ cert.moon_stage }}</strong>
+      </div>
+    </div>
+
+    <p style="font-size:0.94rem;color:#475569;font-style:italic;max-width:620px;margin:0 auto">
+      “{{ elem_meta.archetype }} — Cardinal Direction: {{ elem_meta.direction }}.”
+    </p>
+
+    <div class="seal-row">
+      <div style="text-align:left">
+        <div><b>Certificate Serial:</b> {{ cert.certificate_id }}</div>
+        <div><b>Status:</b> Verified &amp; Recorded ({{ cert.created_at|date:"Y-m-d" }})</div>
+      </div>
+      <div style="text-align:right">
+        <div style="font-weight:800;color:#0a4a3a">NKOMIGBO ARCHIVE (ABA)</div>
+        <div>Verify at: nkomigbo-hosting.onrender.com/amuzhi/certificate/</div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

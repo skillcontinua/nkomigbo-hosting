@@ -1,0 +1,183 @@
+{% extends "core/base.html" %}
+{% block content %}
+<style>
+  .cert-wrap { max-width: 980px; margin: 28px auto 60px auto; padding: 0 5%; font-family: 'Segoe UI', system-ui, sans-serif; }
+  .cert-hero {
+    background: linear-gradient(135deg, #07362a 0%, #0a4a3a 60%, #1b5e20 100%);
+    color: #fff; border-radius: 22px; padding: 36px 32px; margin-bottom: 26px;
+    box-shadow: 0 16px 36px rgba(10,74,58,0.16);
+  }
+  .cert-hero h1 { margin: 0 0 8px 0; font-size: 2rem; font-weight: 900; }
+  .cert-hero p { margin: 0; color: rgba(255,255,255,0.9); line-height: 1.6; max-width: 720px; }
+  .cert-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 24px; }
+  @media (max-width: 860px) { .cert-grid { grid-template-columns: 1fr; } }
+  .panel { background: #fff; border: 1px solid #e2e8f0; border-radius: 18px; padding: 26px; box-shadow: 0 6px 22px rgba(15,23,42,0.04); }
+  .panel h2 { margin: 0 0 14px 0; color: #0a4a3a; font-size: 1.25rem; }
+  .field { margin-bottom: 14px; }
+  .field label { display: block; font-size: 0.85rem; font-weight: 700; color: #334155; margin-bottom: 5px; }
+  .field input, .field select {
+    width: 100%; padding: 11px 13px; border: 1.5px solid #cbd5e1; border-radius: 10px;
+    font-size: 0.96rem; box-sizing: border-box;
+  }
+  .btn-primary {
+    background: #0a4a3a; color: #fff; border: none; padding: 12px 20px; border-radius: 999px;
+    font-weight: 800; font-size: 0.95rem; cursor: pointer; width: 100%; margin-top: 6px;
+  }
+  .btn-gold {
+    background: linear-gradient(135deg, #facc15, #eab308); color: #0a2e24; border: none;
+    padding: 13px 22px; border-radius: 999px; font-weight: 900; font-size: 0.98rem;
+    cursor: pointer; width: 100%; margin-top: 12px; box-shadow: 0 8px 20px rgba(234,179,8,0.35);
+  }
+  .stat-row { display: flex; justify-content: space-between; padding: 9px 0; border-bottom: 1px dashed #e2e8f0; font-size: 0.93rem; }
+  .stat-row b { color: #0a4a3a; }
+  .err-box { background: #fef2f2; border: 1px solid #fecaca; color: #991b1b; padding: 12px 14px; border-radius: 10px; margin-bottom: 16px; font-size: 0.9rem; }
+</style>
+
+<div class="cert-wrap">
+  <div class="cert-hero">
+    <div style="font-size:0.8rem;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;color:#fde047;margin-bottom:6px;">Amuzhi Calendar • Official Heritage Record</div>
+    <h1>🎓 Amuzhi Birth Market-Day &amp; Ọnwa Certificate</h1>
+    <p>Discover the exact Igbo market day (<b>Eke, Orie, Afo, Nkwo</b>), elemental force, 13-Ọnwa lunar month, traditional Igbo day-name, and moon phase of your birth—and unlock a verifiable, print-ready Nkomigbo Heritage Certificate.</p>
+  </div>
+
+  {% if error %}
+  <div class="err-box">{{ error }}</div>
+  {% endif %}
+
+  <div class="cert-grid">
+    <div class="panel">
+      <h2>1. Enter Birth Details</h2>
+      <form method="post">
+        {% csrf_token %}
+        <div class="field">
+          <label>Full Name (as it should appear on Certificate)</label>
+          <input type="text" name="full_name" value="{{ form_data.full_name }}" placeholder="e.g. Chinedu Okafor" required>
+        </div>
+        <div class="field">
+          <label>Date of Birth (Gregorian)</label>
+          <input type="date" name="birth_date" value="{{ form_data.birth_date }}" required>
+        </div>
+        <div class="field">
+          <label>Traditional Day-Name Prefix</label>
+          <select name="gender">
+            <option value="N" {% if form_data.gender == 'N' %}selected{% endif %}>Neutral (Nwaeke / Nwaorie / Nwaafọ / Nwankwọ)</option>
+            <option value="M" {% if form_data.gender == 'M' %}selected{% endif %}>Male (Okeke / Okorie / Okafọ / Okonkwọ)</option>
+            <option value="F" {% if form_data.gender == 'F' %}selected{% endif %}>Female (Mgbọeke / Mgbọrie / Mgbọafọ / Mgbọnkwọ)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Email Address (for receipt &amp; verification record)</label>
+          <input type="email" name="email" value="{{ form_data.email }}" placeholder="you@example.com">
+        </div>
+        <button type="submit" name="action" value="preview" class="btn-primary">Preview My Igbo Birth Profile</button>
+        {% if preview %}
+        <button type="submit" name="action" value="checkout" class="btn-gold">
+          Unlock Verifiable Certificate — ₦{{ price_ngn }}
+        </button>
+        {% endif %}
+      </form>
+
+      <hr style="margin:24px 0;border:none;border-top:1px solid #e2e8f0">
+      <form method="get">
+        <label style="display:block;font-size:0.84rem;font-weight:700;color:#475569;margin-bottom:6px;">Verify an Existing Certificate Serial</label>
+        <div style="display:flex;gap:8px">
+          <input type="text" name="verify_id" placeholder="NK-AMZ-2026-XXXXXX" style="flex:1;padding:9px 12px;border:1.5px solid #cbd5e1;border-radius:10px;font-size:0.9rem">
+          <button type="submit" style="background:#1e293b;color:#fff;border:none;padding:9px 16px;border-radius:10px;font-weight:700;cursor:pointer">Verify</button>
+        </div>
+      </form>
+    </div>
+
+    <div class="panel" style="background:#fcfdfb">
+      <h2>2. Live Amuzhi Birth Preview</h2>
+      {% if preview %}
+        <div style="background:#0a4a3a;color:#fff;padding:18px;border-radius:14px;text-align:center;margin-bottom:16px">
+          <div style="font-size:0.78rem;text-transform:uppercase;letter-spacing:0.08em;color:#fde047">Birth Market Day</div>
+          <div style="font-size:2.1rem;font-weight:900;margin:2px 0">{{ preview.market_day }}</div>
+          <div style="font-size:0.9rem;color:rgba(255,255,255,0.9)">{{ preview.element }} • {{ preview.direction }}</div>
+        </div>
+        <div class="stat-row"><span>Traditional Igbo Day-Name</span><b>{{ preview.traditional_name }}</b></div>
+        <div class="stat-row"><span>Amuzhi Lunar Month</span><b>{{ preview.igbo_month_name }} (Day {{ preview.igbo_day_num }})</b></div>
+        <div class="stat-row"><span>Ọnwa Meaning &amp; Theme</span><b>{{ preview.igbo_month_gloss }} — {{ preview.igbo_month_theme }}</b></div>
+        <div class="stat-row"><span>Igbo Nri Calendar Year</span><b>Afọ {{ preview.igbo_year }}</b></div>
+        <div class="stat-row"><span>Lunar Phase at Birth</span><b>{{ preview.moon_symbol }} {{ preview.moon_stage }} ({{ preview.moon_illum }}%)</b></div>
+        <div class="stat-row" style="border-bottom:none"><span>Elemental Archetype</span><b>{{ preview.archetype }}</b></div>
+
+        {% if cert_order %}
+        <div style="margin-top:18px;padding:14px;background:#fffbeb;border:1.5px solid #facc15;border-radius:12px;text-align:center">
+          <div style="font-size:0.86rem;font-weight:700;color:#78350f;margin-bottom:8px">
+            Order Ready: <code>{{ cert_order.certificate_id }}</code>
+          </div>
+          <button type="button" id="paystackBtn" class="btn-gold" style="margin-top:0">
+            Complete Payment (₦{{ price_ngn }}) →
+          </button>
+        </div>
+        {% endif %}
+      {% else %}
+        <p style="color:#64748b;line-height:1.65;font-size:0.95rem">
+          Enter your name and birth date on the left to calculate your exact indigenous birth coordinates across the <b>13-Ọnwa Amuzhi Calendar</b> and the <b>4-day Izu market cycle</b>.
+        </p>
+        <div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:16px;margin-top:16px;font-size:0.88rem;color:#334155">
+          <b>What your Official Certificate includes:</b>
+          <ul style="margin:8px 0 0 18px;line-height:1.6">
+            <li>Unique verifiable serial number (<code>NK-AMZ-...</code>)</li>
+            <li>Exact Igbo Market Day &amp; Elemental Affinity</li>
+            <li>Traditional Igbo Day-Name &amp; Amuzhi Ọnwa</li>
+            <li>High-resolution print / PDF-ready layout</li>
+          </ul>
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</div>
+
+{% if cert_order %}
+<script src="https://js.paystack.co/v1/inline.js"></script>
+<script>
+(function() {
+  const btn = document.getElementById('paystackBtn');
+  if (!btn) return;
+  const pubKey = "{{ paystack_public_key }}";
+  const ref = "{{ cert_order.paystack_reference }}";
+  const email = "{{ cert_order.email }}";
+  const amountKobo = {{ price_kobo }};
+
+  function confirmOnServer(txRef) {
+    fetch("{% url 'amuzhi_calendar:certificate_verify_payment' %}", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        "X-CSRFToken": "{{ csrf_token }}"
+      },
+      body: JSON.stringify({ reference: txRef })
+    })
+    .then(r => r.json())
+    .then(data => {
+      if (data.ok && data.redirect_url) {
+        window.location.href = data.redirect_url;
+      } else {
+        alert(data.error || "Could not verify payment.");
+      }
+    });
+  }
+
+  btn.addEventListener('click', function() {
+    if (pubKey && window.PaystackPop) {
+      const handler = PaystackPop.setup({
+        key: pubKey,
+        email: email,
+        amount: amountKobo,
+        currency: 'NGN',
+        ref: ref,
+        callback: function(response) {
+          confirmOnServer(response.reference || ref);
+        }
+      });
+      handler.openIframe();
+    } else {
+      confirmOnServer(ref);
+    }
+  });
+})();
+</script>
+{% endif %}
+{% endblock %}
