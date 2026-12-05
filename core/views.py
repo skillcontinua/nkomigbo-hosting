@@ -2,38 +2,75 @@ from django.shortcuts import render, redirect
 from django.contrib import messages
 from .models import SiteObservation
 
-SUBJECTS_22 = [
-    # Group 1: Heritage, Society & People
-    {"slug": "history", "name": "History", "pages": 6, "desc": "Timelines, migrations, kingdoms"},
-    {"slug": "slavery", "name": "Slavery", "pages": 5, "desc": "Atlantic trade, osu"},
-    {"slug": "culture", "name": "Culture", "pages": 5, "desc": "Arts, customs, festivals"},
-    {"slug": "people", "name": "People", "pages": 5, "desc": "Equiano to Adichie"},
-    {"slug": "tradition", "name": "Tradition", "pages": 5, "desc": "Igbo institutions"},
-    {"slug": "persons", "name": "Persons", "pages": 5, "desc": "Biographical"},
-    {"slug": "struggles", "name": "Struggles", "pages": 5, "desc": "Five centuries"},
-    # Group 2: Language & Scripts
-    {"slug": "language1", "name": "Language Evolution", "pages": 5, "desc": "Evolution, scripts, 43-letter orthography, counting"},
-    {"slug": "lang2", "name": "Contemporary Igbo", "pages": 5, "desc": "Present-day grammar, speech, modern usage"},
-    # Group 3: Cosmology, Faith & Spirituality
-    {"slug": "belief", "name": "Belief", "pages": 5, "desc": "Chukwu, Chi, cosmology, worldview"},
-    {"slug": "religion", "name": "Religion", "pages": 15, "desc": "Thesis level"},
-    {"slug": "esoterism", "name": "Esoterism", "pages": 7, "desc": "Western, Eastern, African"},
-    {"slug": "odinala", "name": "Odinala", "pages": 7, "desc": "EKE ORIE AFO NKWO - 4 Elements, Deities, Shrines, Cults"},
-    # Group 4: Sovereignty, Conflict & Geopolitics
-    {"slug": "pogrom", "name": "Pogrom", "pages": 5, "desc": "1966 massacres"},
-    {"slug": "resistance", "name": "Resistance", "pages": 5, "desc": "IPOB"},
-    {"slug": "biafra", "name": "Biafra", "pages": 5, "desc": "War, causes, famine"},
-    {"slug": "nigeria", "name": "Nigeria", "pages": 5, "desc": "Politics, oil"},
-    {"slug": "africa", "name": "Africa", "pages": 5, "desc": "Pre-colonial"},
-    # Group 5: Diaspora & Platform
-    {"slug": "uk", "name": "UK", "pages": 5, "desc": "Diaspora in Britain"},
-    {"slug": "europe", "name": "Europe", "pages": 5, "desc": "African diaspora"},
-    {"slug": "arabs", "name": "Arabs", "pages": 5, "desc": "Arab-African"},
-    {"slug": "about", "name": "About", "pages": 5, "desc": "What Nkomigbo is"},
+SUBJECT_GROUPS = [
+    {
+        "title": "I. Heritage, Society & People",
+        "subtitle": "Foundational history, institutions, cultural life, and key figures across centuries",
+        "accent": "#0a4a3a",
+        "badge_bg": "#e8f5e9",
+        "subjects": [
+            {"slug": "history", "name": "History", "icon": "🏛️", "pages": 6, "desc": "Timelines, migrations, and ancient kingdoms"},
+            {"slug": "slavery", "name": "Slavery", "icon": "⛓️", "pages": 5, "desc": "Transatlantic trade, Aro networks, and Osu"},
+            {"slug": "culture", "name": "Culture", "icon": "🎭", "pages": 5, "desc": "Arts, masquerades, customs, and festivals"},
+            {"slug": "people", "name": "People", "icon": "👥", "pages": 5, "desc": "Collective identity from Equiano to Adichie"},
+            {"slug": "tradition", "name": "Tradition", "icon": "🪘", "pages": 5, "desc": "Ozo titles, age grades, and village governance"},
+            {"slug": "persons", "name": "Persons", "icon": "📜", "pages": 5, "desc": "Biographical profiles of pioneers and thinkers"},
+            {"slug": "struggles", "name": "Struggles", "icon": "🛡️", "pages": 5, "desc": "Five centuries of resilience and self-determination"},
+        ],
+    },
+    {
+        "title": "II. Language & Orthography",
+        "subtitle": "The 43-letter thesis, indigenous scripts, counting systems, and living Igbo usage",
+        "accent": "#8c6200",
+        "badge_bg": "#fff8e1",
+        "subjects": [
+            {"slug": "language1", "name": "Language Evolution", "icon": "✍️", "pages": 5, "desc": "Scripts (Nsibidi, Ndebe), 43-letter law, and counting"},
+            {"slug": "lang2", "name": "Contemporary Igbo", "icon": "🗣️", "pages": 5, "desc": "Present-day grammar, speech, and modern usage"},
+        ],
+    },
+    {
+        "title": "III. Cosmology, Faith & Odinala",
+        "subtitle": "Sacred worldview, comparative religion, esoteric traditions, and the four elements",
+        "accent": "#5b2c6f",
+        "badge_bg": "#f5eef8",
+        "subjects": [
+            {"slug": "belief", "name": "Belief", "icon": "✨", "pages": 5, "desc": "Chukwu, personal Chi, destiny, and worldview"},
+            {"slug": "religion", "name": "Religion", "icon": "🕯️", "pages": 15, "desc": "Thesis-level comparative theology and sacred texts"},
+            {"slug": "esoterism", "name": "Esoterism", "icon": "🔮", "pages": 7, "desc": "Western, Eastern, and African mystical traditions"},
+            {"slug": "odinala", "name": "Odinala", "icon": "🌿", "pages": 7, "desc": "Eke (Fire), Orie (Water), Afo (Earth), Nkwo (Air)"},
+        ],
+    },
+    {
+        "title": "IV. Sovereignty, Conflict & Geopolitics",
+        "subtitle": "Modern political history, resistance movements, Biafra, Nigeria, and Pan-African context",
+        "accent": "#922b21",
+        "badge_bg": "#fdedec",
+        "subjects": [
+            {"slug": "pogrom", "name": "Pogrom", "icon": "🕯️", "pages": 5, "desc": "1966 massacres and forced displacement"},
+            {"slug": "resistance", "name": "Resistance", "icon": "✊", "pages": 5, "desc": "Self-determination movements and civic advocacy"},
+            {"slug": "biafra", "name": "Biafra", "icon": "🌅", "pages": 5, "desc": "1967–1970 war, blockade, and survival"},
+            {"slug": "nigeria", "name": "Nigeria", "icon": "🗺️", "pages": 5, "desc": "Federal politics, economy, and structural questions"},
+            {"slug": "africa", "name": "Africa", "icon": "🌍", "pages": 5, "desc": "Pre-colonial civilizations and continental links"},
+        ],
+    },
+    {
+        "title": "V. Global Diaspora & Platform",
+        "subtitle": "Igbo and African presence abroad, historical encounters, and the Nkomigbo mission",
+        "accent": "#1b4f72",
+        "badge_bg": "#ebf5fb",
+        "subjects": [
+            {"slug": "uk", "name": "UK", "icon": "🇬🇧", "pages": 5, "desc": "Igbo heritage, scholarship, and diaspora in Britain"},
+            {"slug": "europe", "name": "Europe", "icon": "🇪🇺", "pages": 5, "desc": "Continental diaspora communities and archives"},
+            {"slug": "arabs", "name": "Arabs", "icon": "🧭", "pages": 5, "desc": "Trans-Saharan trade and Arab-African encounters"},
+            {"slug": "about", "name": "About", "icon": "📖", "pages": 5, "desc": "What Nkomigbo is, methodology, and open invitation"},
+        ],
+    },
 ]
 
+SUBJECTS_22 = [subj for grp in SUBJECT_GROUPS for subj in grp["subjects"]]
+
 def home(request):
-    return render(request, 'core/home.html', {'subjects': SUBJECTS_22})
+    return render(request, 'core/home.html', {'subjects': SUBJECTS_22, 'subject_groups': SUBJECT_GROUPS})
 
 def add_observation(request):
     if request.method == 'POST':
@@ -47,4 +84,4 @@ def add_observation(request):
     return redirect(request.POST.get('page', '/') or '/')
 
 def landing(request):
-    return render(request, 'core/landing.html', {'subjects': SUBJECTS_22})
+    return render(request, 'core/landing.html', {'subjects': SUBJECTS_22, 'subject_groups': SUBJECT_GROUPS})
