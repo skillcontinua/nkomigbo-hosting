@@ -82,9 +82,12 @@ def fulfill_paystack_reference(reference):
 
 
 @csrf_exempt
-@require_POST
 def paystack_webhook_view(request):
-    """Verify HMAC-SHA512 signature from Paystack and fulfill order server-side."""
+    """Verify HMAC-SHA512 signature from Paystack (POST) or return endpoint status (GET)."""
+    if request.method == "GET":
+        return JsonResponse({"status": "ready", "endpoint": "Nkomigbo Paystack Webhook"})
+    if request.method != "POST":
+        return HttpResponse("Method not allowed", status=405)
     secret_key = getattr(settings, "PAYSTACK_SECRET_KEY", "")
     raw_body = request.body
 
