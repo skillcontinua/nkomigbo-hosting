@@ -15,6 +15,7 @@ urlpatterns = [
     path('accounts/', include('django.contrib.auth.urls')),
     path('community/', include('community.urls')),
     path('sitemap.xml', views_sitemap.custom_sitemap, name='sitemap_xml'),
+    path('robots.txt', views_sitemap.robots_txt, name='robots_txt'),
     path('observation/add/', core_views.add_observation, name='observation_add'),
     path('subjects/', include('subjects.urls')),
     path('blog/', include('blog.urls')),
