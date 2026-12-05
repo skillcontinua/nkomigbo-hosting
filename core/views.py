@@ -69,8 +69,29 @@ SUBJECT_GROUPS = [
 
 SUBJECTS_22 = [subj for grp in SUBJECT_GROUPS for subj in grp["subjects"]]
 
+def _hydrate_groups():
+    try:
+        from subjects.models import Subject
+        counts = dict(Subject.objects.filter(is_public=True).values_list('slug', 'page_count'))
+    except Exception:
+        counts = {}
+    hydrated = []
+    for grp in SUBJECT_GROUPS:
+        g_copy = dict(grp)
+        s_list = []
+        for s in grp["subjects"]:
+            s_copy = dict(s)
+            if counts.get(s["slug"]):
+                s_copy["pages"] = counts[s["slug"]]
+            s_list.append(s_copy)
+        g_copy["subjects"] = s_list
+        hydrated.append(g_copy)
+    return hydrated
+
 def home(request):
-    return render(request, 'core/home.html', {'subjects': SUBJECTS_22, 'subject_groups': SUBJECT_GROUPS})
+    groups = _hydrate_groups()
+    flat = [s for g in groups for s in g["subjects"]]
+    return render(request, 'core/home.html', {'subjects': flat, 'subject_groups': groups})
 
 def add_observation(request):
     if request.method == 'POST':
@@ -84,4 +105,6 @@ def add_observation(request):
     return redirect(request.POST.get('page', '/') or '/')
 
 def landing(request):
-    return render(request, 'core/landing.html', {'subjects': SUBJECTS_22, 'subject_groups': SUBJECT_GROUPS})
+    groups = _hydrate_groups()
+    flat = [s for g in groups for s in g['subjects']]
+    return render(request, 'core/landing.html', {'subjects': flat, 'subject_groups': groups})
