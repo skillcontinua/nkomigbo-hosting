@@ -257,6 +257,262 @@ ENRICHED_PAGES = {
 <p>Merchants tracked debts with knotted cords, chalk tally strokes (<em>nzu</em>), and cowrie bundles. Modern decimal adaptations (<em>Narị</em> = 100, <em>Puku</em> = 1,000, <em>Nde</em> = 1,000,000) standardized Igbo arithmetic for contemporary banking and education while preserving <em>Ogu</em> in proverb and ritual speech.</p>""",
         },
     ],
+"belief": [
+        {
+            "slug": "chukwu-chi-and-igbo-metaphysics",
+            "title": "Chukwu, Chi, and Igbo Metaphysics of Personhood",
+            "subtitle": "Supreme Creator (Chineke), personal divine spark (Chi), and destiny (Akaraka)",
+            "order": 1,
+            "sources": "Achebe, C. (1975), 'Chi in Igbo Cosmology' in Morning Yet on Creation Day; Metuh, E. I. (1981).",
+            "content": """<h2>1. Chukwu and Chineke</h2>
+<p>In Igbo cosmology, <b>Chukwu</b> (<em>Chi-Ukwu</em>, the Great Spirit) or <b>Chineke</b> (<em>Chi na-eke</em>, the Creator Spirit) is the ultimate source of existence, order, and moral law (<em>Omenala</em>).</p>
+<h2>2. Personal Chi and Co-Creation</h2>
+<p>Every human being enters the world accompanied by a personal <b>Chi</b>—an individualized divine spark and spiritual guardian. Igbo philosophy teaches neither fatalism nor isolated individualism: <em>Onye kwe, Chi ya ekwe</em> ("When a person affirms with resolve, their Chi affirms with them").</p>""",
+        },
+        {
+            "slug": "ilo-uwa-reincarnation-and-ancestral-continuity",
+            "title": "Ịlọ Ụwa: Cyclical Return, Ancestral Lineage, and Ethical Accountability",
+            "subtitle": "How Ndị Ichịe (ancestors) bridge the visible world (Ụwa) and spirit realm (Ala Mmụọ)",
+            "order": 2,
+            "sources": "Onyewuenyi, I. C. (1996), African Belief in Reincarnation: A Philosophical Reappraisal.",
+            "content": """<h2>1. Continuity Between Living and Ancestors</h2>
+<p>Death in Igbo thought is a transition rather than extinction. Elders who lived upright lives and received full burial rites join <b>Ndị Ichịe</b> (the honored ancestors), continuing to watch over their <em>Umunna</em>.</p>
+<h2>2. Ịlọ Ụwa (Return to the World)</h2>
+<p>Through <em>Ịlọ Ụwa</em>, ancestral traits, character strengths, and unresolved life missions reappear within descendants—often identified through naming ceremonies (<em>Ịgụ Aha</em>) and divination (<em>Afa</em>).</p>""",
+        },
+    ],
+    "esoterism": [
+        {
+            "slug": "afa-divination-and-sacred-binary-matrices",
+            "title": "Afa Divination: Sacred Binary Codes and Symbolic Interpretation",
+            "subtitle": "The 4-seed divining chain (Okwe Afa), 16 base combinations, and 256 diagnostic configurations",
+            "order": 1,
+            "sources": "Umeh, J. A. (1997), After God is Dibia: Igbo Cosmology, Divination &amp; Sacred Science in Nigeria.",
+            "content": """<h2>1. Mathematical Structure of Afa</h2>
+<p><em>Afa</em> is the classical Igbo divinatory science practiced by initiated <em>Dibia Afa</em>. Casting four half-shells of the <em>ukpa</em> or <em>ogbono</em> seed produces binary open/closed states—generating 16 primary configurations (<em>Isi Afa</em>) and 256 compound readings.</p>
+<h2>2. Diagnostic and Philosophical Role</h2>
+<p>Rather than superstition, <em>Afa</em> functions as a structured hermeneutic system linking personal decisions, ecological balance, ancestral obligations, and timing across the four-day Igbo week.</p>""",
+        },
+        {
+            "slug": "dibia-guilds-and-comparative-mystical-traditions",
+            "title": "Dibia Guilds (Afa, Ọgwụ, Aja) and Comparative Esoteric Systems",
+            "subtitle": "Priestly healers, herbal pharmacopoeia, and parallels with global contemplative traditions",
+            "order": 2,
+            "sources": "Arinze, F. A. (1970), Sacrifice in Ibo Religion; Umeh, J. A. (1999).",
+            "content": """<h2>1. Three Specializations of Dibia</h2>
+<ul>
+  <li><b>Dibia Afa:</b> Seer and diviner who interprets symbolic codes and spiritual causality.</li>
+  <li><b>Dibia Ọgwụ:</b> Master herbalist and physician versed in botanical pharmacology and psychosomatic healing.</li>
+  <li><b>Dibia Aja:</b> Ritual specialist who restores cosmic harmony through prescribed offerings and purification.</li>
+</ul>""",
+        },
+    ],
+    "odinala": [
+        {
+            "slug": "four-market-days-and-four-elements-of-nature",
+            "title": "Eke, Orie, Afo, Nkwo: The Four Market Days and Four Elements of Nature",
+            "subtitle": "Eke (Fire), Orie (Water), Afo (Earth), Nkwo (Air) — Spatial, temporal, and spiritual order",
+            "order": 1,
+            "sources": "Onwuejeogwu, M. A. (1981); Nkomigbo Amuzhi &amp; Odinala Primary Field Archive (Aba).",
+            "content": """<h2>1. Elemental Correspondence</h2>
+<p>The four-day Igbo week (<em>Izu</em>) anchors market commerce, ritual observances, naming, and ecological planning in four elemental forces:</p>
+<ul>
+  <li><b>EKE — Fire (Ọkụ):</b> Light, initiation, creative spark, founding of enterprises and trade routes.</li>
+  <li><b>ORIE — Water (Mmiri):</b> Flow, emotional clarity, cleansing, riverine commerce, and fishing tides.</li>
+  <li><b>AFO — Earth (Ala):</b> Grounding, harvest, fertility, stability, and major agricultural markets.</li>
+  <li><b>NKWO — Air (Ikuku):</b> Spirit, breath, reflection, ancestral communication, and transition.</li>
+</ul>
+<h2>2. Four Cardinal Directions</h2>
+<p>In classical Igbo spatial orientation, the four market spirits correspond to East (Eke), West (Orie), North (Afo), and South (Nkwo), unifying time and geography into a single living compass.</p>""",
+        },
+        {
+            "slug": "ala-earth-goddess-and-omenala-moral-law",
+            "title": "Ala (Ani) and Omenala: The Earth Goddess as Custodian of Moral Law",
+            "subtitle": "Why crimes against community and ecology are Nsọ Ala (abominations against the Earth)",
+            "order": 2,
+            "sources": "Isichei, E. (1976); Meek, C. K. (1937), Law and Authority in a Nigerian Tribe.",
+            "content": """<h2>1. Ala as Moral Arbiter</h2>
+<p><b>Ala</b> (or <em>Ani</em>) is the sacred Earth force—giver of food, resting place of ancestors, and supreme guardian of public morality. Laws rooted in this order are called <b>Omenala</b> ("that which obtains on the land").</p>
+<h2>2. Nsọ Ala and Ecological Ethics</h2>
+<p>Murder, theft of seed yams, poisoning streams, falsifying land boundaries, and abuse of vulnerable kin constitute <em>Nsọ Ala</em>—offenses requiring public confession, restitution, and ritual cleansing (<em>Ikpu Ala</em>) to restore community well-being.</p>""",
+        },
+        {
+            "slug": "ofo-na-ogu-symbol-of-truth-and-innocence",
+            "title": "Ọfọ na Ogu: The Sacred Staff of Justice, Truth, and Moral Innocence",
+            "subtitle": "Eji m ọfọ na ogu — Holding clean hands in family and civic leadership",
+            "order": 3,
+            "sources": "Ejizu, C. I. (1986), Ọfọ: Igbo Ritual Symbol.",
+            "content": """<h2>1. The Ọfọ Branch</h2>
+<p>Cut from the <em>Detarium senegalense</em> tree, the <b>Ọfọ</b> staff is consecrated to embody truth, ancestral authority, and impartial justice. Lineage heads (<em>Ọkpara</em>) and <em>Ọzọ</em> titleholders strike the <em>Ọfọ</em> on the ground to seal prayers and judicial verdicts.</p>
+<h2>2. Ogu (Moral Innocence)</h2>
+<p>While <em>Ọfọ</em> represents righteous authority, <em>Ogu</em> represents clean hands and innocence before conflict. An Igbo elder invokes <em>Ọfọ na Ogu</em> to affirm that they have neither provoked injustice nor harmed an innocent neighbor.</p>""",
+        },
+    ],
+    "pogrom": [
+        {
+            "slug": "1966-pogroms-chronology-and-mass-displacement",
+            "title": "The 1966 Anti-Igbo Pogroms: Chronology, Scale, and Forced Exodus",
+            "subtitle": "May, July, and September–October 1966 massacres and the return of over 1.5 million refugees",
+            "order": 1,
+            "sources": "Achebe, C. (2012), There Was a Country; Forsyth, F. (1969), The Biafra Story; Eastern Region Ministry of Information Reports (1966).",
+            "content": """<h2>1. Waves of Violence (May–October 1966)</h2>
+<p>Following the political upheavals of January and July 1966, coordinated attacks targeted Eastern Nigerians—predominantly Ndị Igbo—living across Northern Nigerian cities including Kano, Kaduna, Zaria, Jos, Sokoto, and Maiduguri in May, late July, and late September–October 1966.</p>
+<h2>2. Humanitarian Exodus</h2>
+<p>Tens of thousands were killed and over 1.5 million survivors fled back to the Eastern Region via crowded trains, lorries, and airlifts. Absorbing and rehabilitating this displaced population became the immediate humanitarian crisis preceding the 1967 constitutional breakdown.</p>""",
+        },
+        {
+            "slug": "aburi-accord-january-1967-constitutional-record",
+            "title": "The Aburi Accord (January 4–5, 1967): The Last Peaceful Confederation Proposal",
+            "subtitle": "Verbatim agreements in Aburi, Ghana, and the breakdown of implementation",
+            "order": 2,
+            "sources": "Verbatim Report of the Meeting of the Nigerian Military Leaders Held at Peduase Lodge, Aburi, Ghana (4–5 January 1967).",
+            "content": """<h2>1. Core Agreements at Aburi</h2>
+<p>Hosted by Ghana's Lt.-Gen. Joseph Ankrah, Nigerian federal and regional leaders agreed to renounce the use of force, reorganize the military under regional area commands, and require unanimous Supreme Military Council concurrence on major national decisions.</p>
+<h2>2. Divergence and Aftermath</h2>
+<p>Subsequent federal decrees altered the agreed confederate framework, deepening the constitutional impasse that led to the Eastern Region Consultative Assembly mandate of May 1967.</p>""",
+        },
+    ],
+    "resistance": [
+        {
+            "slug": "traditions-of-igbo-civic-and-self-determination-advocacy",
+            "title": "Traditions of Igbo Civic Resistance and Self-Determination Advocacy",
+            "subtitle": "From anti-colonial tax protests and constitutional federalism to modern human-rights movements",
+            "order": 1,
+            "sources": "Sklar, R. L. (1963), Nigerian Political Parties; Nnoli, O. (1978), Ethnic Politics in Nigeria.",
+            "content": """<h2>1. Intellectual and Constitutional Advocacy</h2>
+<p>Across the twentieth and twenty-first centuries, Igbo thinkers, jurists, labor leaders, and student unions consistently championed fiscal federalism, minority rights protection, and democratic accountability.</p>
+<h2>2. Diaspora and Global Human-Rights Documentation</h2>
+<p>Civil society organizations and diaspora scholars continue to document historical memory, advocate for constitutional restructuring, and preserve cultural self-awareness through open educational platforms like Nkomigbo.</p>""",
+        },
+    ],
+    "biafra": [
+        {
+            "slug": "republic-of-biafra-1967-1970-history-and-humanitarian-crisis",
+            "title": "The Republic of Biafra (1967–1970): Sovereignty, Blockade, and Survival",
+            "subtitle": "From the May 30, 1967 declaration to the Uli airlift and January 1970 ceasefire",
+            "order": 1,
+            "sources": "Madiebo, A. A. (1980), The Nigerian Revolution and the Biafran War; Stremlau, J. J. (1977), The International Politics of the Nigerian Civil War.",
+            "content": """<h2>1. Declaration and Conflict (1967–1970)</h2>
+<p>On May 30, 1967, following the mandate of the Eastern Region Consultative Assembly, Lt.-Col. Chukwuemeka Odumegwu Ojukwu proclaimed the independent Republic of Biafra. War broke out on July 6, 1967, lasting thirty months until January 15, 1970.</p>
+<h2>2. Blockade and International Relief</h2>
+<p>A comprehensive land, sea, and air blockade severed food and medical imports, resulting in severe famine and between one and three million civilian deaths. International churches and humanitarian agencies mounted the historic night-time relief airlift into Uli airstrip.</p>""",
+        },
+        {
+            "slug": "rapra-biafran-scientific-and-engineering-ingenuity",
+            "title": "RAPRA and Wartime Technological Self-Reliance (1967–1970)",
+            "subtitle": "Indigenous fuel refining, telecommunications, and engineering under total blockade",
+            "order": 2,
+            "sources": "Oragwu, F. N. C. (1989), Scientific and Technological Aspects of the War.",
+            "content": """<h2>1. Research and Production (RAPRA)</h2>
+<p>Cut off from global supply chains, scientists, engineers, and technicians from the University of Nigeria, Nsukka, organized the Research and Production (RAPRA) directorate—designing modular petroleum refineries, telecommunications transmitters, agricultural processing units, and defensive hardware from local materials.</p>""",
+        },
+    ],
+    "nigeria": [
+        {
+            "slug": "amalgamation-federalism-and-the-national-question",
+            "title": "1914 Amalgamation, Regional Federalism, and Nigeria's Structural Question",
+            "subtitle": "From the 1954–1963 First Republic regions to unitary centralization and fiscal debates",
+            "order": 1,
+            "sources": "Awolowo, O. (1947); Azikiwe, N. (1943); Elaigwu, J. I. (2005), The Politics of Federalism in Nigeria.",
+            "content": """<h2>1. Constitutional Evolution</h2>
+<p>Lord Lugard's 1914 amalgamation joined the Northern and Southern Protectorates into a single colonial administration while preserving distinct legal and educational systems. At independence in 1960 and republican status in 1963, Nigeria operated a competitive three-region (later four-region) federation with substantial regional fiscal autonomy.</p>
+<h2>2. Centralization and Contemporary Debate</h2>
+<p>Successive military decrees between 1966 and 1999 concentrated revenue allocation, policing, railways, and mineral rights in the federal center—fueling ongoing national debates over restructuring, state policing, and regional economic autonomy.</p>""",
+        },
+        {
+            "slug": "aba-onitsha-nnewi-igbo-industrial-and-commercial-corridor",
+            "title": "Aba, Onitsha, and Nnewi: Indigenous Enterprise and Apprenticeship (Igba Boi)",
+            "subtitle": "How Igbo commercial hubs drive West African manufacturing and trade",
+            "order": 2,
+            "sources": "Forrest, T. (1994), The Advance of African Capital; Harvard Business Review case studies on Igba Boi.",
+            "content": """<h2>1. The Southeast Enterprise Triangle</h2>
+<p>Aba (leatherworks, garments, fabrication), Onitsha (West Africa's largest open-air distribution market), and Nnewi (automotive parts and industrial manufacturing) form a resilient, self-financed industrial corridor.</p>
+<h2>2. Igba Boi (Traditional Business Apprenticeship)</h2>
+<p>Under <em>Igba Boi</em>, established entrepreneurs mentor young apprentices for 5–7 years before providing seed capital (<em>ịdụ odibo</em>) to launch independent ventures—creating one of the world's most effective grassroots venture-capital ecosystems.</p>""",
+        },
+    ],
+    "africa": [
+        {
+            "slug": "igbo-ukwu-nok-and-pre-colonial-african-metallurgy",
+            "title": "Igbo-Ukwu, Nok, and Ancient West African Metallurgy",
+            "subtitle": "9th-century lost-wax bronze casting and trans-regional African trade networks",
+            "order": 1,
+            "sources": "Shaw, T. (1970), Igbo-Ukwu: An Account of Archaeological Discoveries in Eastern Nigeria.",
+            "content": """<h2>1. Archaeological Breakthrough at Igbo-Ukwu</h2>
+<p>Excavations led by Thurstan Shaw at Igbo-Ukwu (Anambra) uncovered 9th-century CE leaded-bronze vessels, roped pots, ceremonial staff heads, and over 165,000 glass and carnelian beads—demonstrating an indigenous West African bronze-casting tradition centuries before European coastal contact.</p>
+<h2>2. Continental Trade Connectivity</h2>
+<p>Isotopic and material analyses show copper from local Nigerian mines alongside beads linked to Saharan and Indian Ocean trade routes, situating early Igbo civilization within a vibrant pan-African exchange network.</p>""",
+        },
+    ],
+    "uk": [
+        {
+            "slug": "igbo-presence-and-scholarship-in-britain",
+            "title": "Ndị Igbo in the United Kingdom: From 18th-Century Abolitionists to Modern Diaspora",
+            "subtitle": "Equiano, the West African Students' Union (WASU), and contemporary British-Igbo institutions",
+            "order": 1,
+            "sources": "Adi, H. (1998), West Africans in Britain 1900–1960; Fryer, P. (1984), Staying Power.",
+            "content": """<h2>1. Historical Foundations (1780s–1960)</h2>
+<p>From Olaudah Equiano's 1789 <em>Interesting Narrative</em> in London to 20th-century Igbo students, jurists, and physicians active in the West African Students' Union (WASU), Britain served as a key site of anti-colonial scholarship and cultural organization.</p>
+<h2>2. Contemporary UK Diaspora</h2>
+<p>Today, vibrant Igbo cultural unions, language schools, New Yam festivals, and professionals across London, Manchester, Birmingham, and Glasgow sustain living ties with communities across southeastern Nigeria.</p>""",
+        },
+    ],
+    "europe": [
+        {
+            "slug": "igbo-diaspora-and-archival-collections-in-europe",
+            "title": "Continental Europe: Igbo Diaspora Communities and Archival Collections",
+            "subtitle": "Cultural associations across Germany, Ireland, France, Italy, and the Netherlands",
+            "order": 1,
+            "sources": "European Igbo Community Council Archives; Pitt Rivers &amp; Weltmuseum Ethnographic Catalogues.",
+            "content": """<h2>1. Growing Continental Communities</h2>
+<p>Over the past four decades, Igbo professionals, students, and entrepreneurs have established active town unions, cultural festivals, and Igbo language weekend schools across Dublin, Berlin, Frankfurt, Paris, Amsterdam, and Rome.</p>
+<h2>2. Museum Archives and Restitution Dialogue</h2>
+<p>European ethnographic museums hold significant historical photographs, <em>Uli</em> documentation, and ritual carvings collected during the colonial era—making digital open-access documentation vital for researchers worldwide.</p>""",
+        },
+    ],
+    "arabs": [
+        {
+            "slug": "trans-saharan-trade-and-arab-african-historical-encounters",
+            "title": "Trans-Saharan Trade and Historical Arab-African Encounters",
+            "subtitle": "Medieval Arabic geographers, Saharan caravan routes, and the Niger-Benue frontier",
+            "order": 1,
+            "sources": "Levtzion, N. &amp; Hopkins, J. F. P. (1981), Corpus of Early Arabic Sources for West African History.",
+            "content": """<h2>1. Medieval Geographers and Sudani Kingdoms</h2>
+<p>Between the 9th and 15th centuries, Arabic scholars such as Al-Bakri, Al-Idrisi, Ibn Battuta, and Ibn Khaldun documented the trans-Saharan gold, salt, copper, and book trade linking North Africa with Ghana, Mali, Songhai, and Kanem-Bornu.</p>
+<h2>2. Indirect Links to the Lower Niger Forest Zone</h2>
+<p>While dense tropical forest and tsetse ecology limited direct cavalry penetration into the Igbo heartland, northern trade goods—including horses (<em>ịnyịnya</em>), copper ingots, and beads—reached Nsukka and Nri markets through Niger-Benue middlemen.</p>""",
+        },
+    ],
+    "about": [
+        {
+            "slug": "what-is-nkomigbo-living-thesis-and-methodology",
+            "title": "What Is Nkomigbo? Mission, Methodology, and the 43-Letter Proof",
+            "subtitle": "Nko mi Igbo (Meditation on Igbo) — Built in Aba as an open, verifiable cultural archive",
+            "order": 1,
+            "sources": "Nkomigbo Primary Research Archive (Aba, Abia State).",
+            "content": """<h2>1. Meaning of Nkomigbo</h2>
+<p><b>Nkomigbo</b> (<em>Nko mi Igbo</em> — "Meditation on Igbo") is an open scholarly and cultural platform dedicated to restoring phonemic accuracy in written Igbo, preserving <em>Odinala</em> and <em>Amuzhi</em> lunar timekeeping, and documenting Igbo history without paywalls.</p>
+<h2>2. Core Methodological Principles</h2>
+<ul>
+  <li><b>Phonemic Fidelity (43 Letters):</b> Distinguishing aspiration (<em>H</em>), nasalization (<em>~</em>), labialization, and true affricates (<em>zh, gh, ts</em>) through validated minimal pairs.</li>
+  <li><b>Empirical Lunar-Ecological Time:</b> Grounding the 13-Ọnwa Amuzhi calendar and four-day market cycle (<em>Eke, Orie, Afo, Nkwo</em>) in observable lunar phases and regional ecology.</li>
+  <li><b>Open Verification:</b> Every page invites community observations, dialectal comparisons, and primary-source citations.</li>
+</ul>""",
+        },
+        {
+            "slug": "how-to-contribute-and-cite-nkomigbo",
+            "title": "How to Contribute, Submit Field Observations, and Cite Nkomigbo",
+            "subtitle": "Guidelines for scholars, elders, students, and diaspora contributors",
+            "order": 2,
+            "sources": "Nkomigbo Editorial Standards.",
+            "content": """<h2>1. Submitting Observations</h2>
+<p>Visitors can submit linguistic examples, regional dialect variations, oral history notes, or factual corrections directly through the Community &amp; Observation portal.</p>
+<h2>2. Open Access Policy</h2>
+<p>All 22 core reference subjects remain freely readable for students, educators, and researchers worldwide.</p>""",
+        },
+    ],
+}
+
     "lang2": [
         {
             "slug": "igbo-vowel-harmony-nkwekọrịta-ụdaume",
