@@ -610,6 +610,35 @@ class Command(BaseCommand):
                 else:
                     updated_pages += 1
 
+
+        # 3b. Load exported legacy pages (History, Religion, original Culture & Language Evolution)
+        import json
+        from pathlib import Path
+        fixture_file = Path(__file__).resolve().parents[2] / "fixtures" / "legacy_pages.json"
+        if fixture_file.exists():
+            legacy_items = json.loads(fixture_file.read_text(encoding="utf-8"))
+            for item in legacy_items:
+                subj = subject_map.get(item["subject_slug"])
+                if not subj:
+                    continue
+                _, created = Page.objects.update_or_create(
+                    subject=subj,
+                    slug=item["slug"],
+                    defaults={
+                        "title": item["title"],
+                        "subtitle": item.get("subtitle", ""),
+                        "content": item.get("content", ""),
+                        "content_enhanced": item.get("content_enhanced", ""),
+                        "sources": item.get("sources", ""),
+                        "order": item.get("order", 1),
+                        "is_published": True,
+                    },
+                )
+                if created:
+                    created_pages += 1
+                else:
+                    updated_pages += 1
+
         # 4. Sync accurate page_count on all 22 subjects
         for subj in subject_map.values():
             real_count = Page.objects.filter(subject=subj, is_published=True).count()
