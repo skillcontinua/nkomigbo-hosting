@@ -511,8 +511,6 @@ ENRICHED_PAGES = {
 <p>All 22 core reference subjects remain freely readable for students, educators, and researchers worldwide.</p>""",
         },
     ],
-}
-
     "lang2": [
         {
             "slug": "igbo-vowel-harmony-nkwekọrịta-ụdaume",
