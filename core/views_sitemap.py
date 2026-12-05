@@ -3,7 +3,7 @@ from subjects.models import Subject, Page
 
 
 def custom_sitemap(request):
-    base = "https://nkomigbo-hosting.onrender.com"
+    base = f"{request.scheme}://{request.get_host()}"
     static_paths = [
         ("/", "1.0", "daily"),
         ("/home/", "0.9", "daily"),
@@ -18,20 +18,22 @@ def custom_sitemap(request):
         ("/community/", "0.7", "daily"),
     ]
 
-    urls = []
-    for path, prio, freq in static_paths:
+    urls = [
+        f"  <url><loc>{base}{path}</loc><changefreq>{freq}</changefreq><priority>{prio}</priority></url>"
+        for path, prio, freq in static_paths
+    ]
+
+    for slug in Subject.objects.filter(is_public=True).order_by("order").values_list("slug", flat=True):
         urls.append(
-            f"  <url><loc>{base}{path}</loc><changefreq>{freq}</changefreq><priority>{prio}</priority></url>"
+            f"  <url><loc>{base}/subjects/{slug}/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>"
         )
 
-    for subj in Subject.objects.filter(is_public=True).order_by("order"):
+    for subj_slug, page_slug in (
+        Page.objects.filter(is_published=True, subject__is_public=True)
+        .values_list("subject__slug", "slug")
+    ):
         urls.append(
-            f"  <url><loc>{base}/subjects/{subj.slug}/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>"
-        )
-
-    for page in Page.objects.filter(is_published=True, subject__is_public=True).select_related("subject"):
-        urls.append(
-            f"  <url><loc>{base}/subjects/{page.subject.slug}/{page.slug}/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>"
+            f"  <url><loc>{base}/subjects/{subj_slug}/{page_slug}/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>"
         )
 
     xml = (
@@ -44,11 +46,12 @@ def custom_sitemap(request):
 
 
 def robots_txt(request):
+    base = f"{request.scheme}://{request.get_host()}"
     content = (
         "User-agent: *\n"
         "Allow: /\n"
         "Disallow: /admin/\n"
         "Disallow: /payments/\n"
-        "Sitemap: https://nkomigbo-hosting.onrender.com/sitemap.xml\n"
+        f"Sitemap: {base}/sitemap.xml\n"
     )
     return HttpResponse(content, content_type="text/plain")

@@ -70,3 +70,5 @@ STATICFILES_STORAGE = 'whitenoise.storage.CompressedManifestStaticFilesStorage'
 PAYSTACK_PUBLIC_KEY = os.environ.get('PAYSTACK_PUBLIC_KEY', '')
 PAYSTACK_SECRET_KEY = os.environ.get('PAYSTACK_SECRET_KEY', '')
 AMUZHI_CERT_PRICE_NGN = int(os.environ.get('AMUZHI_CERT_PRICE_NGN', '2500'))
+
+SITE_URL = os.environ.get('SITE_URL', 'https://nkomigbo-hosting.onrender.com').rstrip('/')
