@@ -33,3 +33,116 @@ def page_detail(request, subject_slug, page_slug):
         'next_page': next_page,
         'prev_page': prev_page,
     })
+
+import json
+import urllib.request
+from django.conf import settings
+from django.http import JsonResponse
+from django.shortcuts import render, get_object_or_404, redirect
+from django.views.decorators.http import require_POST
+from .models import Subject, Page, MonographOrder
+
+
+def monograph_store_view(request):
+    subjects = list(Subject.objects.filter(is_public=True).order_by('order', 'name'))
+    selected_slug = (request.GET.get('subject') or request.POST.get('subject_slug') or 'all-compendium').strip()
+    order_obj = None
+    error = None
+    form_data = {'full_name': '', 'email': '', 'subject_slug': selected_slug}
+
+    if request.method == 'POST':
+        full_name = (request.POST.get('full_name') or '').strip()
+        email = (request.POST.get('email') or '').strip()
+        subject_slug = (request.POST.get('subject_slug') or 'all-compendium').strip()
+        form_data = {'full_name': full_name, 'email': email, 'subject_slug': subject_slug}
+
+        if not full_name or not email:
+            error = "Please enter both your full name and email address."
+        else:
+            if subject_slug == 'all-compendium':
+                edition_title = "Complete 43-Letter Orthography Proof & 22-Subject Compendium"
+                amount_ngn = 5000
+            else:
+                subj = get_object_or_404(Subject, slug=subject_slug, is_public=True)
+                edition_title = f"Nkomigbo Monograph: {subj.name} ({subj.page_count} Chapters)"
+                amount_ngn = 1500
+
+            order_obj = MonographOrder.objects.create(
+                subject_slug=subject_slug,
+                edition_title=edition_title,
+                full_name=full_name,
+                email=email,
+                amount_ngn=amount_ngn,
+                is_paid=False,
+            )
+
+    lookup_id = (request.GET.get('order_id') or '').strip().upper()
+    if lookup_id:
+        found = MonographOrder.objects.filter(order_id=lookup_id, is_paid=True).first()
+        if found:
+            return redirect('subjects:monograph_reader', order_id=found.order_id)
+        error = f"No verified paid monograph order found for '{lookup_id}'."
+
+    paystack_pk = getattr(settings, 'PAYSTACK_PUBLIC_KEY', '')
+    return render(request, 'subjects/monograph_store.html', {
+        'subjects': subjects,
+        'selected_slug': selected_slug,
+        'order_obj': order_obj,
+        'error': error,
+        'form_data': form_data,
+        'paystack_public_key': paystack_pk,
+    })
+
+
+@require_POST
+def monograph_verify_payment_view(request):
+    try:
+        payload = json.loads(request.body.decode('utf-8'))
+    except Exception:
+        payload = request.POST
+
+    reference = (payload.get('reference') or '').strip()
+    if not reference:
+        return JsonResponse({'ok': False, 'error': 'Missing payment reference.'}, status=400)
+
+    order = get_object_or_404(MonographOrder, paystack_reference=reference)
+    secret_key = getattr(settings, 'PAYSTACK_SECRET_KEY', '')
+
+    if secret_key:
+        req = urllib.request.Request(
+            f"https://api.paystack.co/transaction/verify/{reference}",
+            headers={"Authorization": f"Bearer {secret_key}", "User-Agent": "Nkomigbo/1.0"},
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=12) as resp:
+                data = json.loads(resp.read().decode('utf-8'))
+            if data.get('status') and data.get('data', {}).get('status') == 'success':
+                order.is_paid = True
+                order.save(update_fields=['is_paid'])
+                return JsonResponse({'ok': True, 'redirect_url': f"/subjects/monographs/{order.order_id}/"})
+            return JsonResponse({'ok': False, 'error': 'Paystack payment not confirmed.'}, status=400)
+        except Exception as exc:
+            return JsonResponse({'ok': False, 'error': f'Verification error: {exc}'}, status=502)
+    else:
+        order.is_paid = True
+        order.save(update_fields=['is_paid'])
+        return JsonResponse({'ok': True, 'redirect_url': f"/subjects/monographs/{order.order_id}/"})
+
+
+def monograph_reader_view(request, order_id):
+    order = get_object_or_404(MonographOrder, order_id=order_id.upper(), is_paid=True)
+    if order.subject_slug == 'all-compendium':
+        sections = []
+        for s in Subject.objects.filter(is_public=True).order_by('order', 'name'):
+            pages = list(Page.objects.filter(subject=s, is_published=True).order_by('order', 'id'))
+            if pages:
+                sections.append({'subject': s, 'pages': pages})
+    else:
+        subj = get_object_or_404(Subject, slug=order.subject_slug)
+        pages = list(Page.objects.filter(subject=subj, is_published=True).order_by('order', 'id'))
+        sections = [{'subject': subj, 'pages': pages}]
+
+    return render(request, 'subjects/monograph_reader.html', {
+        'order': order,
+        'sections': sections,
+    })

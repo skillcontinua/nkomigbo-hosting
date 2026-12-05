@@ -1,0 +1,63 @@
+{% extends "core/base.html" %}
+{% block content %}
+<style>
+  @media print {
+    nav, footer, .no-print { display: none !important; }
+    body { background: #fff !important; }
+    .book-sheet { box-shadow: none !important; border: none !important; padding: 0 !important; }
+    .chapter-break { page-break-before: always; }
+  }
+  .book-wrap { max-width: 880px; margin: 28px auto 60px auto; padding: 0 4%; font-family: Georgia, 'Times New Roman', serif; color: #1e293b; }
+  .top-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; font-family: 'Segoe UI', sans-serif; }
+  .book-sheet { background: #fff; border: 1px solid #cbd5e1; border-radius: 14px; padding: 48px 52px; box-shadow: 0 16px 40px rgba(15,23,42,0.06); }
+  .cover-box { text-align: center; border-bottom: 3px double #0a4a3a; padding-bottom: 32px; margin-bottom: 34px; }
+  .cover-box h1 { color: #0a4a3a; font-size: 2.1rem; margin: 10px 0; }
+  .subj-banner { background: #f0fdf4; border-left: 5px solid #0a4a3a; padding: 12px 16px; margin: 32px 0 18px 0; }
+  .subj-banner h2 { margin: 0; color: #0a4a3a; font-size: 1.45rem; }
+  .chapter { margin-bottom: 30px; padding-bottom: 22px; border-bottom: 1px solid #e2e8f0; }
+  .chapter h3 { color: #0f172a; font-size: 1.25rem; margin: 0 0 4px 0; }
+  .chapter .sub { color: #64748b; font-style: italic; font-size: 0.95rem; margin-bottom: 12px; }
+  .chapter .body { line-height: 1.75; font-size: 1rem; }
+  .chapter .sources { margin-top: 12px; font-size: 0.85rem; color: #475569; background: #f8fafc; padding: 8px 12px; border-radius: 8px; font-family: 'Segoe UI', sans-serif; }
+</style>
+
+<div class="book-wrap">
+  <div class="top-bar no-print">
+    <a href="{% url 'subjects:monograph_store' %}" style="color:#0a4a3a;font-weight:700;text-decoration:none">← Monograph Store</a>
+    <button onclick="window.print()" style="background:#0a4a3a;color:#fff;border:none;padding:10px 22px;border-radius:999px;font-weight:800;cursor:pointer">
+      🖨️ Print / Save Monograph PDF
+    </button>
+  </div>
+
+  <div class="book-sheet">
+    <div class="cover-box">
+      <div style="font-family:'Segoe UI',sans-serif;font-size:0.82rem;letter-spacing:0.18em;text-transform:uppercase;color:#0a4a3a;font-weight:700">
+        Nkomigbo • Nko mi Igbo Research Archive
+      </div>
+      <h1>{{ order.edition_title }}</h1>
+      <p style="font-style:italic;color:#526071;margin:6px 0 18px 0">
+        Prepared for <b>{{ order.full_name }}</b> • Edition Serial: <code>{{ order.order_id }}</code> • Issued {{ order.created_at|date:"F j, Y" }}
+      </p>
+    </div>
+
+    {% for sec in sections %}
+      <div class="{% if not forloop.first %}chapter-break{% endif %}">
+        <div class="subj-banner">
+          <h2>{{ sec.subject.name }}</h2>
+          <div style="font-size:0.9rem;color:#475569;margin-top:3px">{{ sec.subject.description }}</div>
+        </div>
+        {% for page in sec.pages %}
+          <div class="chapter">
+            <h3>{{ forloop.counter }}. {{ page.title }}</h3>
+            {% if page.subtitle %}<div class="sub">{{ page.subtitle }}</div>{% endif %}
+            <div class="body">{{ page.content|safe }}</div>
+            {% if page.sources %}
+              <div class="sources"><b>Primary &amp; Scholarly Sources:</b> {{ page.sources }}</div>
+            {% endif %}
+          </div>
+        {% endfor %}
+      </div>
+    {% endfor %}
+  </div>
+</div>
+{% endblock %}

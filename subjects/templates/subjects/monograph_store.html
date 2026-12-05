@@ -1,0 +1,167 @@
+{% extends "core/base.html" %}
+{% block content %}
+<style>
+  .mono-wrap { max-width: 1020px; margin: 28px auto 60px auto; padding: 0 5%; font-family: 'Segoe UI', system-ui, sans-serif; }
+  .mono-hero {
+    background: linear-gradient(135deg, #07362a 0%, #0a4a3a 58%, #166534 100%);
+    color: #fff; border-radius: 22px; padding: 36px 32px; margin-bottom: 26px;
+    box-shadow: 0 16px 36px rgba(10,74,58,0.16);
+  }
+  .mono-hero h1 { margin: 0 0 8px 0; font-size: 2rem; font-weight: 900; }
+  .mono-hero p { margin: 0; color: rgba(255,255,255,0.92); line-height: 1.6; max-width: 760px; }
+  .mono-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 24px; }
+  @media (max-width: 860px) { .mono-grid { grid-template-columns: 1fr; } }
+  .panel { background: #fff; border: 1px solid #e2e8f0; border-radius: 18px; padding: 26px; box-shadow: 0 6px 22px rgba(15,23,42,0.04); }
+  .panel h2 { margin: 0 0 14px 0; color: #0a4a3a; font-size: 1.25rem; }
+  .field { margin-bottom: 14px; }
+  .field label { display: block; font-size: 0.85rem; font-weight: 700; color: #334155; margin-bottom: 5px; }
+  .field input, .field select {
+    width: 100%; padding: 11px 13px; border: 1.5px solid #cbd5e1; border-radius: 10px;
+    font-size: 0.95rem; box-sizing: border-box;
+  }
+  .btn-gold {
+    background: linear-gradient(135deg, #facc15, #eab308); color: #0a2e24; border: none;
+    padding: 13px 22px; border-radius: 999px; font-weight: 900; font-size: 0.98rem;
+    cursor: pointer; width: 100%; margin-top: 8px; box-shadow: 0 8px 20px rgba(234,179,8,0.35);
+  }
+  .err-box { background: #fef2f2; border: 1px solid #fecaca; color: #991b1b; padding: 12px 14px; border-radius: 10px; margin-bottom: 16px; font-size: 0.9rem; }
+  .tier-card { background: #f8fafc; border: 1.5px solid #e2e8f0; border-radius: 14px; padding: 16px; margin-bottom: 14px; }
+  .tier-card.featured { background: #fffbeb; border-color: #facc15; }
+</style>
+
+<div class="mono-wrap">
+  <div class="mono-hero">
+    <div style="font-size:0.8rem;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;color:#fde047;margin-bottom:6px;">Open Reading Online • Formatted Offline Editions</div>
+    <h1>📚 Nkomigbo Monograph &amp; 43-Letter Proof Editions</h1>
+    <p>All 22 subjects remain 100% free to read online. Support ongoing primary fieldwork in Aba and download cleanly typeset, print-ready PDF monographs—or the complete <b>79-Chapter 22-Subject Compendium</b>.</p>
+  </div>
+
+  {% if error %}
+  <div class="err-box">{{ error }}</div>
+  {% endif %}
+
+  <div class="mono-grid">
+    <div class="panel">
+      <h2>Select Monograph or Compendium</h2>
+      <form method="post">
+        {% csrf_token %}
+        <div class="field">
+          <label>Choose Edition</label>
+          <select name="subject_slug">
+            <option value="all-compendium" {% if selected_slug == 'all-compendium' %}selected{% endif %}>
+              ★ Complete 43-Letter Proof &amp; 22-Subject Compendium (All 79 Chapters) — ₦5,000
+            </option>
+            {% for s in subjects %}
+            <option value="{{ s.slug }}" {% if selected_slug == s.slug %}selected{% endif %}>
+              {{ s.name }} Monograph ({{ s.page_count }} Chapters) — ₦1,500
+            </option>
+            {% endfor %}
+          </select>
+        </div>
+        <div class="field">
+          <label>Reader / Institution Name (printed on edition cover)</label>
+          <input type="text" name="full_name" value="{{ form_data.full_name }}" placeholder="e.g. Dr. Adaeze Nwosu" required>
+        </div>
+        <div class="field">
+          <label>Email Address (for order receipt &amp; permanent access serial)</label>
+          <input type="email" name="email" value="{{ form_data.email }}" placeholder="you@example.com" required>
+        </div>
+        <button type="submit" class="btn-gold">Proceed to Formatted PDF Edition →</button>
+      </form>
+
+      {% if order_obj %}
+      <div style="margin-top:18px;padding:16px;background:#fffbeb;border:1.5px solid #facc15;border-radius:12px;text-align:center">
+        <div style="font-size:0.88rem;font-weight:800;color:#78350f;margin-bottom:6px">
+          {{ order_obj.edition_title }}
+        </div>
+        <div style="font-size:0.82rem;color:#92400e;margin-bottom:10px">
+          Order Serial: <code>{{ order_obj.order_id }}</code> • Amount: <b>₦{{ order_obj.amount_ngn }}</b>
+        </div>
+        <button type="button" id="monoPayBtn" class="btn-gold" style="margin-top:0">
+          Unlock &amp; Download Edition (₦{{ order_obj.amount_ngn }}) →
+        </button>
+      </div>
+      {% endif %}
+
+      <hr style="margin:24px 0;border:none;border-top:1px solid #e2e8f0">
+      <form method="get">
+        <label style="display:block;font-size:0.84rem;font-weight:700;color:#475569;margin-bottom:6px;">Re-Open Purchased Monograph by Order Serial</label>
+        <div style="display:flex;gap:8px">
+          <input type="text" name="order_id" placeholder="NK-MONO-2026-XXXXXX" style="flex:1;padding:9px 12px;border:1.5px solid #cbd5e1;border-radius:10px;font-size:0.9rem">
+          <button type="submit" style="background:#1e293b;color:#fff;border:none;padding:9px 16px;border-radius:10px;font-weight:700;cursor:pointer">Open</button>
+        </div>
+      </form>
+    </div>
+
+    <div class="panel" style="background:#fcfdfb">
+      <h2>Edition Formats</h2>
+      <div class="tier-card featured">
+        <div style="font-weight:800;color:#78350f;font-size:1.05rem;margin-bottom:4px">★ Complete 22-Subject Compendium — ₦5,000</div>
+        <p style="margin:0;font-size:0.88rem;color:#451a03;line-height:1.55">
+          All <b>79 reference chapters</b> across Heritage, Language Evolution (43-Letter Proof, Nsibidi, Ndebe), Odinala, Biafra, and Global Diaspora in one structured, printable volume with cover dedication and full bibliographies.
+        </p>
+      </div>
+      <div class="tier-card">
+        <div style="font-weight:800;color:#0a4a3a;font-size:1.05rem;margin-bottom:4px">📖 Single-Subject Monograph — ₦1,500</div>
+        <p style="margin:0;font-size:0.88rem;color:#334155;line-height:1.55">
+          Focused, print-formatted monograph for any single subject (e.g. <i>History, Religion, Language Evolution, Odinala,</i> or <i>Tradition</i>) with chapter table of contents and scholarly sources.
+        </p>
+      </div>
+      <p style="font-size:0.84rem;color:#64748b;line-height:1.55;margin-top:12px">
+        100% of monograph proceeds fund primary Igbo linguistic verification, Amuzhi astronomical logging, and open-access hosting.
+      </p>
+    </div>
+  </div>
+</div>
+
+{% if order_obj %}
+<script src="https://js.paystack.co/v1/inline.js"></script>
+<script>
+(function() {
+  const btn = document.getElementById('monoPayBtn');
+  if (!btn) return;
+  const pubKey = "{{ paystack_public_key }}";
+  const ref = "{{ order_obj.paystack_reference }}";
+  const email = "{{ order_obj.email }}";
+  const amountKobo = {{ order_obj.amount_ngn }} * 100;
+
+  function confirmOrder(txRef) {
+    fetch("{% url 'subjects:monograph_verify_payment' %}", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        "X-CSRFToken": "{{ csrf_token }}"
+      },
+      body: JSON.stringify({ reference: txRef })
+    })
+    .then(r => r.json())
+    .then(data => {
+      if (data.ok && data.redirect_url) {
+        window.location.href = data.redirect_url;
+      } else {
+        alert(data.error || "Payment verification failed.");
+      }
+    });
+  }
+
+  btn.addEventListener('click', function() {
+    if (pubKey && window.PaystackPop) {
+      const handler = PaystackPop.setup({
+        key: pubKey,
+        email: email,
+        amount: amountKobo,
+        currency: 'NGN',
+        ref: ref,
+        callback: function(response) {
+          confirmOrder(response.reference || ref);
+        }
+      });
+      handler.openIframe();
+    } else {
+      confirmOrder(ref);
+    }
+  });
+})();
+</script>
+{% endif %}
+{% endblock %}
