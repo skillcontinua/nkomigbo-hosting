@@ -72,3 +72,12 @@ PAYSTACK_SECRET_KEY = os.environ.get('PAYSTACK_SECRET_KEY', '')
 AMUZHI_CERT_PRICE_NGN = int(os.environ.get('AMUZHI_CERT_PRICE_NGN', '2500'))
 
 SITE_URL = os.environ.get('SITE_URL', 'https://nkomigbo-hosting.onrender.com').rstrip('/')
+
+# Gmail SMTP Email Receipt Configuration (nkomigbo@gmail.com)
+EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend' if os.environ.get('EMAIL_HOST_PASSWORD') else 'django.core.mail.backends.console.EmailBackend'
+EMAIL_HOST = os.environ.get('EMAIL_HOST', 'smtp.gmail.com')
+EMAIL_PORT = int(os.environ.get('EMAIL_PORT', '587'))
+EMAIL_USE_TLS = True
+EMAIL_HOST_USER = os.environ.get('EMAIL_HOST_USER', 'nkomigbo@gmail.com')
+EMAIL_HOST_PASSWORD = os.environ.get('EMAIL_HOST_PASSWORD', '')
+DEFAULT_FROM_EMAIL = os.environ.get('DEFAULT_FROM_EMAIL', 'Nkomigbo Archive <nkomigbo@gmail.com>')

@@ -17,7 +17,7 @@ def send_order_receipt_email(kind, serial, full_name, email, title, amount_ngn, 
         return False
     base_url = getattr(settings, "SITE_URL", "https://nkomigbo-hosting.onrender.com").rstrip("/")
     full_link = f"{base_url}{access_path}"
-    from_email = getattr(settings, "DEFAULT_FROM_EMAIL", "Nkomigbo Archive <noreply@nkomigbo.org>")
+    from_email = getattr(settings, "DEFAULT_FROM_EMAIL", "Nkomigbo Archive <nkomigbo@gmail.com>")
 
     subject = f"[{serial}] Your Nkomigbo {kind} Receipt & Access Link"
     body = (
