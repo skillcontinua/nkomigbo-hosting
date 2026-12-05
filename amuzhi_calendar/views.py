@@ -430,8 +430,8 @@ def certificate_verify_payment_view(request):
             with urllib.request.urlopen(req, timeout=12) as resp:
                 data = json.loads(resp.read().decode('utf-8'))
             if data.get('status') and data.get('data', {}).get('status') == 'success':
-                cert.is_paid = True
-                cert.save(update_fields=['is_paid'])
+                from core.payments import fulfill_paystack_reference
+                fulfill_paystack_reference(reference)
                 return JsonResponse({
                     'ok': True,
                     'redirect_url': f"/amuzhi/certificate/{cert.certificate_id}/"
@@ -441,8 +441,8 @@ def certificate_verify_payment_view(request):
             return JsonResponse({'ok': False, 'error': f'Verification error: {exc}'}, status=502)
     else:
         # Preview/Demo unlock mode when PAYSTACK_SECRET_KEY is not yet configured in environment
-        cert.is_paid = True
-        cert.save(update_fields=['is_paid'])
+        from core.payments import fulfill_paystack_reference
+        fulfill_paystack_reference(reference)
         return JsonResponse({
             'ok': True,
             'redirect_url': f"/amuzhi/certificate/{cert.certificate_id}/"

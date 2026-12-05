@@ -4,6 +4,7 @@ from django.conf import settings
 from django.conf.urls.static import static
 from . import views_auth, views_sitemap
 from . import views as core_views
+from .payments import paystack_webhook_view
 from django.views.generic import TemplateView, RedirectView
 
 urlpatterns = [
@@ -20,6 +21,7 @@ urlpatterns = [
     path('podcast/', include('podcast.urls')),
     path('awag/', include('africa_weekly.urls')),
     path('amuzhi/', include('amuzhi_calendar.urls')),
+    path('payments/paystack/webhook/', paystack_webhook_view, name='paystack_webhook'),
     path('ndebe/', RedirectView.as_view(url='/subjects/language1/', permanent=False)),
     path('odinala/', RedirectView.as_view(url='/subjects/odinala/', permanent=False)),
     path('lang1/', RedirectView.as_view(url='/subjects/language1/', permanent=False)),

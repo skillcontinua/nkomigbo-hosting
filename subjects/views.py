@@ -117,15 +117,15 @@ def monograph_verify_payment_view(request):
             with urllib.request.urlopen(req, timeout=12) as resp:
                 data = json.loads(resp.read().decode('utf-8'))
             if data.get('status') and data.get('data', {}).get('status') == 'success':
-                order.is_paid = True
-                order.save(update_fields=['is_paid'])
+                from core.payments import fulfill_paystack_reference
+                fulfill_paystack_reference(reference)
                 return JsonResponse({'ok': True, 'redirect_url': f"/subjects/monographs/{order.order_id}/"})
             return JsonResponse({'ok': False, 'error': 'Paystack payment not confirmed.'}, status=400)
         except Exception as exc:
             return JsonResponse({'ok': False, 'error': f'Verification error: {exc}'}, status=502)
     else:
-        order.is_paid = True
-        order.save(update_fields=['is_paid'])
+        from core.payments import fulfill_paystack_reference
+        fulfill_paystack_reference(reference)
         return JsonResponse({'ok': True, 'redirect_url': f"/subjects/monographs/{order.order_id}/"})
 
 
