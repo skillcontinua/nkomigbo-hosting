@@ -59,3 +59,29 @@ class Page(models.Model):
 
     def __str__(self):
         return f"{self.subject.slug} - {self.slug} - {self.title[:50]}"
+import uuid
+from datetime import date
+
+class MonographOrder(models.Model):
+    order_id = models.CharField(max_length=32, unique=True, db_index=True)
+    subject_slug = models.CharField(max_length=64, db_index=True)  # 'all-compendium' or any Subject.slug
+    edition_title = models.CharField(max_length=200)
+    full_name = models.CharField(max_length=160)
+    email = models.EmailField()
+    paystack_reference = models.CharField(max_length=100, unique=True, db_index=True)
+    amount_ngn = models.IntegerField(default=1500)
+    is_paid = models.BooleanField(default=False)
+    created_at = models.DateTimeField(auto_now_add=True)
+
+    def save(self, *args, **kwargs):
+        if not self.order_id:
+            self.order_id = f"NK-MONO-{date.today().year}-{uuid.uuid4().hex[:6].upper()}"
+        if not self.paystack_reference:
+            self.paystack_reference = f"NKMONO_{uuid.uuid4().hex[:14].upper()}"
+        super().save(*args, **kwargs)
+
+    def __str__(self):
+        return f"{self.order_id} - {self.edition_title} ({self.full_name})"
+
+    class Meta:
+        ordering = ['-created_at']
