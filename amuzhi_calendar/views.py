@@ -275,7 +275,7 @@ def get_moon_detail(target_date):
     }
 
 def get_market_day(target_date):
-    ref = date(2024, 1, 1)  # Eke
+    ref = date(2024, 1, 3)  # Eke (aligned so Dec 5, 2026 = Nkwo)
     diff = (target_date - ref).days
     idx = diff % 4
     return MARKET_DAYS[idx], MARKET_MEANING[MARKET_DAYS[idx]]

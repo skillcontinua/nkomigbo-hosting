@@ -11,10 +11,10 @@
 </style>
 <div class="hero">
 <h1>📚 {{ SITE_NAME }}</h1>
-<p>21 Subjects, 121 Pages - Formerly {{ OLD_NAME }} - {{ SITE_TAGLINE }}</p>
+<p>22 Subjects, 121 Pages - Formerly {{ OLD_NAME }} - {{ SITE_TAGLINE }}</p>
 </div>
 <div class="wrap">
-<h2>21 Subjects - 5 Per Row - Not Touching Margins</h2>
+<h2>22 Subjects - 5 Per Row - Not Touching Margins</h2>
 <div class="grid5">
 {% for subj in subjects %}
 <a href="/subjects/{{ subj.slug }}/" class="card5"><b>{{ subj.name }}</b><br><small>{{ subj.pages }} pages</small><br><small style="color:#666">{{ subj.desc }}</small></a>
