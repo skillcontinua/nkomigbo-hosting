@@ -374,6 +374,50 @@ ENRICHED_PAGES = {
 <h2>2. Diaspora and Global Human-Rights Documentation</h2>
 <p>Civil society organizations and diaspora scholars continue to document historical memory, advocate for constitutional restructuring, and preserve cultural self-awareness through open educational platforms like Nkomigbo.</p>""",
         },
+        {
+            "slug": "nonviolent-civil-disobedience-and-market-boycotts",
+            "title": "Nonviolent Civil Disobedience, Sit-Ins, and Market Boycotts",
+            "subtitle": "Traditional collective sanctions adapted into modern civic protest across Igboland",
+            "order": 2,
+            "sources": "Van Allen, J. (1972), 'Sitting on a Man'; Afigbo, A. E. (1972), The Warrant Chiefs.",
+            "content": """<h2>1. Moral Withdrawal of Consent</h2>
+<p>Pre-colonial Igbo governance relied on consensus rather than standing armies. When an elder or leader violated <em>Omenala</em>, communities withdrew cooperation through market closures, public song-satire, and collective sit-ins (<em>ịwụ</em>).</p>
+<h2>2. Continuity in Modern Advocacy</h2>
+<p>During the 20th century, trade unions, market women's associations, and professional guilds adapted these same nonviolent tools to contest arbitrary taxation, colonial decrees, and economic marginalization.</p>""",
+        },
+        {
+            "slug": "igbo-legal-thought-and-constitutional-federalism",
+            "title": "Igbo Legal Thought, Human Rights, and Constitutional Federalism",
+            "subtitle": "Jurists, public intellectuals, and the defense of regional autonomy in Nigeria",
+            "order": 3,
+            "sources": "Nwabueze, B. (1982), A Constitutional History of Nigeria; Sklar, R. L. (1963).",
+            "content": """<h2>1. Rule of Law and Separation of Powers</h2>
+<p>Igbo legal scholars have consistently argued that durable multi-ethnic federations require decentralized authority, enforceable bill-of-rights protections, and local control over economic development.</p>
+<h2>2. Fiscal Federalism Debates</h2>
+<p>From First Republic constitutional conferences to contemporary national dialogues, fiscal federalism remains a central pillar of civic advocacy for equitable infrastructure and self-reliance.</p>""",
+        },
+        {
+            "slug": "diaspora-advocacy-and-global-memory-networks",
+            "title": "Diaspora Advocacy, Archival Preservation, and Global Memory",
+            "subtitle": "How overseas Igbo organizations sustain human-rights awareness and historical truth",
+            "order": 4,
+            "sources": "Nkomigbo Community Archive; Contemporary Diaspora Civic Reports.",
+            "content": """<h2>1. Documentation as Resistance</h2>
+<p>Preserving primary sources, oral testimonies, and endangered orthography ensures that historical narratives cannot be erased or distorted across generations.</p>
+<h2>2. Transnational Solidarity</h2>
+<p>Cultural unions, legal defense funds, and academic networks across Africa, Europe, and the Americas coordinate humanitarian relief, scholarship endowments, and public education initiatives.</p>""",
+        },
+        {
+            "slug": "youth-digital-media-and-cultural-revival",
+            "title": "Youth Movements, Digital Media, and Linguistic Self-Determination",
+            "subtitle": "Reclaiming Igbo language, scripts, and heritage in the 21st-century public square",
+            "order": 5,
+            "sources": "Nkomigbo Primary Research Archive (Aba, Abia State).",
+            "content": """<h2>1. Digital Archives and Open Knowledge</h2>
+<p>A new generation of writers, engineers, and educators is using open web platforms, podcasts, and mobile keyboards to reverse language shift and publish accurate Igbo scholarship globally.</p>
+<h2>2. Cultural Confidence</h2>
+<p>True self-determination begins with clear thought in one's own mother tongue—connecting historical resilience directly to linguistic renewal and community enterprise.</p>""",
+        },
     ],
     "biafra": [
         {
@@ -433,6 +477,39 @@ ENRICHED_PAGES = {
 <h2>2. Continental Trade Connectivity</h2>
 <p>Isotopic and material analyses show copper from local Nigerian mines alongside beads linked to Saharan and Indian Ocean trade routes, situating early Igbo civilization within a vibrant pan-African exchange network.</p>""",
         },
+        {
+            "slug": "nile-valley-kush-and-classical-african-civilizations",
+            "title": "Nile Valley, Kush, and Classical African Civilizations",
+            "subtitle": "Kemet, Meroë, Aksum, and continental traditions of astronomy, writing, and statecraft",
+            "order": 2,
+            "sources": "Diop, C. A. (1974), The African Origin of Civilization; Ehret, C. (2002).",
+            "content": """<h2>1. Early Urban and Scientific Centers</h2>
+<p>Across the Nile Valley and Horn of Africa, Kemet, Kerma, Kush (Meroë), and Aksum pioneered monumental stone architecture, iron smelting, indigenous writing systems (hieroglyphics, Meroitic, Ge'ez), and solar-lunar calendar science.</p>
+<h2>2. Continental Parallels</h2>
+<p>Comparative scholarship highlights shared African themes across millennia: sacred kingship tied to ecological balance, lunar-agricultural calendars, and matrilineal or dual-gendered civic institutions.</p>""",
+        },
+        {
+            "slug": "sahelian-empires-ghana-mali-and-songhai",
+            "title": "Great Sahelian Empires: Ghana, Mali, Songhai, and Timbuktu Scholarship",
+            "subtitle": "Gold-salt commerce, university networks, and West African intellectual heritage",
+            "order": 3,
+            "sources": "Levtzion, N. (1973), Ancient Ghana and Mali; Hunwick, J. (1999), Timbuktu and the Songhay Empire.",
+            "content": """<h2>1. Commercial and Civic Architecture</h2>
+<p>Between the 8th and 16th centuries, Wagadu (Ghana), Mali, and Songhai governed vast trade corridors linking West African goldfields to the Mediterranean, maintaining provincial administration, coinage, and diplomatic embassies.</p>
+<h2>2. Centers of Written Knowledge</h2>
+<p>Libraries in Timbuktu, Djenné, and Gao preserved hundreds of thousands of manuscripts covering law, astronomy, medicine, mathematics, and history—challenging the myth of a pre-colonial continent without scholarship.</p>""",
+        },
+        {
+            "slug": "great-zimbabwe-benin-and-southern-central-kingdoms",
+            "title": "Great Zimbabwe, Benin, Kongo, and Pan-African Urban Traditions",
+            "subtitle": "Dry-stone architecture, royal guilds, and indigenous African engineering",
+            "order": 4,
+            "sources": "Pikirayi, I. (2001), The Zimbabwe Culture; Thornton, J. (1998).",
+            "content": """<h2>1. Architectural and Guild Mastery</h2>
+<p>From the mortarless granite enclosures of Great Zimbabwe to the planned earthen ramparts (<em>Iya</em>) of Benin and the woven raffia economies of Kongo, pre-colonial Africa developed diverse urban forms adapted to local ecology.</p>
+<h2>2. Shared Heritage of Self-Reliance</h2>
+<p>Placing Igbo history within this wider continental mosaic reinforces how African civilizations independently innovated metallurgy, governance, commerce, and art long before modern borders.</p>""",
+        },
     ],
     "uk": [
         {
@@ -445,6 +522,50 @@ ENRICHED_PAGES = {
 <p>From Olaudah Equiano's 1789 <em>Interesting Narrative</em> in London to 20th-century Igbo students, jurists, and physicians active in the West African Students' Union (WASU), Britain served as a key site of anti-colonial scholarship and cultural organization.</p>
 <h2>2. Contemporary UK Diaspora</h2>
 <p>Today, vibrant Igbo cultural unions, language schools, New Yam festivals, and professionals across London, Manchester, Birmingham, and Glasgow sustain living ties with communities across southeastern Nigeria.</p>""",
+        },
+        {
+            "slug": "wasu-and-anti-colonial-igbo-students-in-london",
+            "title": "Igbo Students, WASU, and Anti-Colonial Intellectual Life in Britain (1925–1960)",
+            "subtitle": "Legal inns, medical schools, and constitutional debates in interwar and post-war London",
+            "order": 2,
+            "sources": "Adi, H. (1998), West Africans in Britain 1900–1960.",
+            "content": """<h2>1. Intellectual Networks in London</h2>
+<p>During the 1930s–1950s, Igbo scholars studying law, medicine, and engineering in London, Oxford, Cambridge, and Edinburgh used the West African Students' Union (WASU) to debate self-government, federalism, and African cultural dignity.</p>
+<h2>2. Return and Institution Building</h2>
+<p>Many returned home to establish newspapers, secondary schools, universities, and civic associations that shaped mid-century West Africa.</p>""",
+        },
+        {
+            "slug": "british-igbo-cultural-unions-and-language-schools",
+            "title": "British-Igbo Cultural Unions, Town Associations, and Language Schools",
+            "subtitle": "Passing down Igbo speech, proverbs, and Iri Ji Ọhụrụ to new generations in the UK",
+            "order": 3,
+            "sources": "UK Igbo Community Archive &amp; Town Union Records.",
+            "content": """<h2>1. Community Support Structures</h2>
+<p>Regional town unions across London, Manchester, Birmingham, Leeds, and Glasgow function as mutual-aid networks—supporting new arrivals, funding hometown boreholes and clinics, and hosting annual cultural assemblies.</p>
+<h2>2. Intergenerational Transmission</h2>
+<p>Weekend Igbo language schools and youth cultural troupes ensure British-born children remain fluent in Igbo greetings, naming traditions, and moral values (<em>Omenala</em>).</p>""",
+        },
+        {
+            "slug": "british-archives-igbo-manuscripts-and-research",
+            "title": "UK Archives, Museums, and Igbo Historical Manuscripts",
+            "subtitle": "Navigating the British Library, National Archives (Kew), and university ethnographic collections",
+            "order": 4,
+            "sources": "The National Archives (UK), Colonial Office Records; Pitt Rivers Museum, Oxford.",
+            "content": """<h2>1. Primary-Source Repositories</h2>
+<p>Major British institutions hold early Igbo wordlists, missionary correspondence, colonial administrative reports, and photographic records covering 19th- and 20th-century southeastern Nigeria.</p>
+<h2>2. Critical Reading and Open Access</h2>
+<p>Researchers reading colonial-era archives benefit from cross-checking official dispatches against Igbo oral histories and indigenous scholarship published on platforms like Nkomigbo.</p>""",
+        },
+        {
+            "slug": "contemporary-igbo-professionals-and-civic-life-in-uk",
+            "title": "Contemporary Igbo Professionals, Enterprise, and Civic Life in Britain",
+            "subtitle": "Contributions across healthcare, law, academia, engineering, and creative industries",
+            "order": 5,
+            "sources": "ONS UK Census &amp; Contemporary Diaspora Profiles.",
+            "content": """<h2>1. Professional Excellence</h2>
+<p>British-Igbo physicians, nurses, barristers, academics, fintech engineers, and entrepreneurs play prominent roles across the NHS, UK universities, Parliament, and the City of London.</p>
+<h2>2. Homeland-Diaspora Bridge</h2>
+<p>Through remittances, tech mentorship, and educational partnerships, the UK diaspora remains a vital engine of investment and knowledge exchange with Igboland.</p>""",
         },
     ],
     "europe": [
