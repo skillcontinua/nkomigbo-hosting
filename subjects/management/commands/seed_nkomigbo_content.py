@@ -254,79 +254,343 @@ ENRICHED_PAGES = {
                     "subtitle": "From the nature of belief to monotheism, pantheism, panentheism, nonbelief, and Igbo cosmology",
                     "order": 0,
                     "sources": "Schwitzgebel, E. (2019), 'Belief', Stanford Encyclopedia of Philosophy; Culp, J. (2017), 'Panentheism', SEP; Mbiti, J. S. (1969); Idowu, E. B. (1973), African Traditional Religion; Metuh, E. I. (1981), God and Man in African Religion.",
-                    "content": """<h2>1. The Nature of Belief</h2>
-        <p>To believe something, in the standard philosophical sense, is to take it to be the case or regard it as true. This minimal definition deliberately strips away the intensity or certainty that everyday speech often attaches to the word "belief." On this account, belief is not necessarily conscious, reflective, or deeply held; it is simply the cognitive stance of a rational agent toward a proposition.</p>
-        <p>Beliefs share five core features that matter for understanding belief systems: they are largely involuntary; they aim at truth; they are responsive to evidence; they strive toward internal coherence; and they come in <b>degrees</b> (confidence is a spectrum, not merely a binary switch). A <b>belief system</b> is therefore not just a list of claims, but an integrated, degree-graded framework through which a person or community navigates reality.</p>
-        <p>In religion and metaphysics, belief systems organize answers about ultimate reality along two primary axes: (1) the number and nature of divine entities, and (2) the relationship between the divine and the cosmos.</p>
+                    "content": """<article class="nk-belief-article" style="line-height:1.78;color:#1e293b;font-family:'Segoe UI',system-ui,-apple-system,sans-serif;max-width:960px;margin:0 auto">
 
-        <h2>2. The Spectrum of Theism</h2>
+          <!-- HERO BANNER WITH LOGO / EMBLEM -->
+          <div style="background:linear-gradient(135deg,#07362a 0%,#0a4a3a 60%,#166534 100%);color:#fff;padding:30px 28px;border-radius:18px;margin-bottom:26px;display:flex;align-items:center;gap:22px;flex-wrap:wrap;box-shadow:0 12px 28px rgba(10,74,58,0.16)">
+            <div style="width:76px;height:76px;flex-shrink:0;background:rgba(255,255,255,0.12);border:2px solid #fde047;border-radius:50%;display:flex;align-items:center;justify-content:center">
+              <svg width="44" height="44" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Nkomigbo Belief Emblem">
+                <circle cx="32" cy="32" r="26" stroke="#fde047" stroke-width="2.5"/>
+                <circle cx="32" cy="32" r="14" stroke="#ffffff" stroke-width="2" stroke-dasharray="4 3"/>
+                <circle cx="32" cy="32" r="5" fill="#fde047"/>
+                <path d="M32 6V18M32 46V58M6 32H18M46 32H58" stroke="#fde047" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div style="flex:1;min-width:240px">
+              <div style="font-size:0.78rem;text-transform:uppercase;letter-spacing:0.1em;color:#fef08a;font-weight:800;margin-bottom:6px">Nkomigbo Reference Series &bull; Belief</div>
+              <h1 style="margin:0 0 8px 0;font-size:1.75rem;font-weight:900;color:#fff;line-height:1.25">Belief Systems: An Expository Narrative</h1>
+              <p style="margin:0;color:rgba(255,255,255,0.92);font-size:0.98rem">A balanced, comparative guide to how humanity conceives ultimate reality&mdash;from classical theism and nonbelief to Igbo cosmology.</p>
+            </div>
+          </div>
 
-        <h3>2.1 Monotheism</h3>
-        <p><b>Monotheism</b> is the belief in a single, exclusive deity who is personal, ultimate, and uniquely worthy of worship—exemplified by Judaism, Christianity, Islam, ancient Egyptian Atenism, and certain strands of Zoroastrianism. Its philosophical power lies in unifying existence, providence, and moral law in one Ground. Its sharpest tension is the <b>problem of evil</b>: if God is both omnipotent and perfectly good, why does suffering exist?</p>
+          <!-- QUICK NAVIGATION / NUMBERED OUTLINE -->
+          <nav style="background:#f8fafc;border:1.5px solid #cbd5e1;border-radius:14px;padding:18px 22px;margin-bottom:32px">
+            <strong style="color:#0a4a3a;font-size:0.9rem;text-transform:uppercase;letter-spacing:0.06em;display:block;margin-bottom:12px">&#128209; Chapter Outline</strong>
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px 24px;font-size:0.9rem">
+              <div>
+                <a href="#s1" style="color:#0a4a3a;font-weight:800;text-decoration:none">1. The Nature of Belief</a>
+                <div style="padding-left:16px;font-size:0.84rem;color:#475569;margin-top:3px">
+                  <a href="#s1-1" style="color:#475569;text-decoration:none;display:block">1.1 Five Core Features of Beliefs</a>
+                  <a href="#s1-2" style="color:#475569;text-decoration:none;display:block">1.2 Two Axes of Belief Systems</a>
+                </div>
+              </div>
+              <div>
+                <a href="#s2" style="color:#0a4a3a;font-weight:800;text-decoration:none">2. The Spectrum of Theism</a>
+                <div style="padding-left:16px;font-size:0.84rem;color:#475569;margin-top:3px">
+                  <a href="#s2-1" style="color:#475569;text-decoration:none;display:block">2.1 Monotheism</a>
+                  <a href="#s2-2" style="color:#475569;text-decoration:none;display:block">2.2 Classical Theism</a>
+                  <a href="#s2-3" style="color:#475569;text-decoration:none;display:block">2.3 Henotheism and Monolatry</a>
+                  <a href="#s2-4" style="color:#475569;text-decoration:none;display:block">2.4 Polytheism</a>
+                  <a href="#s2-5" style="color:#475569;text-decoration:none;display:block">2.5 Pantheism</a>
+                  <a href="#s2-6" style="color:#475569;text-decoration:none;display:block">2.6 Panentheism</a>
+                </div>
+              </div>
+              <div>
+                <a href="#s3" style="color:#0a4a3a;font-weight:800;text-decoration:none">3. Beyond the Theistic Spectrum</a>
+                <div style="padding-left:16px;font-size:0.84rem;color:#475569;margin-top:3px">
+                  <a href="#s3-1" style="color:#475569;text-decoration:none;display:block">3.1 Dualism</a>
+                  <a href="#s3-2" style="color:#475569;text-decoration:none;display:block">3.2 Deism</a>
+                  <a href="#s3-3" style="color:#475569;text-decoration:none;display:block">3.3 Atheism and Nonbelief</a>
+                  <a href="#s3-4" style="color:#475569;text-decoration:none;display:block">3.4 Agnosticism &amp; Related Stances</a>
+                </div>
+              </div>
+              <div>
+                <a href="#s4" style="color:#0a4a3a;font-weight:800;text-decoration:none">4. Comparative Overview Matrix</a>
+                <div style="margin-top:6px"><a href="#s5" style="color:#0a4a3a;font-weight:800;text-decoration:none">5. Where Igbo Cosmology Sits</a></div>
+                <div style="padding-left:16px;font-size:0.84rem;color:#475569;margin-top:3px">
+                  <a href="#s5-1" style="color:#475569;text-decoration:none;display:block">5.1 Chukwu / Chineke</a>
+                  <a href="#s5-2" style="color:#475569;text-decoration:none;display:block">5.2 Personal Chi</a>
+                  <a href="#s5-3" style="color:#475569;text-decoration:none;display:block">5.3 Alusi &amp; Nd&#7883; Ich&#7883;e</a>
+                </div>
+                <div style="margin-top:6px"><a href="#s6" style="color:#0a4a3a;font-weight:800;text-decoration:none">6. Conclusion: Existential Orientations</a></div>
+              </div>
+            </div>
+          </nav>
 
-        <h3>2.2 Classical Theism (Distinct from Broad Monotheism)</h3>
-        <p>In philosophical theology, <b>theism</b> designates a specific conception of God as the single, personal Ground of the universe—<b>both transcendent and immanent</b>: sovereign over creation yet actively working within it. It differs from deism (transcendence without active involvement) and pantheism (immanence without distinction).</p>
+          <!-- ==================== 1 ==================== -->
+          <h2 id="s1" style="background:#ecfdf5;border-left:6px solid #0a4a3a;padding:12px 18px;border-radius:8px;margin:36px 0 16px 0;color:#0a4a3a;font-size:1.35rem;font-weight:800;display:flex;align-items:center;gap:12px;flex-wrap:wrap">
+            <span style="background:#0a4a3a;color:#fde047;font-size:0.9rem;min-width:34px;text-align:center;padding:3px 10px;border-radius:8px;font-weight:900">1</span>
+            <span>The Nature of Belief</span>
+          </h2>
+          <p>To believe something, in the standard philosophical sense, is to take it to be the case or regard it as true. This minimal definition deliberately strips away the intensity or certainty that everyday speech often attaches to the word <em>&ldquo;belief.&rdquo;</em> On this account, belief is not necessarily conscious, reflective, or deeply held; it is simply the cognitive stance of a rational agent toward a proposition.</p>
 
-        <h3>2.3 Henotheism and Monolatry</h3>
-        <p><b>Henotheism</b> acknowledges a supreme deity (or a plurality of lesser spiritual powers) while devoting primary reverence to one supreme God. <b>Monolatry</b> goes a step further, permitting belief that other deities exist while insisting that a community worship only one. These categories are essential for understanding ancient Near Eastern traditions as well as many African indigenous cosmologies—including Igbo concepts of <em>Chukwu</em> alongside <em>Alusi</em> and ancestors.</p>
+          <div id="s1-1" style="margin:20px 0 18px 18px;padding-left:16px;border-left:3px solid #a7f3d0">
+            <h3 style="margin:0 0 10px 0;color:#0a4a3a;font-size:1.12rem;font-weight:800;display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+              <span style="background:#d1fae5;color:#065f46;font-size:0.8rem;padding:2px 9px;border-radius:6px;font-weight:800">1.1</span>
+              <span>Five Core Features of Beliefs</span>
+            </h3>
+            <ul style="margin:0;padding-left:20px">
+              <li style="margin-bottom:5px"><strong>Involuntary:</strong> Not normally switched on or off by direct willpower.</li>
+              <li style="margin-bottom:5px"><strong>Truth-aimed:</strong> Oriented toward representing reality accurately.</li>
+              <li style="margin-bottom:5px"><strong>Evidence-sensitive:</strong> Shaped and revised by experience, testimony, and reason.</li>
+              <li style="margin-bottom:5px"><strong>Coherence-seeking:</strong> Subject to an ideal of internal consistency.</li>
+              <li><strong>Degree-graded:</strong> Held weakly or strongly on a spectrum of confidence&mdash;not merely binary.</li>
+            </ul>
+          </div>
 
-        <h3>2.4 Polytheism</h3>
-        <p><b>Polytheism</b> affirms a plurality of distinct gods, each with its own domain, character, and sphere of influence—as seen in classical Greek, Roman, Mesopotamian, Norse, and many Hindu and East Asian traditions. Rather than a "primitive" stage, polytheism offers a coherent way to explain the diversity of human experience and diffuses the monotheistic problem of evil, since no single deity is unlimited. Its philosophical tension is <b>ultimacy</b>: if each god is limited by others, none is truly absolute.</p>
+          <div id="s1-2" style="margin:20px 0 18px 18px;padding-left:16px;border-left:3px solid #a7f3d0">
+            <h3 style="margin:0 0 10px 0;color:#0a4a3a;font-size:1.12rem;font-weight:800;display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+              <span style="background:#d1fae5;color:#065f46;font-size:0.8rem;padding:2px 9px;border-radius:6px;font-weight:800">1.2</span>
+              <span>Two Axes of Belief Systems</span>
+            </h3>
+            <p style="margin:0 0 8px 0">A <strong>belief system</strong> is an integrated, evidence-sensitive, degree-graded cognitive structure through which an agent navigates reality. In religion and metaphysics, belief systems organize answers about ultimate reality along two primary axes:</p>
+            <ol style="padding-left:22px;margin:0">
+              <li style="margin-bottom:5px"><strong>The number and nature</strong> of divine entities.</li>
+              <li><strong>The relationship</strong> between the divine and the cosmos.</li>
+            </ol>
+          </div>
 
-        <h3>2.5 Pantheism</h3>
-        <p><b>Pantheism</b> (Greek <em>pan</em> + <em>theos</em>, "all is God") holds that God and Nature are identical. Articulated rigorously by Baruch Spinoza—and echoed in the Upanishads, Daoist metaphysics, and Stoicism—pantheism sees mind and matter as attributes of one infinite substance. Its tension is <b>moral distinction</b>: if everything is divine, drawing a sharp ontological line between good and evil becomes difficult.</p>
+          <!-- INLINE SVG SPECTRUM DIAGRAM -->
+          <figure style="margin:28px 0;background:#ffffff;border:1.5px solid #e2e8f0;border-radius:14px;padding:20px;text-align:center;box-shadow:0 4px 14px rgba(15,23,42,0.04)">
+            <svg viewBox="0 0 760 220" width="100%" style="max-width:740px;height:auto" role="img" aria-label="Spectrum of Belief Systems Diagram">
+              <defs>
+                <linearGradient id="nkSpec" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#334155"/>
+                  <stop offset="35%" stop-color="#0a4a3a"/>
+                  <stop offset="68%" stop-color="#b45309"/>
+                  <stop offset="100%" stop-color="#5b2c6f"/>
+                </linearGradient>
+              </defs>
+              <text x="380" y="28" text-anchor="middle" font-size="16" font-weight="800" fill="#0a4a3a">The Conceptual Spectrum of Ultimate Reality</text>
+              <rect x="40" y="88" width="680" height="16" rx="8" fill="url(#nkSpec)"/>
+              <circle cx="80" cy="96" r="10" fill="#fff" stroke="#334155" stroke-width="3"/>
+              <text x="80" y="68" text-anchor="middle" font-size="12" font-weight="700" fill="#334155">Atheism</text>
+              <text x="80" y="132" text-anchor="middle" font-size="10.5" fill="#64748b">Nature alone</text>
+              <circle cx="195" cy="96" r="10" fill="#fff" stroke="#475569" stroke-width="3"/>
+              <text x="195" y="68" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">Agnosticism</text>
+              <text x="195" y="132" text-anchor="middle" font-size="10.5" fill="#64748b">Unknown</text>
+              <circle cx="315" cy="96" r="10" fill="#fff" stroke="#0f766e" stroke-width="3"/>
+              <text x="315" y="68" text-anchor="middle" font-size="12" font-weight="700" fill="#0f766e">Deism</text>
+              <text x="315" y="132" text-anchor="middle" font-size="10.5" fill="#64748b">Transcendent</text>
+              <text x="315" y="146" text-anchor="middle" font-size="10.5" fill="#64748b">only</text>
+              <circle cx="440" cy="96" r="10" fill="#fff" stroke="#0a4a3a" stroke-width="3"/>
+              <text x="440" y="68" text-anchor="middle" font-size="12" font-weight="700" fill="#0a4a3a">Theism</text>
+              <text x="440" y="132" text-anchor="middle" font-size="10.5" fill="#64748b">Transcendent</text>
+              <text x="440" y="146" text-anchor="middle" font-size="10.5" fill="#64748b">+ Active</text>
+              <circle cx="565" cy="96" r="10" fill="#fff" stroke="#b45309" stroke-width="3"/>
+              <text x="565" y="68" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">Panentheism</text>
+              <text x="565" y="132" text-anchor="middle" font-size="10.5" fill="#64748b">Cosmos in God</text>
+              <circle cx="680" cy="96" r="10" fill="#fff" stroke="#5b2c6f" stroke-width="3"/>
+              <text x="680" y="68" text-anchor="middle" font-size="12" font-weight="700" fill="#5b2c6f">Pantheism</text>
+              <text x="680" y="132" text-anchor="middle" font-size="10.5" fill="#64748b">All is God</text>
+              <line x1="40" y1="184" x2="720" y2="184" stroke="#cbd5e1" stroke-width="1.5"/>
+              <text x="80" y="204" text-anchor="middle" font-size="11" fill="#475569">&larr; Natural Immanence Only</text>
+              <text x="380" y="204" text-anchor="middle" font-size="11" fill="#0a4a3a">Distinct Personal Ground</text>
+              <text x="660" y="204" text-anchor="middle" font-size="11" fill="#5b2c6f">Total Divine Immanence &rarr;</text>
+            </svg>
+            <figcaption style="font-size:0.86rem;color:#64748b;margin-top:8px"><strong>Figure 1:</strong> How major metaphysical positions arrange themselves between natural sufficiency, divine transcendence, and total immanence.</figcaption>
+          </figure>
 
-        <h3>2.6 Panentheism</h3>
-        <p><b>Panentheism</b> (<em>pan</em> + <em>en</em> + <em>theos</em>, "all-in-God") positions itself between classical theism and pantheism. The cosmos exists <em>within</em> God, yet God is more than the cosmos—an asymmetric relationship often illustrated by how winds move through open space without confining space itself. Found in the <em>Bhagavad-Gita</em>, Christian mysticism, Kabbalah, Sufism, and process theology, panentheism preserves both transcendence and intimacy while facing the challenge of defining "in" with conceptual precision.</p>
+          <!-- ==================== 2 ==================== -->
+          <h2 id="s2" style="background:#ecfdf5;border-left:6px solid #0a4a3a;padding:12px 18px;border-radius:8px;margin:38px 0 18px 0;color:#0a4a3a;font-size:1.35rem;font-weight:800;display:flex;align-items:center;gap:12px;flex-wrap:wrap">
+            <span style="background:#0a4a3a;color:#fde047;font-size:0.9rem;min-width:34px;text-align:center;padding:3px 10px;border-radius:8px;font-weight:900">2</span>
+            <span>The Spectrum of Theism</span>
+          </h2>
 
-        <h2>3. Beyond the Theistic Spectrum</h2>
+          <div id="s2-1" style="margin:20px 0 18px 18px;padding-left:16px;border-left:3px solid #a7f3d0">
+            <h3 style="margin:0 0 8px 0;color:#0a4a3a;font-size:1.12rem;font-weight:800;display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+              <span style="background:#d1fae5;color:#065f46;font-size:0.8rem;padding:2px 9px;border-radius:6px;font-weight:800">2.1</span>
+              <span>Monotheism</span>
+            </h3>
+            <p style="margin:0 0 8px 0"><strong>Monotheism</strong> is the belief in a single, exclusive deity who is personal, ultimate, and uniquely worthy of worship. Paradigmatic examples include Judaism, Christianity, and Islam, alongside ancient Egyptian Atenism and strands of Zoroastrianism.</p>
+            <ul style="margin:0;padding-left:20px">
+              <li style="margin-bottom:4px"><strong>Core strength:</strong> Unifies creation, providence, and moral law in one Ground.</li>
+              <li><strong>Core tension:</strong> Generates the <strong>problem of evil</strong> in its sharpest form&mdash;if God is omnipotent and perfectly good, why does suffering persist?</li>
+            </ul>
+          </div>
 
-        <h3>3.1 Dualism</h3>
-        <p><b>Dualism</b> posits two co-eternal, opposing principles—such as Good and Evil or Spirit and Matter (seen in classical Zoroastrianism, Manichaeism, and Gnostic schools). It takes evil seriously as a real, positive force rather than a mere absence of good, but at the cost of unity: if evil is eternal, final redemption becomes harder to secure.</p>
+          <div id="s2-2" style="margin:20px 0 18px 18px;padding-left:16px;border-left:3px solid #a7f3d0">
+            <h3 style="margin:0 0 8px 0;color:#0a4a3a;font-size:1.12rem;font-weight:800;display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+              <span style="background:#d1fae5;color:#065f46;font-size:0.8rem;padding:2px 9px;border-radius:6px;font-weight:800">2.2</span>
+              <span>Classical Theism (Distinct from Broad Monotheism)</span>
+            </h3>
+            <p style="margin:0">In philosophical theology, <strong>theism</strong> often designates a more specific conception: a single, personal Ground of the universe who is <strong>both transcendent and immanent</strong>&mdash;sovereign over creation yet actively at work within it. It occupies a middle ground between <em>deism</em> (transcendence without active involvement) and <em>pantheism</em> (immanence without distinction).</p>
+          </div>
 
-        <h3>3.2 Deism</h3>
-        <p><b>Deism</b> affirms a Creator or First Cause who designs the cosmos and sets natural laws in motion, then steps back without ongoing miracles or special revelation. Prominent during the Enlightenment, deism preserves rational order and transcendence at the cost of personal providence and relationship.</p>
+          <div id="s2-3" style="margin:20px 0 18px 18px;padding-left:16px;border-left:3px solid #a7f3d0">
+            <h3 style="margin:0 0 8px 0;color:#0a4a3a;font-size:1.12rem;font-weight:800;display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+              <span style="background:#d1fae5;color:#065f46;font-size:0.8rem;padding:2px 9px;border-radius:6px;font-weight:800">2.3</span>
+              <span>Henotheism and Monolatry</span>
+            </h3>
+            <p style="margin:0"><strong>Henotheism</strong> acknowledges one supreme deity alongside a plurality of lesser spiritual powers, while <strong>monolatry</strong> permits belief that other deities exist while devoting exclusive worship to one. These categories are vital for understanding ancient Near Eastern traditions and many African indigenous cosmologies.</p>
+          </div>
 
-        <h3>3.3 Atheism and Nonbelief</h3>
-        <p><b>Atheism</b> rejects the existence of gods and takes multiple forms—including academic atheists, activist atheists, antitheists (who critique religion directly), non-theists (who simply lack belief), and ritual atheists (who participate in traditions for community value). Grounded in naturalism, materialism, or skepticism, atheism argues that nature requires no divine hypothesis—while placing full responsibility for meaning and ethics on human agents.</p>
+          <div id="s2-4" style="margin:20px 0 18px 18px;padding-left:16px;border-left:3px solid #a7f3d0">
+            <h3 style="margin:0 0 8px 0;color:#0a4a3a;font-size:1.12rem;font-weight:800;display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+              <span style="background:#d1fae5;color:#065f46;font-size:0.8rem;padding:2px 9px;border-radius:6px;font-weight:800">2.4</span>
+              <span>Polytheism</span>
+            </h3>
+            <p style="margin:0 0 8px 0"><strong>Polytheism</strong> affirms a plurality of distinct gods, each with its own domain, personality, and sphere of influence&mdash;encompassing Greek, Roman, Mesopotamian, Norse, Celtic, Hindu, and Chinese folk traditions.</p>
+            <ul style="margin:0;padding-left:20px">
+              <li style="margin-bottom:4px"><strong>Core strength:</strong> Reflects the rich diversity of human experience (war and peace, fertility and famine) and diffuses the monotheistic problem of evil.</li>
+              <li><strong>Core tension:</strong> <strong>Ultimacy</strong>&mdash;if each deity is limited by others, none is truly absolute.</li>
+            </ul>
+          </div>
 
-        <h3>3.4 Agnosticism, Apatheism, and Ignosticism</h3>
-        <p><b>Agnosticism</b> is primarily a claim about <em>knowledge</em>: the existence of God is unknown or unknowable, warranting suspended judgment (either provisionally pending evidence or as a principled limit of human reason). Related stances include <b>apatheism</b> (pragmatic indifference to whether deities exist) and <b>ignosticism</b> (the view that the question cannot even be answered until the word "God" is defined clearly).</p>
+          <div id="s2-5" style="margin:20px 0 18px 18px;padding-left:16px;border-left:3px solid #a7f3d0">
+            <h3 style="margin:0 0 8px 0;color:#0a4a3a;font-size:1.12rem;font-weight:800;display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+              <span style="background:#d1fae5;color:#065f46;font-size:0.8rem;padding:2px 9px;border-radius:6px;font-weight:800">2.5</span>
+              <span>Pantheism</span>
+            </h3>
+            <p style="margin:0"><strong>Pantheism</strong> (from Greek <em>pan</em>, &ldquo;all,&rdquo; and <em>theos</em>, &ldquo;God&rdquo;) teaches that God and Nature are identical. Articulated rigorously by Baruch Spinoza&mdash;and echoed in the Upanishads, Daoist metaphysics, and Stoicism&mdash;pantheism views mind and matter as different attributes of one infinite substance. Its central tension is <strong>moral distinction</strong>: if everything is divine, distinguishing good from evil becomes ontologically difficult.</p>
+          </div>
 
-        <h2>4. Comparative Overview Matrix</h2>
-        <table style="width:100%;border-collapse:collapse;margin:16px 0;font-size:0.92rem">
-          <thead>
-            <tr style="background:#0a4a3a;color:#fff;text-align:left">
-              <th style="padding:10px;border:1px solid #d1fae5">Position</th>
-              <th style="padding:10px;border:1px solid #d1fae5">What Is Ultimate?</th>
-              <th style="padding:10px;border:1px solid #d1fae5">Primary Insight</th>
-              <th style="padding:10px;border:1px solid #d1fae5">Core Tension</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><td style="padding:8px;border:1px solid #e2e8f0"><b>Monotheism / Theism</b></td><td style="padding:8px;border:1px solid #e2e8f0">One personal God</td><td style="padding:8px;border:1px solid #e2e8f0">Unity of truth &amp; moral order</td><td style="padding:8px;border:1px solid #e2e8f0">Problem of evil</td></tr>
-            <tr style="background:#f8fafc"><td style="padding:8px;border:1px solid #e2e8f0"><b>Henotheism</b></td><td style="padding:8px;border:1px solid #e2e8f0">One supreme God over lesser powers</td><td style="padding:8px;border:1px solid #e2e8f0">Balances unity with local mediation</td><td style="padding:8px;border:1px solid #e2e8f0">Boundary of devotion</td></tr>
-            <tr><td style="padding:8px;border:1px solid #e2e8f0"><b>Polytheism</b></td><td style="padding:8px;border:1px solid #e2e8f0">Many distinct deities</td><td style="padding:8px;border:1px solid #e2e8f0">Honors diversity of experience</td><td style="padding:8px;border:1px solid #e2e8f0">No single absolute</td></tr>
-            <tr style="background:#f8fafc"><td style="padding:8px;border:1px solid #e2e8f0"><b>Pantheism</b></td><td style="padding:8px;border:1px solid #e2e8f0">God = Nature / Reality</td><td style="padding:8px;border:1px solid #e2e8f0">Total sacredness of the cosmos</td><td style="padding:8px;border:1px solid #e2e8f0">Blurring good vs. evil</td></tr>
-            <tr><td style="padding:8px;border:1px solid #e2e8f0"><b>Panentheism</b></td><td style="padding:8px;border:1px solid #e2e8f0">Cosmos exists <em>in</em> God</td><td style="padding:8px;border:1px solid #e2e8f0">Transcendence + intimacy</td><td style="padding:8px;border:1px solid #e2e8f0">Defining "inclusion"</td></tr>
-            <tr style="background:#f8fafc"><td style="padding:8px;border:1px solid #e2e8f0"><b>Dualism</b></td><td style="padding:8px;border:1px solid #e2e8f0">Two opposing eternal forces</td><td style="padding:8px;border:1px solid #e2e8f0">Takes evil seriously</td><td style="padding:8px;border:1px solid #e2e8f0">Redemption &amp; unity</td></tr>
-            <tr><td style="padding:8px;border:1px solid #e2e8f0"><b>Deism</b></td><td style="padding:8px;border:1px solid #e2e8f0">Non-intervening Creator</td><td style="padding:8px;border:1px solid #e2e8f0">Reconciles order &amp; science</td><td style="padding:8px;border:1px solid #e2e8f0">Absence of providence</td></tr>
-            <tr style="background:#f8fafc"><td style="padding:8px;border:1px solid #e2e8f0"><b>Atheism</b></td><td style="padding:8px;border:1px solid #e2e8f0">Nature alone</td><td style="padding:8px;border:1px solid #e2e8f0">Natural sufficiency &amp; autonomy</td><td style="padding:8px;border:1px solid #e2e8f0">Grounding objective meaning</td></tr>
-            <tr><td style="padding:8px;border:1px solid #e2e8f0"><b>Agnosticism</b></td><td style="padding:8px;border:1px solid #e2e8f0">Unknown / unknowable</td><td style="padding:8px;border:1px solid #e2e8f0">Epistemic humility</td><td style="padding:8px;border:1px solid #e2e8f0">Inconclusive stance</td></tr>
-          </tbody>
-        </table>
+          <div id="s2-6" style="margin:20px 0 18px 18px;padding-left:16px;border-left:3px solid #a7f3d0">
+            <h3 style="margin:0 0 8px 0;color:#0a4a3a;font-size:1.12rem;font-weight:800;display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+              <span style="background:#d1fae5;color:#065f46;font-size:0.8rem;padding:2px 9px;border-radius:6px;font-weight:800">2.6</span>
+              <span>Panentheism</span>
+            </h3>
+            <p style="margin:0 0 10px 0"><strong>Panentheism</strong> (<em>pan</em> + <em>en</em> + <em>theos</em>, &ldquo;all-in-God&rdquo;) sits deliberately between classical theism and pantheism. The cosmos exists <em>within</em> God, yet God is more than the cosmos.</p>
+            <blockquote style="background:#fffbeb;border-left:4px solid #d4a017;padding:12px 18px;margin:12px 0;border-radius:8px;font-style:italic;color:#78350f;font-weight:500">
+              &ldquo;The cosmos is in God as the winds move in space&mdash;present everywhere, yet not confining the space itself.&rdquo;
+            </blockquote>
+            <p style="margin:0">Found in the <em>Bhagavad-Gita</em>, Christian mysticism, Kabbalah, Sufism, and process theology, panentheism preserves both intimacy and transcendence while facing the challenge of defining &ldquo;inclusion&rdquo; with precision.</p>
+          </div>
 
-        <h2>5. Where Does Igbo Cosmology Sit on This Spectrum?</h2>
-        <p>Traditional Igbo worldview resists being forced neatly into European labels like "polytheism" or "animism." Scholars such as E. Bolaji Idowu and Emefie Ikenga-Metuh describe it as a form of <b>diffused monotheism</b> or <b>relational panentheism</b>:</p>
-        <ul>
-          <li><b>Chukwu / Chineke (Supreme Source):</b> One ultimate creative Ground—never represented by an idol or confined to a single shrine.</li>
-          <li><b>Personal Chi (Immanent Spark):</b> Every individual carries a unique divine portion, making the relationship with ultimate reality both deeply personal and co-creative (<em>Onye kwe, Chi ya ekwe</em>).</li>
-          <li><b>Alusi &amp; Ndị Ichịe (Mediating Forces):</b> Spiritual agents and honored ancestors govern ecological and moral domains under <em>Ala</em> (the Earth) and <em>Omenala</em>, echoing aspects of henotheistic mediation without displacing the supremacy of Chukwu.</li>
-        </ul>
+          <!-- ==================== 3 ==================== -->
+          <h2 id="s3" style="background:#ecfdf5;border-left:6px solid #0a4a3a;padding:12px 18px;border-radius:8px;margin:38px 0 18px 0;color:#0a4a3a;font-size:1.35rem;font-weight:800;display:flex;align-items:center;gap:12px;flex-wrap:wrap">
+            <span style="background:#0a4a3a;color:#fde047;font-size:0.9rem;min-width:34px;text-align:center;padding:3px 10px;border-radius:8px;font-weight:900">3</span>
+            <span>Beyond the Theistic Spectrum</span>
+          </h2>
 
-        <h2>6. Conclusion: Belief Systems as Existential Orientations</h2>
-        <p>The spectrum of belief systems is not a ladder from error to truth, nor a progression from primitive to advanced. Each position is a lived existential posture—trust and submission (monotheism), negotiation and balance (polytheism and henotheism), identification and contemplation (pantheism), participation and communion (panentheism), or autonomy and responsibility (atheism).</p>
-        <p>The philosophical task—and Nkomigbo's goal in this Belief section—is not to declare a hasty winner, but to understand the internal logic of each worldview, the insights it preserves, and the costs it incurs.</p>""",
+          <div id="s3-1" style="margin:20px 0 18px 18px;padding-left:16px;border-left:3px solid #a7f3d0">
+            <h3 style="margin:0 0 8px 0;color:#0a4a3a;font-size:1.12rem;font-weight:800;display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+              <span style="background:#d1fae5;color:#065f46;font-size:0.8rem;padding:2px 9px;border-radius:6px;font-weight:800">3.1</span>
+              <span>Dualism</span>
+            </h3>
+            <p style="margin:0">Posits two co-eternal, antagonistic principles&mdash;Good and Evil or Spirit and Matter (Zoroastrianism, Manichaeism, Gnosticism). <strong>Key cost:</strong> takes evil seriously as a positive force, though final redemption becomes harder to secure.</p>
+          </div>
+
+          <div id="s3-2" style="margin:20px 0 18px 18px;padding-left:16px;border-left:3px solid #a7f3d0">
+            <h3 style="margin:0 0 8px 0;color:#0a4a3a;font-size:1.12rem;font-weight:800;display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+              <span style="background:#d1fae5;color:#065f46;font-size:0.8rem;padding:2px 9px;border-radius:6px;font-weight:800">3.2</span>
+              <span>Deism</span>
+            </h3>
+            <p style="margin:0">Affirms a Creator who designs the cosmos and sets natural laws in motion, then withdraws without miracles or special revelation. <strong>Historical role:</strong> flourished in the Enlightenment to harmonize order and science.</p>
+          </div>
+
+          <div id="s3-3" style="margin:20px 0 18px 18px;padding-left:16px;border-left:3px solid #a7f3d0">
+            <h3 style="margin:0 0 8px 0;color:#0a4a3a;font-size:1.12rem;font-weight:800;display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+              <span style="background:#d1fae5;color:#065f46;font-size:0.8rem;padding:2px 9px;border-radius:6px;font-weight:800">3.3</span>
+              <span>Atheism and Nonbelief</span>
+            </h3>
+            <p style="margin:0">Rejects the existence of gods across diverse types: academic, activist, antitheist, non-theist, and ritual atheists. <strong>Positive claim:</strong> nature is sufficient to explain itself without a divine hypothesis.</p>
+          </div>
+
+          <div id="s3-4" style="margin:20px 0 18px 18px;padding-left:16px;border-left:3px solid #a7f3d0">
+            <h3 style="margin:0 0 8px 0;color:#0a4a3a;font-size:1.12rem;font-weight:800;display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+              <span style="background:#d1fae5;color:#065f46;font-size:0.8rem;padding:2px 9px;border-radius:6px;font-weight:800">3.4</span>
+              <span>Agnosticism and Related Stances</span>
+            </h3>
+            <p style="margin:0">A claim about the <em>limits of knowledge</em>: God&rsquo;s existence is unknown or unknowable. <strong>Related stances:</strong> <em>apatheism</em> (pragmatic indifference) and <em>ignosticism</em> (the term &ldquo;God&rdquo; requires clearer definition first).</p>
+          </div>
+
+          <!-- ==================== 4 ==================== -->
+          <h2 id="s4" style="background:#ecfdf5;border-left:6px solid #0a4a3a;padding:12px 18px;border-radius:8px;margin:38px 0 16px 0;color:#0a4a3a;font-size:1.35rem;font-weight:800;display:flex;align-items:center;gap:12px;flex-wrap:wrap">
+            <span style="background:#0a4a3a;color:#fde047;font-size:0.9rem;min-width:34px;text-align:center;padding:3px 10px;border-radius:8px;font-weight:900">4</span>
+            <span>Comparative Overview Matrix</span>
+          </h2>
+          <p>The table below compares each belief system at a glance by its core claim, its chief philosophical insight, and the tension it must address:</p>
+          <div style="overflow-x:auto;border-radius:10px;border:1px solid #cbd5e1;margin:16px 0 26px 0">
+            <table style="width:100%;border-collapse:collapse;font-size:0.92rem">
+              <thead>
+                <tr style="background:#0a4a3a;color:#fff;text-align:left">
+                  <th style="padding:11px 12px;border-bottom:2px solid #fde047">Position</th>
+                  <th style="padding:11px 12px;border-bottom:2px solid #fde047">What Is Ultimate?</th>
+                  <th style="padding:11px 12px;border-bottom:2px solid #fde047">Primary Insight</th>
+                  <th style="padding:11px 12px;border-bottom:2px solid #fde047">Core Tension</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td style="padding:9px 12px;border-bottom:1px solid #e2e8f0"><strong>Monotheism / Theism</strong></td><td style="padding:9px 12px;border-bottom:1px solid #e2e8f0">One personal God</td><td style="padding:9px 12px;border-bottom:1px solid #e2e8f0">Unity of truth &amp; moral order</td><td style="padding:9px 12px;border-bottom:1px solid #e2e8f0">Problem of evil</td></tr>
+                <tr style="background:#f8fafc"><td style="padding:9px 12px;border-bottom:1px solid #e2e8f0"><strong>Henotheism</strong></td><td style="padding:9px 12px;border-bottom:1px solid #e2e8f0">One supreme God over lesser powers</td><td style="padding:9px 12px;border-bottom:1px solid #e2e8f0">Balances unity with mediation</td><td style="padding:9px 12px;border-bottom:1px solid #e2e8f0">Boundary of devotion</td></tr>
+                <tr><td style="padding:9px 12px;border-bottom:1px solid #e2e8f0"><strong>Polytheism</strong></td><td style="padding:9px 12px;border-bottom:1px solid #e2e8f0">Many distinct deities</td><td style="padding:9px 12px;border-bottom:1px solid #e2e8f0">Honors diversity of experience</td><td style="padding:9px 12px;border-bottom:1px solid #e2e8f0">No single absolute</td></tr>
+                <tr style="background:#f8fafc"><td style="padding:9px 12px;border-bottom:1px solid #e2e8f0"><strong>Pantheism</strong></td><td style="padding:9px 12px;border-bottom:1px solid #e2e8f0">God = Nature / Reality</td><td style="padding:9px 12px;border-bottom:1px solid #e2e8f0">Total sacredness of the cosmos</td><td style="padding:9px 12px;border-bottom:1px solid #e2e8f0">Blurring good vs. evil</td></tr>
+                <tr><td style="padding:9px 12px;border-bottom:1px solid #e2e8f0"><strong>Panentheism</strong></td><td style="padding:9px 12px;border-bottom:1px solid #e2e8f0">Cosmos exists <em>in</em> God</td><td style="padding:9px 12px;border-bottom:1px solid #e2e8f0">Transcendence + intimacy</td><td style="padding:9px 12px;border-bottom:1px solid #e2e8f0">Defining &ldquo;inclusion&rdquo;</td></tr>
+                <tr style="background:#f8fafc"><td style="padding:9px 12px;border-bottom:1px solid #e2e8f0"><strong>Dualism</strong></td><td style="padding:9px 12px;border-bottom:1px solid #e2e8f0">Two opposing eternal forces</td><td style="padding:9px 12px;border-bottom:1px solid #e2e8f0">Takes evil seriously</td><td style="padding:9px 12px;border-bottom:1px solid #e2e8f0">Redemption &amp; unity</td></tr>
+                <tr><td style="padding:9px 12px;border-bottom:1px solid #e2e8f0"><strong>Deism</strong></td><td style="padding:9px 12px;border-bottom:1px solid #e2e8f0">Non-intervening Creator</td><td style="padding:9px 12px;border-bottom:1px solid #e2e8f0">Reconciles order &amp; science</td><td style="padding:9px 12px;border-bottom:1px solid #e2e8f0">Absence of providence</td></tr>
+                <tr style="background:#f8fafc"><td style="padding:9px 12px;border-bottom:1px solid #e2e8f0"><strong>Atheism</strong></td><td style="padding:9px 12px;border-bottom:1px solid #e2e8f0">Nature alone</td><td style="padding:9px 12px;border-bottom:1px solid #e2e8f0">Natural sufficiency &amp; autonomy</td><td style="padding:9px 12px;border-bottom:1px solid #e2e8f0">Grounding objective meaning</td></tr>
+                <tr><td style="padding:9px 12px"><strong>Agnosticism</strong></td><td style="padding:9px 12px">Unknown / unknowable</td><td style="padding:9px 12px">Epistemic humility</td><td style="padding:9px 12px">Inconclusive stance</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- ==================== 5 ==================== -->
+          <h2 id="s5" style="background:#ecfdf5;border-left:6px solid #0a4a3a;padding:12px 18px;border-radius:8px;margin:38px 0 16px 0;color:#0a4a3a;font-size:1.35rem;font-weight:800;display:flex;align-items:center;gap:12px;flex-wrap:wrap">
+            <span style="background:#0a4a3a;color:#fde047;font-size:0.9rem;min-width:34px;text-align:center;padding:3px 10px;border-radius:8px;font-weight:900">5</span>
+            <span>Where Does Igbo Cosmology Sit on This Spectrum?</span>
+          </h2>
+          <p>Traditional Igbo worldview resists being forced neatly into European labels like &ldquo;polytheism&rdquo; or &ldquo;animism.&rdquo; Scholars such as E. Bolaji Idowu and Emefie Ikenga-Metuh describe it as a form of <strong>diffused monotheism</strong> or <strong>relational panentheism</strong>:</p>
+
+          <figure style="margin:22px 0;background:#fffbeb;border:1.5px solid #fcd34d;border-radius:14px;padding:18px;text-align:center">
+            <svg viewBox="0 0 600 260" width="100%" style="max-width:560px;height:auto" role="img" aria-label="Igbo Cosmological Concentric Diagram">
+              <circle cx="300" cy="130" r="112" fill="#fef3c7" stroke="#d4a017" stroke-width="2.5"/>
+              <text x="300" y="42" text-anchor="middle" font-size="13" font-weight="800" fill="#78350f">CHUKWU / CHINEKE (Supreme Source)</text>
+              <circle cx="300" cy="138" r="76" fill="#ecfdf5" stroke="#0a4a3a" stroke-width="2"/>
+              <text x="300" y="84" text-anchor="middle" font-size="12" font-weight="700" fill="#0a4a3a">Alusi &amp; Nd&#7883; Ich&#7883;e (Mediating Forces)</text>
+              <text x="300" y="100" text-anchor="middle" font-size="10.5" fill="#475569">Ala (Earth) &bull; Omenala &bull; Four Market Days</text>
+              <circle cx="300" cy="154" r="38" fill="#0a4a3a"/>
+              <text x="300" y="150" text-anchor="middle" font-size="12" font-weight="700" fill="#fde047">Personal Chi</text>
+              <text x="300" y="166" text-anchor="middle" font-size="9.5" fill="#fff">Immanent Spark</text>
+            </svg>
+            <figcaption style="font-size:0.86rem;color:#78350f;margin-top:6px"><strong>Figure 2:</strong> Concentric model of Igbo cosmology&mdash;one ultimate Source (<em>Chukwu</em>), moral and ecological mediation (<em>Alusi &amp; Nd&#7883; Ich&#7883;e</em>), and the personal divine spark (<em>Chi</em>).</figcaption>
+          </figure>
+
+          <div id="s5-1" style="margin:18px 0 16px 18px;padding-left:16px;border-left:3px solid #a7f3d0">
+            <h3 style="margin:0 0 6px 0;color:#0a4a3a;font-size:1.12rem;font-weight:800;display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+              <span style="background:#d1fae5;color:#065f46;font-size:0.8rem;padding:2px 9px;border-radius:6px;font-weight:800">5.1</span>
+              <span>Chukwu / Chineke (Supreme Source)</span>
+            </h3>
+            <p style="margin:0">One ultimate creative Ground&mdash;never represented by an idol or confined to a single shrine.</p>
+          </div>
+
+          <div id="s5-2" style="margin:18px 0 16px 18px;padding-left:16px;border-left:3px solid #a7f3d0">
+            <h3 style="margin:0 0 6px 0;color:#0a4a3a;font-size:1.12rem;font-weight:800;display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+              <span style="background:#d1fae5;color:#065f46;font-size:0.8rem;padding:2px 9px;border-radius:6px;font-weight:800">5.2</span>
+              <span>Personal Chi (Immanent Spark)</span>
+            </h3>
+            <p style="margin:0">Every individual carries a unique divine portion, making the relationship with ultimate reality both deeply personal and co-creative (<em>Onye kwe, Chi ya ekwe</em>).</p>
+          </div>
+
+          <div id="s5-3" style="margin:18px 0 18px 18px;padding-left:16px;border-left:3px solid #a7f3d0">
+            <h3 style="margin:0 0 6px 0;color:#0a4a3a;font-size:1.12rem;font-weight:800;display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+              <span style="background:#d1fae5;color:#065f46;font-size:0.8rem;padding:2px 9px;border-radius:6px;font-weight:800">5.3</span>
+              <span>Alusi &amp; Nd&#7883; Ich&#7883;e (Mediating Forces)</span>
+            </h3>
+            <p style="margin:0">Spiritual agents and honored ancestors govern ecological and moral domains under <em>Ala</em> (the Earth) and <em>Omenala</em>, echoing henotheistic mediation without displacing the supremacy of Chukwu.</p>
+          </div>
+
+          <!-- ==================== 6 ==================== -->
+          <h2 id="s6" style="background:#ecfdf5;border-left:6px solid #0a4a3a;padding:12px 18px;border-radius:8px;margin:38px 0 16px 0;color:#0a4a3a;font-size:1.35rem;font-weight:800;display:flex;align-items:center;gap:12px;flex-wrap:wrap">
+            <span style="background:#0a4a3a;color:#fde047;font-size:0.9rem;min-width:34px;text-align:center;padding:3px 10px;border-radius:8px;font-weight:900">6</span>
+            <span>Conclusion: Belief Systems as Existential Orientations</span>
+          </h2>
+          <p>The spectrum of belief systems is not a ladder from error to truth, nor a progression from primitive to advanced. Each position is a lived existential posture:</p>
+
+          <div style="background:#f8fafc;border:1.5px solid #e2e8f0;border-radius:12px;padding:16px 22px;margin:16px 0">
+            <strong style="color:#0a4a3a;display:block;margin-bottom:8px">Summary of Existential Postures</strong>
+            <ul style="margin:0;padding-left:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:6px 18px">
+              <li><strong>Monotheism:</strong> trust and submission.</li>
+              <li><strong>Polytheism &amp; Henotheism:</strong> negotiation and balance.</li>
+              <li><strong>Pantheism:</strong> identification and contemplation.</li>
+              <li><strong>Panentheism:</strong> participation and communion.</li>
+              <li><strong>Atheism:</strong> autonomy and human responsibility.</li>
+            </ul>
+          </div>
+
+          <p>The philosophical task&mdash;and Nkomigbo&rsquo;s goal in this <strong>Belief</strong> section&mdash;is not to declare a hasty winner, but to understand the internal logic of each worldview, the insights it preserves, and the costs it incurs.</p>
+
+        </article>""",
                 },
             ],
     "esoterism": [
