@@ -1,15 +1,133 @@
-# subjects/views.py - List 21 subjects, 121 pages
-from django.shortcuts import render, get_object_or_404
-from .models import Subject, Page
+# C:\hosting\nkomigbo_hosting\subjects\views.py
+# subjects/views.py
+import json
+import urllib.request
+from django.conf import settings
+from django.http import JsonResponse
+from django.shortcuts import render, get_object_or_404, redirect
+from django.views.decorators.http import require_POST
+from .models import Subject, Page, MonographOrder
+
+
+THEMATIC_DOMAINS = [
+    {
+        'key': 'heritage',
+        'title': 'I. Heritage, Society & People',
+        'subtitle': 'Foundational history, institutions, cultural life, and key figures across centuries',
+        'items': [
+            {'slugs': ('history',), 'names': ('History',), 'icon': '🏛️'},
+            {'slugs': ('slavery',), 'names': ('Slavery',), 'icon': '⛓️'},
+            {'slugs': ('culture',), 'names': ('Culture',), 'icon': '🎭'},
+            {'slugs': ('people',), 'names': ('People',), 'icon': '👥'},
+            {'slugs': ('tradition',), 'names': ('Tradition',), 'icon': '🪘'},
+            {'slugs': ('persons',), 'names': ('Persons',), 'icon': '📜'},
+            {'slugs': ('struggles',), 'names': ('Struggles',), 'icon': '🛡️'},
+        ],
+    },
+    {
+        'key': 'language',
+        'title': 'II. Language & Orthography',
+        'subtitle': 'The 43-letter thesis, indigenous scripts, counting systems, and living Igbo usage',
+        'items': [
+            {'slugs': ('language1', 'language-evolution', 'language_evolution'), 'names': ('Language Evolution',), 'icon': '✍️'},
+            {'slugs': ('contemporary-igbo', 'contemporary_igbo', 'contemporaryigbo'), 'names': ('Contemporary Igbo',), 'icon': '🗣️'},
+        ],
+    },
+    {
+        'key': 'cosmology',
+        'title': 'III. Cosmology, Faith & Odinala',
+        'subtitle': 'Sacred worldview, comparative religion, esoteric traditions, and the four elements',
+        'items': [
+            {'slugs': ('belief',), 'names': ('Belief',), 'icon': '✨'},
+            {'slugs': ('religion',), 'names': ('Religion',), 'icon': '🕯️'},
+            {'slugs': ('esoterism',), 'names': ('Esoterism',), 'icon': '🔮'},
+            {'slugs': ('odinala',), 'names': ('Odinala',), 'icon': '🌿'},
+        ],
+    },
+    {
+        'key': 'sovereignty',
+        'title': 'IV. Sovereignty, Conflict & Geopolitics',
+        'subtitle': 'Modern political history, resistance movements, Biafra, Nigeria, and Pan-African context',
+        'items': [
+            {'slugs': ('pogrom',), 'names': ('Pogrom',), 'icon': '🕯️'},
+            {'slugs': ('resistance',), 'names': ('Resistance',), 'icon': '✊'},
+            {'slugs': ('biafra',), 'names': ('Biafra',), 'icon': '🌅'},
+            {'slugs': ('nigeria',), 'names': ('Nigeria',), 'icon': '🗺️'},
+            {'slugs': ('africa',), 'names': ('Africa',), 'icon': '🌍'},
+        ],
+    },
+    {
+        'key': 'diaspora',
+        'title': 'V. Global Diaspora & Platform',
+        'subtitle': 'Igbo and African presence abroad, historical encounters, and the Nkomigbo mission',
+        'items': [
+            {'slugs': ('uk',), 'names': ('UK',), 'icon': '🇬🇧'},
+            {'slugs': ('europe',), 'names': ('Europe',), 'icon': '🇪🇺'},
+            {'slugs': ('arabs',), 'names': ('Arabs',), 'icon': '🧭'},
+            {'slugs': ('about',), 'names': ('About',), 'icon': '📖'},
+        ],
+    },
+]
+
 
 def subject_list(request):
-    subjects = Subject.objects.prefetch_related('pages').all().order_by('name')
-    total_pages = Page.objects.count()
+    all_subjects = list(Subject.objects.prefetch_related('pages').order_by('order', 'name'))
+
+    by_slug = {s.slug.lower(): s for s in all_subjects}
+    by_name = {s.name.strip().lower(): s for s in all_subjects}
+    placed_ids = set()
+    domain_groups = []
+
+    for domain in THEMATIC_DOMAINS:
+        matched_subjects = []
+        for item in domain['items']:
+            subj = None
+            for slug in item['slugs']:
+                if slug in by_slug and by_slug[slug].id not in placed_ids:
+                    subj = by_slug[slug]
+                    break
+            if not subj:
+                for name in item['names']:
+                    if name.lower() in by_name and by_name[name.lower()].id not in placed_ids:
+                        subj = by_name[name.lower()]
+                        break
+            if subj:
+                subj.display_icon = item['icon']
+                subj.published_page_count = sum(1 for p in subj.pages.all() if p.is_published)
+                matched_subjects.append(subj)
+                placed_ids.add(subj.id)
+
+        if matched_subjects:
+            domain_groups.append({
+                'key': domain['key'],
+                'title': domain['title'],
+                'subtitle': domain['subtitle'],
+                'subjects': matched_subjects,
+                'count': len(matched_subjects),
+            })
+
+    # Safety net: show any subject not mapped in THEMATIC_DOMAINS above
+    leftover = [s for s in all_subjects if s.id not in placed_ids]
+    if leftover:
+        for s in leftover:
+            s.display_icon = '📚'
+            s.published_page_count = sum(1 for p in s.pages.all() if p.is_published)
+        domain_groups.append({
+            'key': 'other',
+            'title': 'VI. Additional Subjects',
+            'subtitle': 'Newly added reference sections',
+            'subjects': leftover,
+            'count': len(leftover),
+        })
+
+    total_pages = Page.objects.filter(is_published=True).count()
     return render(request, 'subjects/subject_list.html', {
-        'subjects': subjects,
+        'subjects': all_subjects,
+        'domain_groups': domain_groups,
         'total_pages': total_pages,
-        'total_subjects': subjects.count(),
+        'total_subjects': len(all_subjects),
     })
+
 
 def subject_detail(request, subject_slug):
     subject = get_object_or_404(Subject, slug=subject_slug)
@@ -19,28 +137,21 @@ def subject_detail(request, subject_slug):
         'pages': pages,
     })
 
+
 def page_detail(request, subject_slug, page_slug):
     subject = get_object_or_404(Subject, slug=subject_slug)
     page = get_object_or_404(Page, slug=page_slug, subject=subject)
     # Get next/prev
     pages = list(subject.pages.filter(is_published=True).order_by('order'))
     idx = pages.index(page) if page in pages else -1
-    next_page = pages[idx+1] if idx >=0 and idx < len(pages)-1 else None
-    prev_page = pages[idx-1] if idx > 0 else None
+    next_page = pages[idx + 1] if 0 <= idx < len(pages) - 1 else None
+    prev_page = pages[idx - 1] if idx > 0 else None
     return render(request, 'subjects/page_detail.html', {
         'subject': subject,
         'page': page,
         'next_page': next_page,
         'prev_page': prev_page,
     })
-
-import json
-import urllib.request
-from django.conf import settings
-from django.http import JsonResponse
-from django.shortcuts import render, get_object_or_404, redirect
-from django.views.decorators.http import require_POST
-from .models import Subject, Page, MonographOrder
 
 
 def monograph_store_view(request):
