@@ -2,6 +2,7 @@
 from django.core.management.base import BaseCommand
 from subjects.models import Subject, Page
 from core.views import SUBJECTS_22
+from .seed_data import ENRICHED_PAGES
 
 ENRICHED_PAGES = {
     "slavery": [
