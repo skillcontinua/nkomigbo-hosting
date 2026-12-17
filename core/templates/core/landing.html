@@ -1,3 +1,4 @@
+<!-- C:\hosting\nkomigbo_hosting\core\templates\core\landing.html  -->
 {% extends "core/base.html" %}
 {% block content %}
 <style>
@@ -311,15 +312,15 @@
   <h1>Nkomigbo</h1>
   <div class="subtitle">Nko mi Igbo — Meditation on Igbo</div>
   <p class="lead">
-    43 letters, m/n law correction (<i>mkom → nkom</i>), 22 structured subjects, and 121+ open reference pages. Every page is free to explore, and every scholarly observation is welcome.
+    43 letters, m/n law correction (<i>mkom → nkom</i>), {{ total_subjects }} structured subjects, and {{ total_pages }} open reference pages. Every page is free to explore, and every scholarly observation is welcome.
   </p>
   <div class="hero-actions">
-    <a href="#subjects-catalog" class="btn-gold">📚 Explore 22 Subjects</a>
+    <a href="#subjects-catalog" class="btn-gold">📚 Explore {{ total_subjects }} Subjects</a>
     <a href="/community/" class="btn-white">💬 Join Community &amp; Contribute</a>
   </div>
   <div class="stats">
-    <div class="stat"><b>22</b><span>Core Subjects</span></div>
-    <div class="stat"><b>121+</b><span>Reference Pages</span></div>
+    <div class="stat"><b>{{ total_subjects }}</b><span>Core Subjects</span></div>
+    <div class="stat"><b>{{ total_pages }}</b><span>Reference Pages</span></div>
     <div class="stat"><b>43</b><span>Letters Thesis</span></div>
     <div class="stat"><b>4</b><span>Eke • Orie • Afo • Nkwo</span></div>
     <div class="stat"><b>13</b><span>Amuzhi Ọnwa</span></div>
@@ -368,7 +369,7 @@
 
   <div id="subjects-catalog" class="catalog-header">
     <div>
-      <h2>📖 22 Subjects — Thematic Reference Library</h2>
+      <h2>📖 {{ total_subjects }} Subjects — Thematic Reference Library</h2>
       <p>Organized into five interconnected domains of Igbo history, language, cosmology, geopolitics, and diaspora.</p>
     </div>
     <a href="/subjects/" style="color:var(--nk-green);font-weight:800;text-decoration:none;font-size:0.95rem">View Full Index →</a>
@@ -391,7 +392,7 @@
         <div>
           <div class="card5-icon">{{ subj.icon }}</div>
           <div class="card5-title">{{ subj.name }}</div>
-          <div class="card5-pill">{{ subj.pages }} pages</div>
+          <div class="card5-pill">{{ subj.pages }} page{{ subj.pages|pluralize }}</div>
         </div>
         <div class="card5-desc">{{ subj.desc }}</div>
       </a>

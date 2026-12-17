@@ -1,3 +1,4 @@
+# C:\hosting\nkomigbo_hosting\core\views.py
 from django.shortcuts import render, redirect
 from django.contrib import messages
 from .models import SiteObservation
@@ -104,7 +105,24 @@ def add_observation(request):
         messages.success(request, "Daalu! Nkomigbo observation received.")
     return redirect(request.POST.get('page', '/') or '/')
 
+def home(request):
+    groups = _hydrate_groups()
+    flat = [s for g in groups for s in g["subjects"]]
+    total_pages = sum(s["pages"] for s in flat)
+    return render(request, 'core/home.html', {
+        'subjects': flat,
+        'subject_groups': groups,
+        'total_subjects': len(flat),
+        'total_pages': total_pages,
+    })
+
 def landing(request):
     groups = _hydrate_groups()
     flat = [s for g in groups for s in g['subjects']]
-    return render(request, 'core/landing.html', {'subjects': flat, 'subject_groups': groups})
+    total_pages = sum(s["pages"] for s in flat)
+    return render(request, 'core/landing.html', {
+        'subjects': flat,
+        'subject_groups': groups,
+        'total_subjects': len(flat),
+        'total_pages': total_pages,
+    })
