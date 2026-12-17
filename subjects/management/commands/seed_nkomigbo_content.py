@@ -1,3 +1,4 @@
+# C:\hosting\nkomigbo_hosting\subjects\management\commands\seed_nkomigbo_content.py
 from django.core.management.base import BaseCommand
 from subjects.models import Subject, Page
 from core.views import SUBJECTS_22
@@ -230,17 +231,6 @@ ENRICHED_PAGES = {
     ],
     "language1": [
         {
-            "slug": "nsibidi-and-ndebe-indigenous-writing-systems",
-            "title": "Nsibidi and Ndebe: Indigenous and Modern Igbo Scripts",
-            "subtitle": "From ancient Ekpe/Okonko ideographs to Lotanna Igwe-Odunze's syllabic script",
-            "order": 1,
-            "sources": "Macgregor, J. K. (1909), Some Notes on Nsibidi; Igwe-Odunze, L. (2020), Ndebe Script Documentation.",
-            "content": """<h2>1. Nsibidi: Ancient Ideographic Heritage</h2>
-<p><em>Nsibidi</em> is an indigenous graphic communication system used across Cross River Igbo (Arochukwu, Ohafia, Abiriba), Ejagham, and Efik societies. Inscribed on calabashes, textiles (<em>ukara</em>), walls, and bronze objects, Nsibidi encodes judicial rulings, love, unity, conflict, and sacred initiatory knowledge.</p>
-<h2>2. Ndebe: Modern Phonemic-Syllabic Script</h2>
-<p>Developed to represent Igbo vowel harmony and tonal distinctions directly without Latin digraph ambiguities, <em>Ndebe</em> pairs consonant-stem glyphs with vowel and tone markers, aligning closely with Nkomigbo's phonemic clarity goals.</p>""",
-        },
-        {
             "slug": "onu-ogugu-igbo-counting-and-vigecimal-mathematics",
             "title": "Ọnụ Ọgụgụ: Traditional Igbo Counting, Base-20 Arithmetic, and Record Keeping",
             "subtitle": "Otu, Iri, Ogu (20), Nnu (400), and tally systems in commerce and calendar reckoning",
@@ -257,7 +247,7 @@ ENRICHED_PAGES = {
 <p>Merchants tracked debts with knotted cords, chalk tally strokes (<em>nzu</em>), and cowrie bundles. Modern decimal adaptations (<em>Narị</em> = 100, <em>Puku</em> = 1,000, <em>Nde</em> = 1,000,000) standardized Igbo arithmetic for contemporary banking and education while preserving <em>Ogu</em> in proverb and ritual speech.</p>""",
         },
     ],
-"belief": [
+    "belief": [
         {
             "slug": "chukwu-chi-and-igbo-metaphysics",
             "title": "Chukwu, Chi, and Igbo Metaphysics of Personhood",
@@ -610,7 +600,6 @@ class Command(BaseCommand):
                 else:
                     updated_pages += 1
 
-
         # 3b. Load exported legacy pages (History, Religion, original Culture & Language Evolution)
         import json
         from pathlib import Path
@@ -638,6 +627,12 @@ class Command(BaseCommand):
                     created_pages += 1
                 else:
                     updated_pages += 1
+
+        # Ensure removed duplicate stub does not reappear in language1
+        Page.objects.filter(
+            subject__slug="language1",
+            slug="nsibidi-and-ndebe-indigenous-writing-systems",
+        ).delete()
 
         # 4. Sync accurate page_count on all 22 subjects
         for subj in subject_map.values():
