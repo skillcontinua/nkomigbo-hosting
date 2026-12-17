@@ -849,15 +849,14 @@ ENRICHED_PAGES = {
             <p>19th- and 20th-century Mental Science (associated with Phineas Quimby, Thomas Troward, and Ernest Holmes) explores the relationship between conscious belief, subconscious habit, emotional discipline, and practical life outcomes.</p>
             <h2>2. Dialogue With Igbo Philosophy</h2>
             <p>The emphasis on aligned intention and disciplined action resonates directly with the classic Igbo proverb <em>Onye kwe, Chi ya ekwe</em> ("When a person affirms with resolve, their personal <em>Chi</em> affirms alongside them").</p>""",
-                },
-                {
-                {
-            "slug": "esoterism-downloadable-study-scripts-and-resources",
-            "title": "Esoterism Study Scripts, Public-Domain Archives &amp; Downloadable Links",
-            "subtitle": "Free public-domain libraries for Hermeticism, Rosicrucianism, Golden Dawn, Mental Science, and sacred texts",
-            "order": 6,
-            "sources": "Global Grey Ebooks; Internet Sacred Text Archive; Project Gutenberg; Nkomigbo Open Reference Archive.",
-            "content": """<h2>1. Free Public-Domain Esoteric &amp; Sacred Text Archives</h2>
+                    },
+                    {
+                    "slug": "esoterism-downloadable-study-scripts-and-resources",
+                    "title": "Esoterism Study Scripts, Public-Domain Archives &amp; Downloadable Links",
+                    "subtitle": "Free public-domain libraries for Hermeticism, Rosicrucianism, Golden Dawn, Mental Science, and sacred texts",
+                    "order": 6,
+                    "sources": "Global Grey Ebooks; Internet Sacred Text Archive; Project Gutenberg; Nkomigbo Open Reference Archive.",
+                    "content": """<h2>1. Free Public-Domain Esoteric &amp; Sacred Text Archives</h2>
         <p>Readers researching Hermeticism, Rosicrucianism, the Golden Dawn, Mental Science, and comparative sacred literature can browse and download free public-domain texts directly from these established open archives:</p>
         <ul>
           <li><b>Global Grey Ebooks — Esoteric &amp; Occult Library:</b> Curated free PDF, EPUB, and Kindle downloads covering Hermeticism, Rosicrucianism, Mental Science (Troward, Holmes, Atkinson), Alchemy, and comparative symbolism. <a href="https://www.globalgreyebooks.com/esoteric-and-occult-ebooks.html" target="_blank" rel="noopener">Visit Global Grey Ebooks &rarr;</a></li>
