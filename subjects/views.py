@@ -1,5 +1,4 @@
 # C:\hosting\nkomigbo_hosting\subjects\views.py
-# subjects/views.py
 import json
 import urllib.request
 from django.conf import settings
@@ -30,17 +29,19 @@ THEMATIC_DOMAINS = [
         'subtitle': 'The 43-letter thesis, indigenous scripts, counting systems, and living Igbo usage',
         'items': [
             {'slugs': ('language1', 'language-evolution', 'language_evolution'), 'names': ('Language Evolution',), 'icon': '✍️'},
-            {'slugs': ('contemporary-igbo', 'contemporary_igbo', 'contemporaryigbo'), 'names': ('Contemporary Igbo',), 'icon': '🗣️'},
+            {'slugs': ('lang2', 'contemporary-igbo', 'contemporary_igbo', 'contemporaryigbo'), 'names': ('Contemporary Igbo',), 'icon': '🗣️'},
         ],
     },
     {
         'key': 'cosmology',
         'title': 'III. Cosmology, Faith & Odinala',
-        'subtitle': 'Sacred worldview, comparative religion, esoteric traditions, and the four elements',
+        'subtitle': 'Philosophy of belief, world religions, esoteric traditions, Christianity, Islam, and Odinala',
         'items': [
             {'slugs': ('belief',), 'names': ('Belief',), 'icon': '✨'},
             {'slugs': ('religion',), 'names': ('Religion',), 'icon': '🕯️'},
             {'slugs': ('esoterism',), 'names': ('Esoterism',), 'icon': '🔮'},
+            {'slugs': ('christianity',), 'names': ('Christianity',), 'icon': '✝️'},
+            {'slugs': ('islam',), 'names': ('Islam',), 'icon': '☪️'},
             {'slugs': ('odinala',), 'names': ('Odinala',), 'icon': '🌿'},
         ],
     },
@@ -171,7 +172,7 @@ def monograph_store_view(request):
             error = "Please enter both your full name and email address."
         else:
             if subject_slug == 'all-compendium':
-                edition_title = "Complete 43-Letter Orthography Proof & 22-Subject Compendium"
+                edition_title = f"Complete 43-Letter Orthography Proof & {len(subjects)}-Subject Compendium"
                 amount_ngn = 5000
             else:
                 subj = get_object_or_404(Subject, slug=subject_slug, is_public=True)

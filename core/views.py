@@ -31,14 +31,16 @@ SUBJECT_GROUPS = [
     },
     {
         "title": "III. Cosmology, Faith & Odinala",
-        "subtitle": "Sacred worldview, comparative religion, esoteric traditions, and the four elements",
+        "subtitle": "Philosophy of belief, world religions, esoteric traditions, Christianity, Islam, and Odinala",
         "accent": "#5b2c6f",
         "badge_bg": "#f5eef8",
         "subjects": [
-            {"slug": "belief", "name": "Belief", "icon": "✨", "pages": 5, "desc": "Chukwu, personal Chi, destiny, and worldview"},
-            {"slug": "religion", "name": "Religion", "icon": "🕯️", "pages": 15, "desc": "Thesis-level comparative theology and sacred texts"},
-            {"slug": "esoterism", "name": "Esoterism", "icon": "🔮", "pages": 7, "desc": "Western, Eastern, and African mystical traditions"},
-            {"slug": "odinala", "name": "Odinala", "icon": "🌿", "pages": 7, "desc": "Eke (Fire), Orie (Water), Afo (Earth), Nkwo (Air)"},
+            {"slug": "belief", "name": "Belief", "icon": "✨", "pages": 6, "desc": "Philosophy of belief, theism, pantheism, panentheism, and nonbelief"},
+            {"slug": "religion", "name": "Religion", "icon": "🕯️", "pages": 5, "desc": "Ancient, Eastern, Abrahamic, and modern world religions"},
+            {"slug": "esoterism", "name": "Esoterism", "icon": "🔮", "pages": 5, "desc": "Mental Science, Hermeticism, Rosicrucianism, Golden Dawn, and scripts"},
+            {"slug": "christianity", "name": "Christianity", "icon": "✝️", "pages": 5, "desc": "History, theology, scriptures, denominations, and global traditions"},
+            {"slug": "islam", "name": "Islam", "icon": "☪️", "pages": 5, "desc": "History, theology, Qur'an, Hadith, and global Islamic civilization"},
+            {"slug": "odinala", "name": "Odinala", "icon": "🌿", "pages": 5, "desc": "Eke (Fire), Orie (Water), Afo (Earth), Nkwo (Air)"},
         ],
     },
     {
@@ -68,7 +70,9 @@ SUBJECT_GROUPS = [
     },
 ]
 
+# Kept as SUBJECTS_22 for backward compatibility with existing imports in seed commands
 SUBJECTS_22 = [subj for grp in SUBJECT_GROUPS for subj in grp["subjects"]]
+
 
 def _hydrate_groups():
     try:
@@ -82,17 +86,13 @@ def _hydrate_groups():
         s_list = []
         for s in grp["subjects"]:
             s_copy = dict(s)
-            if counts.get(s["slug"]):
+            if counts.get(s["slug"]) is not None:
                 s_copy["pages"] = counts[s["slug"]]
             s_list.append(s_copy)
         g_copy["subjects"] = s_list
         hydrated.append(g_copy)
     return hydrated
 
-def home(request):
-    groups = _hydrate_groups()
-    flat = [s for g in groups for s in g["subjects"]]
-    return render(request, 'core/home.html', {'subjects': flat, 'subject_groups': groups})
 
 def add_observation(request):
     if request.method == 'POST':
@@ -105,6 +105,7 @@ def add_observation(request):
         messages.success(request, "Daalu! Nkomigbo observation received.")
     return redirect(request.POST.get('page', '/') or '/')
 
+
 def home(request):
     groups = _hydrate_groups()
     flat = [s for g in groups for s in g["subjects"]]
@@ -115,6 +116,7 @@ def home(request):
         'total_subjects': len(flat),
         'total_pages': total_pages,
     })
+
 
 def landing(request):
     groups = _hydrate_groups()
