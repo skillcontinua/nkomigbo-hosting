@@ -851,20 +851,27 @@ ENRICHED_PAGES = {
             <p>The emphasis on aligned intention and disciplined action resonates directly with the classic Igbo proverb <em>Onye kwe, Chi ya ekwe</em> ("When a person affirms with resolve, their personal <em>Chi</em> affirms alongside them").</p>""",
                     },
                     {
-                        "slug": "esoterism-downloadable-study-scripts-and-resources",
-                        "title": "Esoterism Study Scripts, Reference Tables &amp; Downloadable Links",
-                        "subtitle": "Structured offline study sheets and printable comparative guides",
-                        "order": 6,
-                        "sources": "Nkomigbo Open Reference Archive.",
-                        "content": """<h2>1. Downloadable Study Sheets &amp; Reference Scripts</h2>
-            <p>Use these structured plain-text and Markdown reference links (served from your static downloads folder or Monograph Store) for offline study and classroom discussion:</p>
-            <ul>
-              <li><b>Afa 16 Base Configurations Chart:</b> <a href="/static/downloads/afa_16_base_matrix.pdf" download>Download PDF Guide</a></li>
-              <li><b>Comparative Esoterism Matrix (Igbo Odinala, Hermeticism, Rosicrucianism, Golden Dawn, Mental Science):</b> <a href="/static/downloads/comparative_esoterism_script.md" download>Download Markdown Script</a></li>
-              <li><b>Four Elements &amp; Four Market Days Reference Card:</b> <a href="/static/downloads/four_elements_eke_orie_afo_nkwo.pdf" download>Download Reference Card</a></li>
-            </ul>
-            <p><em>Note: Place the matching files inside <code>static/downloads/</code> in your Django project so each link serves directly offline and in production.</em></p>""",
-                    },
+                    "slug": "esoterism-downloadable-study-scripts-and-resources",
+                    "title": "Esoterism Study Scripts, Public-Domain Archives &amp; Downloadable Links",
+                    "subtitle": "Free public-domain libraries for Hermeticism, Rosicrucianism, Golden Dawn, Mental Science, and sacred texts",
+                    "order": 6,
+                    "sources": "Global Grey Ebooks; Internet Sacred Text Archive; Project Gutenberg; Nkomigbo Open Reference Archive.",
+                    "content": """<h2>1. Free Public-Domain Esoteric &amp; Sacred Text Archives</h2>
+        <p>Readers researching Hermeticism, Rosicrucianism, the Golden Dawn, Mental Science, and comparative sacred literature can browse and download free public-domain texts directly from these established open archives:</p>
+        <ul>
+          <li><b>Global Grey Ebooks — Esoteric &amp; Occult Library:</b> Curated free PDF, EPUB, and Kindle downloads covering Hermeticism, Rosicrucianism, Mental Science (Troward, Holmes, Atkinson), Alchemy, and comparative symbolism. <a href="https://www.globalgreyebooks.com/esoteric-and-occult-ebooks.html" target="_blank" rel="noopener">Visit Global Grey Ebooks &rarr;</a></li>
+          <li><b>Internet Sacred Text Archive:</b> One of the largest free repositories of world scriptures, Hermetic texts (<em>Corpus Hermeticum</em>, <em>Emerald Tablet</em>), Kabbalah, alchemy, mythology, and comparative mysticism. <a href="https://sacred-texts.com/" target="_blank" rel="noopener">Visit Sacred-Texts.com &rarr;</a></li>
+          <li><b>Project Gutenberg — Philosophy &amp; Esoteric Classics:</b> Free plain-text, EPUB, and HTML editions of classical philosophy, New Thought, and historical religious texts. <a href="https://www.gutenberg.org/" target="_blank" rel="noopener">Visit Project Gutenberg &rarr;</a></li>
+          <li><b>Internet Archive (Ancient &amp; Rare Books):</b> Digitized historical scans of early Rosicrucian manifestos, Golden Dawn reference works, and out-of-print African ethnographic texts. <a href="https://archive.org/details/texts" target="_blank" rel="noopener">Visit Internet Archive Texts &rarr;</a></li>
+        </ul>
+        <h2>2. Key Starting Texts by Lineage</h2>
+        <ul>
+          <li><b>Hermeticism:</b> <em>The Corpus Hermeticum</em>, <em>The Emerald Tablet</em>, and <em>The Kybalion</em> (Three Initiates).</li>
+          <li><b>Rosicrucianism:</b> <em>Fama Fraternitatis</em> (1614) and <em>Confessio Fraternitatis</em> (1615).</li>
+          <li><b>Mental Science / New Thought:</b> Thomas Troward's <em>The Edinburgh Lectures on Mental Science</em> (1904) and Ernest Holmes's <em>The Science of Mind</em> (1926).</li>
+          <li><b>Igbo Cosmology &amp; Afa Cross-Reference:</b> Compare these global texts alongside Nkomigbo's own <em>Afa Divination</em>, <em>Dibia Guilds</em>, and <em>Odinala</em> chapters.</li>
+        </ul>""",
+                },
                 ],
     "odinala": [
                 {
