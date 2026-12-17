@@ -593,65 +593,279 @@ ENRICHED_PAGES = {
         </article>""",
                 },
             ],
+    "christianity": [
+                        {
+                            "slug": "origins-scriptures-and-core-doctrine",
+                            "title": "Origins, Canonical Scriptures, and Core Doctrines of Christianity",
+                            "subtitle": "From 1st-century Judea to the Old and New Testaments and the Nicene Creed",
+                            "order": 1,
+                            "sources": "Pelikan, J. (1971), The Christian Tradition; Chadwick, H. (1967), The Early Church.",
+                            "content": """<h2>1. Historical Origins</h2>
+                <p>Christianity emerged in 1st-century CE Judea around the life, teachings, crucifixion, and resurrection of Jesus of Nazareth (<em>Yeshua</em>). Within three centuries, it spread across the Mediterranean, North Africa, Ethiopia (Aksum), and the Near East.</p>
+                <h2>2. Canonical Scriptures</h2>
+                <p>The Christian Bible pairs the Hebrew Scriptures (Old Testament) with the 27-book New Testament—comprising the four Gospels (Matthew, Mark, Luke, John), Acts of the Apostles, Epistles (notably Paul's letters), and the Book of Revelation.</p>
+                <h2>3. Core Doctrinal Pillars</h2>
+                <ul>
+                  <li><b>Monotheism &amp; Trinity:</b> One God revealed as Father, Son (Logos incarnate), and Holy Spirit.</li>
+                  <li><b>Grace &amp; Redemption:</b> Salvation through faith, repentance, and the reconciling work of Christ.</li>
+                  <li><b>Ethical Core:</b> Love of God and neighbor, forgiveness, care for the vulnerable, and truth-telling.</li>
+                </ul>""",
+                        },
+                        {
+                            "slug": "christianity-in-igboland-cms-catholic-and-independent-churches",
+                            "title": "Christianity in Igboland: CMS, Roman Catholic, and Indigenous Churches",
+                            "subtitle": "From Onitsha (1857) to mass schooling, Union Igbo, and modern Pentecostalism",
+                            "order": 2,
+                            "sources": "Ekechi, F. K. (1972), Missionary Enterprise and Rivalry in Igboland 1857–1914; Kalu, O. (1996).",
+                            "content": """<h2>1. Early Missionary Arrival</h2>
+                <p>In July 1857, the Church Missionary Society (CMS) led by Samuel Ajayi Crowther and John Christopher Taylor established the first permanent Christian mission at Onitsha. In 1885, the Roman Catholic Holy Ghost Fathers (led by Fr. Joseph Lutz, and later Bishop Joseph Shanahan) followed, igniting widespread educational expansion.</p>
+                <h2>2. Education and Linguistic Milestones</h2>
+                <p>Mission schools trained early generations of Igbo educators, civil servants, and writers. The translation of the Bible into <em>Union Igbo</em> (1913) by Archdeacon T. J. Dennis and Igbo assistants became a landmark in written Igbo literature—though it also sparked ongoing debates over dialect representation.</p>
+                <h2>3. Modern Denominational Landscape</h2>
+                <p>Today, southeastern Nigeria hosts thriving Catholic, Anglican, Methodist, Presbyterian, Baptist, Aladura/African Initiated Churches (AICs), and contemporary Pentecostal ministries.</p>""",
+                        },
+                        {
+                            "slug": "christian-liturgy-sacraments-and-moral-theology",
+                            "title": "Liturgy, Sacraments, and Christian Moral Theology",
+                            "subtitle": "Baptism, Eucharist, prayer disciplines, and social justice teachings",
+                            "order": 3,
+                            "sources": "Wainwright, G. (1980), Doxology; Catechism &amp; Ecumenical Liturgical Texts.",
+                            "content": """<h2>1. Sacramental Life</h2>
+                <p>Across Catholic, Orthodox, Anglican, and many Protestant traditions, sacraments serve as visible signs of invisible grace—principally <b>Baptism</b> (initiation) and the <b>Eucharist / Holy Communion</b> (remembrance and communion).</p>
+                <h2>2. Moral and Civic Ethics</h2>
+                <p>Christian ethics stresses human dignity (<em>imago Dei</em>), stewardship of creation, honesty in commerce, peacemaking, and charitable service—principles that frequently resonate with traditional Igbo norms of justice (<em>Ọfọ na Ogu</em>) and communal solidarity (<em>Umunna</em>).</p>""",
+                        },
+                        {
+                            "slug": "christian-mysticism-and-contemplative-traditions",
+                            "title": "Christian Mysticism and Contemplative Traditions",
+                            "subtitle": "Desert Fathers, hesychasm, monasticism, and interior prayer",
+                            "order": 4,
+                            "sources": "McGinn, B. (1991), The Foundations of Mysticism; Underhill, E. (1911).",
+                            "content": """<h2>1. The Desert Tradition</h2>
+                <p>Beginning in 3rd- and 4th-century Egypt and Syria, the Desert Fathers and Mothers cultivated silence, simplicity, fasting, and unceasing prayer as pathways to inner clarity and humility.</p>
+                <h2>2. Contemplative Heritage</h2>
+                <p>From Eastern Orthodox hesychasm (the Jesus Prayer) to medieval Western mystics (Meister Eckhart, Julian of Norwich, Teresa of Ávila, John of the Cross), Christian mysticism emphasizes direct experiential awareness of divine presence beyond dogmatic formulas.</p>""",
+                        },
+                        {
+                            "slug": "christianity-and-odinala-dialogue-and-inculturation",
+                            "title": "Christianity and Odinala: Inculturation, Tensions, and Dialogue",
+                            "subtitle": "Negotiating ancestor veneration, naming customs, kola nut blessing, and moral law",
+                            "order": 5,
+                            "sources": "Arinze, F. A. (1970); Metuh, E. I. (1981); Uzukwu, E. E. (1996).",
+                            "content": """<h2>1. Historical Frictions</h2>
+                <p>Early missionary policies often conflated Igbo cultural institutions—such as <em>Ọzọ</em> titles, <em>Mmọnwụ</em> masquerades, and <em>Iri Ji Ọhụrụ</em>—with idolatry, creating social tension within families and village assemblies.</p>
+                <h2>2. Contemporary Inculturation</h2>
+                <p>Modern African theologians increasingly distinguish between worship of the supreme God (<em>Chukwu</em>) and cultural civic practices—reclaiming Igbo proverbs, indigenous music, kola nut hospitality (<em>Ọjị</em>), and the ethical integrity of <em>Ọfọ na Ogu</em> inside Christian worship.</p>""",
+                        },
+                    ],
+
+                    "islam": [
+                        {
+                            "slug": "origins-quran-and-five-pillars-of-islam",
+                            "title": "Origins, the Qur'an, and the Five Pillars of Islam",
+                            "subtitle": "7th-century Arabia, Tawhid (strict monotheism), and core devotional practice",
+                            "order": 1,
+                            "sources": "Nasr, S. H. (2002), The Heart of Islam; Armstrong, K. (2000), Islam: A Short History.",
+                            "content": """<h2>1. Revelation and Core Principle</h2>
+                <p>Islam began in 7th-century CE Arabia with the revelations received by Prophet Muhammad (610–632 CE), compiled in the <b>Qur'an</b>. Its foundational principle is <b>Tawhid</b>—the absolute oneness, transcendence, and mercy of God (<em>Allah</em>).</p>
+                <h2>2. The Five Pillars (Arkan al-Islam)</h2>
+                <ul>
+                  <li><b>Shahada:</b> Declaration of faith in one God and Muhammad as His messenger.</li>
+                  <li><b>Salah:</b> Five daily ritual prayers facing Mecca.</li>
+                  <li><b>Zakat:</b> Obligatory almsgiving to support the poor and community welfare.</li>
+                  <li><b>Sawm:</b> Fasting from dawn to sunset during the lunar month of Ramadan.</li>
+                  <li><b>Hajj:</b> Pilgrimage to Mecca once in a lifetime for those able.</li>
+                </ul>""",
+                        },
+                        {
+                            "slug": "sunni-shia-and-sufi-traditions",
+                            "title": "Sunni, Shia, and Sufi Traditions: Unity and Diversity in Islam",
+                            "subtitle": "Legal schools (madhhabs), leadership lineage, and Islamic mysticism (Tasawwuf)",
+                            "order": 2,
+                            "sources": "Hourani, A. (1991), A History of the Arab Peoples; Schimmel, A. (1975), Mystical Dimensions of Islam.",
+                            "content": """<h2>1. Historical Branches</h2>
+                <p>Following the Prophet's passing in 632 CE, the Muslim community developed two major historic branches—<b>Sunni</b> (emphasizing community consensus and four major legal schools) and <b>Shia</b> (emphasizing spiritual leadership through the Prophet's household, <em>Ahl al-Bayt</em>).</p>
+                <h2>2. Sufism (Tasawwuf)</h2>
+                <p>Sufism represents the interior, contemplative dimension of Islam—focusing on purification of the heart, remembrance of God (<em>dhikr</em>), poetry (Rumi, Hafiz, Ibn Arabi), and selfless service.</p>""",
+                        },
+                        {
+                            "slug": "islam-in-west-africa-and-nigeria",
+                            "title": "Islam in West Africa and Nigeria: Trade, Scholarship, and Coexistence",
+                            "subtitle": "From Kanem-Bornu and Sokoto to modern Igbo-Muslim and interfaith relations",
+                            "order": 3,
+                            "sources": "Hiskett, M. (1984), The Development of Islam in West Africa; Clarke, P. B. (1982).",
+                            "content": """<h2>1. Trans-Saharan Arrival and Scholarship</h2>
+                <p>Islam entered the savanna regions of Kanem-Bornu and Hausaland between the 11th and 14th centuries via merchants and scholars, later flourishing in cities such as Kano, Katsina, and Zaria alongside the intellectual legacy of Timbuktu.</p>
+                <h2>2. Southeastern Nigeria and Interfaith Ties</h2>
+                <p>In Igboland, commercial migration, intermarriage, and urban trade networks established small, settled Muslim communities in cities like Enugu, Onitsha, Owerri, Aba, and Nsukka—fostering practical everyday coexistence alongside Christian and <em>Odinala</em> neighbors.</p>""",
+                        },
+                        {
+                            "slug": "islamic-ethics-sharia-and-social-justice",
+                            "title": "Islamic Ethics, Law (Fiqh), and Social Stewardship",
+                            "subtitle": "Justice (Adl), mercy (Rahma), commercial integrity, and charitable endowments (Waqf)",
+                            "order": 4,
+                            "sources": "Kamali, M. H. (2008), Shari'ah Law: An Introduction.",
+                            "content": """<h2>1. Higher Objectives of Law (Maqasid al-Shariah)</h2>
+                <p>Classical Islamic jurisprudence frames ethical law around protecting five core values: <b>life</b>, <b>faith</b>, <b>intellect</b>, <b>family/lineage</b>, and <b>property</b>.</p>
+                <h2>2. Commercial and Environmental Ethics</h2>
+                <p>Islamic ethics forbids fraud, hoarding, and exploitative usury while encouraging transparent contracts, fair weights and measures, and stewardship of shared natural resources.</p>""",
+                        },
+                        {
+                            "slug": "islam-christianity-and-odinala-comparative-notes",
+                            "title": "Islam, Christianity, and Odinala: Comparative Ethical Horizons",
+                            "subtitle": "Shared reverence for one Creator, lunar timekeeping, honesty, and hospitality",
+                            "order": 5,
+                            "sources": "Nkomigbo Comparative Religion Archive.",
+                            "content": """<h2>1. Shared Foundations</h2>
+                <p>Despite distinct scriptures and rituals, Islam, Christianity, and Igbo <em>Odinala</em> converge on key moral pillars: belief in a supreme Creator, accountability for one's actions, respect for elders, sacred hospitality, and truthfulness.</p>
+                <h2>2. Lunar Calendar Parallels</h2>
+                <p>Islam's strictly lunar <em>Hijri</em> calendar shares with the Amuzhi 13-<em>Ọnwa</em> calendar a deep attentiveness to visual moon phases as markers of communal prayer, fasting, and seasonal renewal.</p>""",
+                        },
+                    ],
+
+                    "religion": [
+                        {
+                            "slug": "comparative-religion-framework-and-methodology",
+                            "title": "Comparative Religion: Studying World Faiths With Fairness and Precision",
+                            "subtitle": "Phenomenology, insider vs. outsider perspectives, and avoiding reductive labels",
+                            "order": 1,
+                            "sources": "Eliade, M. (1959), The Sacred and the Profane; Smart, N. (1996), Dimensions of the Sacred.",
+                            "content": """<h2>1. Ninian Smart's Seven Dimensions</h2>
+                <p>Comparative scholars analyze living religions across seven balanced dimensions rather than doctrine alone:</p>
+                <ul>
+                  <li><b>Doctrinal &amp; Philosophical:</b> Core teachings about ultimate reality.</li>
+                  <li><b>Narrative &amp; Mythic:</b> Sacred stories, origins, and exemplars.</li>
+                  <li><b>Ritual &amp; Practical:</b> Prayer, festivals, sacrifice, and initiation.</li>
+                  <li><b>Experiential &amp; Mystical:</b> Inner awe, conversion, and contemplative insight.</li>
+                  <li><b>Ethical &amp; Legal:</b> Moral norms governing justice, family, and nature.</li>
+                  <li><b>Social &amp; Institutional:</b> Communities, priesthoods, and assemblies.</li>
+                  <li><b>Material &amp; Artistic:</b> Architecture, music, scripts, and symbols.</li>
+                </ul>""",
+                        },
+                        {
+                            "slug": "abrahamic-dharmic-and-indigenous-worldviews",
+                            "title": "Abrahamic, Dharmic, East Asian, and Indigenous Traditions",
+                            "subtitle": "Comparing linear history, cyclical renewal, cosmic harmony, and ancestral balance",
+                            "order": 2,
+                            "sources": "Smith, H. (1991), The World's Religions; Mbiti, J. S. (1969).",
+                            "content": """<h2>1. Abrahamic Traditions (Judaism, Christianity, Islam)</h2>
+                <p>Centered on strict monotheism, prophetic revelation, sacred scripture, and moral responsibility within linear historical time.</p>
+                <h2>2. Dharmic &amp; East Asian Traditions (Hinduism, Buddhism, Jainism, Sikhism, Daoism, Confucianism)</h2>
+                <p>Emphasize cosmic order (<em>Dharma</em> / <em>Dao</em>), liberation from suffering, ethical discipline, and alignment between inner awareness and natural rhythm.</p>
+                <h2>3. Indigenous Traditions (Including Igbo Odinala)</h2>
+                <p>Rooted in ecological reciprocity, oral memory, sacred land (<em>Ala</em>), mediating spirits, and intergenerational accountability to ancestors.</p>""",
+                        },
+                        {
+                            "slug": "sacred-texts-oral-traditions-and-hermeneutics",
+                            "title": "Sacred Texts, Oral Canon, and the Art of Interpretation (Hermeneutics)",
+                            "subtitle": "Reading literal, allegorical, moral, and mystical layers across world scriptures",
+                            "order": 3,
+                            "sources": "Armstrong, K. (2006), The Great Transformation.",
+                            "content": """<h2>1. Written and Oral Canons</h2>
+                <p>Whether preserved in manuscript (Torah, Bible, Qur'an, Vedas, Tripitaka, Dao De Jing) or in living oral poetry and proverbs (<em>Ọfọ</em> invocations, <em>Ifa/Afa</em> verses), sacred traditions rely on layered interpretation.</p>
+                <h2>2. Four Classic Levels of Meaning</h2>
+                <p>Comparative hermeneutics distinguishes <b>literal/historical</b> meaning, <b>moral/ethical</b> application, <b>symbolic/allegorical</b> resonance, and <b>contemplative/mystical</b> realization.</p>""",
+                        },
+                        {
+                            "slug": "comparative-ethics-and-the-golden-rule",
+                            "title": "Comparative Ethics: Reciprocity, Justice, and Ecological Stewardship",
+                            "subtitle": "How diverse traditions converge on compassion, truth, and human dignity",
+                            "order": 4,
+                            "sources": "Küng, H. (1991), Global Responsibility.",
+                            "content": """<h2>1. Universal Reciprocity</h2>
+                <p>Across cultures—from Christian and Islamic ethics to Confucianism, Buddhism, and Igbo proverbs (<em>Egbe bere, ugo bere</em>: "Let the kite perch, let the eagle perch")—moral systems reject arbitrary harm and uphold mutual fairness.</p>
+                <h2>2. Ecological Accountability</h2>
+                <p>Traditional land ethics (<em>Nsọ Ala</em>), Islamic stewardship (<em>khalifa</em>), and Dharmic non-harm (<em>ahimsa</em>) remind modern societies that ethics extends to rivers, soil, animals, and future generations.</p>""",
+                        },
+                        {
+                            "slug": "religious-literacy-pluralism-and-peacebuilding",
+                            "title": "Religious Literacy, Pluralism, and Peacebuilding in Nigeria and Beyond",
+                            "subtitle": "Moving beyond stereotyping toward informed, respectful coexistence",
+                            "order": 5,
+                            "sources": "Nkomigbo Comparative Religion Archive.",
+                            "content": """<h2>1. Why Religious Literacy Matters</h2>
+                <p>Conflict often grows from caricature rather than genuine disagreement. Accurate knowledge of neighboring faiths reduces prejudice and protects civic trust.</p>
+                <h2>2. Open Inquiry</h2>
+                <p>Nkomigbo treats <b>Christianity</b>, <b>Islam</b>, <b>Odinala</b>, <b>Belief Systems</b>, and <b>Esoterism</b> with equal scholarly respect—inviting readers to study primary concepts clearly and think independently.</p>""",
+                        },
+                    ],
+
     "esoterism": [
-                {
-                    "slug": "afa-divination-and-sacred-binary-matrices",
-                    "title": "Afa Divination: Sacred Binary Codes and Symbolic Interpretation",
-                    "subtitle": "The 4-seed divining chain (Okwe Afa), 16 base combinations, and 256 diagnostic configurations",
-                    "order": 1,
-                    "sources": "Umeh, J. A. (1997), After God is Dibia: Igbo Cosmology, Divination &amp; Sacred Science in Nigeria.",
-                    "content": """<h2>1. Mathematical Structure of Afa</h2>
-        <p><em>Afa</em> is the classical Igbo divinatory science practiced by initiated <em>Dibia Afa</em>. Casting four half-shells of the <em>ukpa</em> or <em>ogbono</em> seed produces binary open/closed states—generating 16 primary configurations (<em>Isi Afa</em>) and 256 compound readings.</p>
-        <h2>2. Diagnostic and Philosophical Role</h2>
-        <p>Rather than superstition, <em>Afa</em> functions as a structured hermeneutic system linking personal decisions, ecological balance, ancestral obligations, and timing across the four-day Igbo week.</p>""",
-                },
-                {
-                    "slug": "dibia-guilds-and-comparative-mystical-traditions",
-                    "title": "Dibia Guilds (Afa, Ọgwụ, Aja) and Comparative Esoteric Systems",
-                    "subtitle": "Priestly healers, herbal pharmacopoeia, and parallels with global contemplative traditions",
-                    "order": 2,
-                    "sources": "Arinze, F. A. (1970), Sacrifice in Ibo Religion; Umeh, J. A. (1999).",
-                    "content": """<h2>1. Three Specializations of Dibia</h2>
-        <ul>
-          <li><b>Dibia Afa:</b> Seer and diviner who interprets symbolic codes and spiritual causality.</li>
-          <li><b>Dibia Ọgwụ:</b> Master herbalist and physician versed in botanical pharmacology and psychosomatic healing.</li>
-          <li><b>Dibia Aja:</b> Ritual specialist who restores cosmic harmony through prescribed offerings and purification.</li>
-        </ul>""",
-                },
-                {
-                    "slug": "igbo-numerology-and-sacred-geometry",
-                    "title": "Sacred Numbers and Spatial Geometry in Igbo Cosmology",
-                    "subtitle": "Meanings of 4 (Izu), 7 (Asaa), 8 (Asatọ), and concentric shrine architecture",
-                    "order": 3,
-                    "sources": "Onwuejeogwu, M. A. (1981); Umeh, J. A. (1997), After God is Dibia.",
-                    "content": """<h2>1. Numerical Symbolism</h2>
-        <p>Numbers in Igbo esoteric thought encode cosmic balance: <b>4</b> anchors the four market days and elements (<em>Eke, Orie, Afo, Nkwo</em>), <b>7</b> marks cycles of transition and completion, and <b>8</b> represents the double week (<em>Izu Abụọ</em>).</p>
-        <h2>2. Concentric Ritual Space</h2>
-        <p>From <em>Mbari</em> mud-sculpture houses to compound shrines, sacred geometry organizes inner sanctuaries in harmony with cardinal directions and ancestral altars.</p>""",
-                },
-                {
-                    "slug": "hermeticism-kabbalah-and-comparative-symbolism",
-                    "title": "Comparative Esoterism: Hermetic, Eastern, and African Parallels",
-                    "subtitle": "Shared concepts of correspondence, breath, initiation, and inner discipline",
-                    "order": 4,
-                    "sources": "Comparative Mysticism &amp; African Philosophy Archives.",
-                    "content": """<h2>1. Principle of Correspondence</h2>
-        <p>The Hermetic axiom <em>"as above, so below"</em> echoes the Igbo balance between <em>Ala Mmụọ</em> (spirit realm) and <em>Ụwa</em> (visible world), where physical harmony mirrors spiritual integrity.</p>
-        <h2>2. Initiatory Discipline</h2>
-        <p>Across <em>Dibia</em> training, Eastern contemplative lineages, and classical Mediterranean mysteries, esoteric knowledge emphasizes ethical restraint, silence, and direct experiential insight.</p>""",
-                },
-                {
-                    "slug": "dream-interpretation-ogbanje-and-liminal-states",
-                    "title": "Dreams (Nrọ), Intuition, and Liminal States in Igbo Thought",
-                    "subtitle": "Understanding spiritual messages, discernment, and psychological balance",
-                    "order": 5,
-                    "sources": "Achebe, C. (1975); Metuh, E. I. (1981), God and Man in African Religion.",
-                    "content": """<h2>1. Dreams as Communication</h2>
-        <p>In traditional Igbo worldview, vivid dreams (<em>nrọ</em>) are evaluated carefully within family and <em>Dibia</em> counsel as possible reflections of inner state, unfinished obligations, or intuitive warning.</p>
-        <h2>2. Discernment and Balance</h2>
-        <p>Classical elders distinguished genuine spiritual insight from anxiety or physical fatigue—combining observation, herbal care, and community dialogue.</p>""",
-                },
-            ],
+                    {
+                        "slug": "afa-divination-and-sacred-binary-matrices",
+                        "title": "Afa Divination: Sacred Binary Codes and Symbolic Interpretation",
+                        "subtitle": "The 4-seed divining chain (Okwe Afa), 16 base combinations, and 256 diagnostic configurations",
+                        "order": 1,
+                        "sources": "Umeh, J. A. (1997), After God is Dibia: Igbo Cosmology, Divination &amp; Sacred Science in Nigeria.",
+                        "content": """<h2>1. Mathematical Structure of Afa</h2>
+            <p><em>Afa</em> is the classical Igbo divinatory science practiced by initiated <em>Dibia Afa</em>. Casting four half-shells of the <em>ukpa</em> or <em>ogbono</em> seed produces binary open/closed states—generating 16 primary configurations (<em>Isi Afa</em>) and 256 compound readings.</p>
+            <h2>2. Diagnostic and Philosophical Role</h2>
+            <p>Rather than superstition, <em>Afa</em> functions as a structured hermeneutic system linking personal decisions, ecological balance, ancestral obligations, and timing across the four-day Igbo week.</p>""",
+                    },
+                    {
+                        "slug": "dibia-guilds-and-comparative-mystical-traditions",
+                        "title": "Dibia Guilds (Afa, Ọgwụ, Aja) and Comparative Mystical Traditions",
+                        "subtitle": "Priestly healers, herbal pharmacopoeia, and parallels with global contemplative traditions",
+                        "order": 2,
+                        "sources": "Arinze, F. A. (1970), Sacrifice in Ibo Religion; Umeh, J. A. (1999).",
+                        "content": """<h2>1. Three Specializations of Dibia</h2>
+            <ul>
+              <li><b>Dibia Afa:</b> Seer and diviner who interprets symbolic codes and spiritual causality.</li>
+              <li><b>Dibia Ọgwụ:</b> Master herbalist and physician versed in botanical pharmacology and psychosomatic healing.</li>
+              <li><b>Dibia Aja:</b> Ritual specialist who restores cosmic harmony through prescribed offerings and purification.</li>
+            </ul>""",
+                    },
+                    {
+                        "slug": "igbo-numerology-and-sacred-geometry",
+                        "title": "Sacred Numbers and Spatial Geometry in Igbo Cosmology",
+                        "subtitle": "Meanings of 4 (Izu), 7 (Asaa), 8 (Asatọ), and concentric shrine architecture",
+                        "order": 3,
+                        "sources": "Onwuejeogwu, M. A. (1981); Umeh, J. A. (1997), After God is Dibia.",
+                        "content": """<h2>1. Numerical Symbolism</h2>
+            <p>Numbers in Igbo esoteric thought encode cosmic balance: <b>4</b> anchors the four market days and elements (<em>Eke, Orie, Afo, Nkwo</em>), <b>7</b> marks cycles of transition and completion, and <b>8</b> represents the double week (<em>Izu Abụọ</em>).</p>
+            <h2>2. Concentric Ritual Space</h2>
+            <p>From <em>Mbari</em> mud-sculpture houses to compound shrines, sacred geometry organizes inner sanctuaries in harmony with cardinal directions and ancestral altars.</p>""",
+                    },
+                    {
+                        "slug": "hermeticism-rosicrucianism-and-golden-dawn",
+                        "title": "Hermeticism, Rosicrucianism, and the Hermetic Order of the Golden Dawn",
+                        "subtitle": "Classical Western esoteric lineages: correspondence, initiation, and symbolic synthesis",
+                        "order": 4,
+                        "sources": "Yates, F. A. (1964), Giordano Bruno and the Hermetic Tradition; Hanegraaff, W. J. (2012).",
+                        "content": """<h2>1. Hermeticism</h2>
+            <p>Rooted in the Greco-Egyptian <em>Corpus Hermeticum</em> and the <em>Emerald Tablet</em>, Hermeticism teaches the unity of mind and cosmos, the axiom <em>"as above, so below,"</em> and inner transformation through direct knowledge (<em>gnosis</em>)—echoing the Igbo balance between <em>Ala Mmụọ</em> and <em>Ụwa</em>.</p>
+            <h2>2. Rosicrucianism</h2>
+            <p>Emerging in early 17th-century European manifestos (<em>Fama Fraternitatis</em>, <em>Confessio Fraternitatis</em>) and later fraternal orders, Rosicrucianism uses the symbol of the rose and cross to represent spiritual refinement, philosophical study, philanthropy, and harmony between science and mysticism.</p>
+            <h2>3. The Hermetic Order of the Golden Dawn</h2>
+            <p>Founded in London in 1888, the Golden Dawn synthesized Kabbalah, astrology, tarot symbolism, alchemy, and ceremonial ritual into a structured graded curriculum of symbolic study and meditative visualization.</p>""",
+                    },
+                    {
+                        "slug": "mental-science-new-thought-and-inner-discipline",
+                        "title": "Mental Science, New Thought, and Mind-Power Traditions",
+                        "subtitle": "Affirmative thought, attention, self-mastery, and parallels with Onye kwe, Chi ya ekwe",
+                        "order": 5,
+                        "sources": "Holmes, E. (1926), The Science of Mind; Troward, T. (1904), The Edinburgh Lectures on Mental Science.",
+                        "content": """<h2>1. Core Principles of Mental Science</h2>
+            <p>19th- and 20th-century Mental Science (associated with Phineas Quimby, Thomas Troward, and Ernest Holmes) explores the relationship between conscious belief, subconscious habit, emotional discipline, and practical life outcomes.</p>
+            <h2>2. Dialogue With Igbo Philosophy</h2>
+            <p>The emphasis on aligned intention and disciplined action resonates directly with the classic Igbo proverb <em>Onye kwe, Chi ya ekwe</em> ("When a person affirms with resolve, their personal <em>Chi</em> affirms alongside them").</p>""",
+                    },
+                    {
+                        "slug": "esoterism-downloadable-study-scripts-and-resources",
+                        "title": "Esoterism Study Scripts, Reference Tables &amp; Downloadable Links",
+                        "subtitle": "Structured offline study sheets and printable comparative guides",
+                        "order": 6,
+                        "sources": "Nkomigbo Open Reference Archive.",
+                        "content": """<h2>1. Downloadable Study Sheets &amp; Reference Scripts</h2>
+            <p>Use these structured plain-text and Markdown reference links (served from your static downloads folder or Monograph Store) for offline study and classroom discussion:</p>
+            <ul>
+              <li><b>Afa 16 Base Configurations Chart:</b> <a href="/static/downloads/afa_16_base_matrix.pdf" download>Download PDF Guide</a></li>
+              <li><b>Comparative Esoterism Matrix (Igbo Odinala, Hermeticism, Rosicrucianism, Golden Dawn, Mental Science):</b> <a href="/static/downloads/comparative_esoterism_script.md" download>Download Markdown Script</a></li>
+              <li><b>Four Elements &amp; Four Market Days Reference Card:</b> <a href="/static/downloads/four_elements_eke_orie_afo_nkwo.pdf" download>Download Reference Card</a></li>
+            </ul>
+            <p><em>Note: Place the matching files inside <code>static/downloads/</code> in your Django project so each link serves directly offline and in production.</em></p>""",
+                    },
+                ],
     "odinala": [
                 {
                     "slug": "four-market-days-and-four-elements-of-nature",
@@ -878,61 +1092,61 @@ ENRICHED_PAGES = {
                 },
             ],
     "uk": [
-            {
-                "slug": "igbo-presence-and-scholarship-in-britain",
-                "title": "Ndị Igbo in the United Kingdom: From 18th-Century Abolitionists to Modern Diaspora",
-                "subtitle": "Equiano, the West African Students' Union (WASU), and contemporary British-Igbo institutions",
-                "order": 1,
-                "sources": "Adi, H. (1998), West Africans in Britain 1900–1960; Fryer, P. (1984), Staying Power.",
-                "content": """<h2>1. Historical Foundations (1780s–1960)</h2>
-    <p>From Olaudah Equiano's 1789 <em>Interesting Narrative</em> in London to 20th-century Igbo students, jurists, and physicians active in the West African Students' Union (WASU), Britain served as a key site of anti-colonial scholarship and cultural organization.</p>
-    <h2>2. Contemporary UK Diaspora</h2>
-    <p>Today, vibrant Igbo cultural unions, language schools, New Yam festivals, and professionals across London, Manchester, Birmingham, and Glasgow sustain living ties with communities across southeastern Nigeria.</p>""",
-            },
-            {
-                "slug": "wasu-and-anti-colonial-igbo-students-in-london",
-                "title": "Igbo Students, WASU, and Anti-Colonial Intellectual Life in Britain (1925–1960)",
-                "subtitle": "Legal inns, medical schools, and constitutional debates in interwar and post-war London",
-                "order": 2,
-                "sources": "Adi, H. (1998), West Africans in Britain 1900–1960.",
-                "content": """<h2>1. Intellectual Networks in London</h2>
-    <p>During the 1930s–1950s, Igbo scholars studying law, medicine, and engineering in London, Oxford, Cambridge, and Edinburgh used the West African Students' Union (WASU) to debate self-government, federalism, and African cultural dignity.</p>
-    <h2>2. Return and Institution Building</h2>
-    <p>Many returned home to establish newspapers, secondary schools, universities, and civic associations that shaped mid-century West Africa.</p>""",
-            },
-            {
-                "slug": "british-igbo-cultural-unions-and-language-schools",
-                "title": "British-Igbo Cultural Unions, Town Associations, and Language Schools",
-                "subtitle": "Passing down Igbo speech, proverbs, and Iri Ji Ọhụrụ to new generations in the UK",
-                "order": 3,
-                "sources": "UK Igbo Community Archive &amp; Town Union Records.",
-                "content": """<h2>1. Community Support Structures</h2>
-    <p>Regional town unions across London, Manchester, Birmingham, Leeds, and Glasgow function as mutual-aid networks—supporting new arrivals, funding hometown boreholes and clinics, and hosting annual cultural assemblies.</p>
-    <h2>2. Intergenerational Transmission</h2>
-    <p>Weekend Igbo language schools and youth cultural troupes ensure British-born children remain fluent in Igbo greetings, naming traditions, and moral values (<em>Omenala</em>).</p>""",
-            },
-            {
-                "slug": "british-archives-igbo-manuscripts-and-research",
-                "title": "UK Archives, Museums, and Igbo Historical Manuscripts",
-                "subtitle": "Navigating the British Library, National Archives (Kew), and university ethnographic collections",
-                "order": 4,
-                "sources": "The National Archives (UK), Colonial Office Records; Pitt Rivers Museum, Oxford.",
-                "content": """<h2>1. Primary-Source Repositories</h2>
-    <p>Major British institutions hold early Igbo wordlists, missionary correspondence, colonial administrative reports, and photographic records covering 19th- and 20th-century southeastern Nigeria.</p>
-    <h2>2. Critical Reading and Open Access</h2>
-    <p>Researchers reading colonial-era archives benefit from cross-checking official dispatches against Igbo oral histories and indigenous scholarship published on platforms like Nkomigbo.</p>""",
-            },
-            {
-                "slug": "contemporary-igbo-professionals-and-civic-life-in-uk",
-                "title": "Contemporary Igbo Professionals, Enterprise, and Civic Life in Britain",
-                "subtitle": "Contributions across healthcare, law, academia, engineering, and creative industries",
-                "order": 5,
-                "sources": "ONS UK Census &amp; Contemporary Diaspora Profiles.",
-                "content": """<h2>1. Professional Excellence</h2>
-    <p>British-Igbo physicians, nurses, barristers, academics, fintech engineers, and entrepreneurs play prominent roles across the NHS, UK universities, Parliament, and the City of London.</p>
-    <h2>2. Homeland-Diaspora Bridge</h2>
-    <p>Through remittances, tech mentorship, and educational partnerships, the UK diaspora remains a vital engine of investment and knowledge exchange with Igboland.</p>""",
-            },
+                {
+                    "slug": "igbo-presence-and-scholarship-in-britain",
+                    "title": "Ndị Igbo in the United Kingdom: From 18th-Century Abolitionists to Modern Diaspora",
+                    "subtitle": "Equiano, the West African Students' Union (WASU), and contemporary British-Igbo institutions",
+                    "order": 1,
+                    "sources": "Adi, H. (1998), West Africans in Britain 1900–1960; Fryer, P. (1984), Staying Power.",
+                    "content": """<h2>1. Historical Foundations (1780s–1960)</h2>
+        <p>From Olaudah Equiano's 1789 <em>Interesting Narrative</em> in London to 20th-century Igbo students, jurists, and physicians active in the West African Students' Union (WASU), Britain served as a key site of anti-colonial scholarship and cultural organization.</p>
+        <h2>2. Contemporary UK Diaspora</h2>
+        <p>Today, vibrant Igbo cultural unions, language schools, New Yam festivals, and professionals across London, Manchester, Birmingham, and Glasgow sustain living ties with communities across southeastern Nigeria.</p>""",
+                },
+                {
+                    "slug": "wasu-and-anti-colonial-igbo-students-in-london",
+                    "title": "Igbo Students, WASU, and Anti-Colonial Intellectual Life in Britain (1925–1960)",
+                    "subtitle": "Legal inns, medical schools, and constitutional debates in interwar and post-war London",
+                    "order": 2,
+                    "sources": "Adi, H. (1998), West Africans in Britain 1900–1960.",
+                    "content": """<h2>1. Intellectual Networks in London</h2>
+        <p>During the 1930s–1950s, Igbo scholars studying law, medicine, and engineering in London, Oxford, Cambridge, and Edinburgh used the West African Students' Union (WASU) to debate self-government, federalism, and African cultural dignity.</p>
+        <h2>2. Return and Institution Building</h2>
+        <p>Many returned home to establish newspapers, secondary schools, universities, and civic associations that shaped mid-century West Africa.</p>""",
+                },
+                {
+                    "slug": "british-igbo-cultural-unions-and-language-schools",
+                    "title": "British-Igbo Cultural Unions, Town Associations, and Language Schools",
+                    "subtitle": "Passing down Igbo speech, proverbs, and Iri Ji Ọhụrụ to new generations in the UK",
+                    "order": 3,
+                    "sources": "UK Igbo Community Archive &amp; Town Union Records.",
+                    "content": """<h2>1. Community Support Structures</h2>
+        <p>Regional town unions across London, Manchester, Birmingham, Leeds, and Glasgow function as mutual-aid networks—supporting new arrivals, funding hometown boreholes and clinics, and hosting annual cultural assemblies.</p>
+        <h2>2. Intergenerational Transmission</h2>
+        <p>Weekend Igbo language schools and youth cultural troupes ensure British-born children remain fluent in Igbo greetings, naming traditions, and moral values (<em>Omenala</em>).</p>""",
+                },
+                {
+                    "slug": "british-archives-igbo-manuscripts-and-research",
+                    "title": "UK Archives, Museums, and Igbo Historical Manuscripts",
+                    "subtitle": "Navigating the British Library, National Archives (Kew), and university ethnographic collections",
+                    "order": 4,
+                    "sources": "The National Archives (UK), Colonial Office Records; Pitt Rivers Museum, Oxford.",
+                    "content": """<h2>1. Primary-Source Repositories</h2>
+        <p>Major British institutions hold early Igbo wordlists, missionary correspondence, colonial administrative reports, and photographic records covering 19th- and 20th-century southeastern Nigeria.</p>
+        <h2>2. Critical Reading and Open Access</h2>
+        <p>Researchers reading colonial-era archives benefit from cross-checking official dispatches against Igbo oral histories and indigenous scholarship published on platforms like Nkomigbo.</p>""",
+                },
+                {
+                    "slug": "contemporary-igbo-professionals-and-civic-life-in-uk",
+                    "title": "Contemporary Igbo Professionals, Enterprise, and Civic Life in Britain",
+                    "subtitle": "Contributions across healthcare, law, academia, engineering, and creative industries",
+                    "order": 5,
+                    "sources": "ONS UK Census &amp; Contemporary Diaspora Profiles.",
+                    "content": """<h2>1. Professional Excellence</h2>
+        <p>British-Igbo physicians, nurses, barristers, academics, fintech engineers, and entrepreneurs play prominent roles across the NHS, UK universities, Parliament, and the City of London.</p>
+        <h2>2. Homeland-Diaspora Bridge</h2>
+        <p>Through remittances, tech mentorship, and educational partnerships, the UK diaspora remains a vital engine of investment and knowledge exchange with Igboland.</p>""",
+                },
         ],
     "europe": [
                 {
@@ -1088,49 +1302,49 @@ ENRICHED_PAGES = {
                 },
             ],
     "lang2": [
-        {
-            "slug": "igbo-vowel-harmony-nkwekọrịta-ụdaume",
-            "title": "Nkwekọrịta Ụdaume: The Eight-Vowel Harmony System in Living Speech",
-            "subtitle": "Light (ATR-) vs. Heavy (ATR+) vowel sets governing affixes and verb conjugation",
-            "order": 1,
-            "sources": "Emenanjo, E. N. (1978), Elements of Modern Igbo Grammar; Williamson, K. (1972).",
-            "content": """<h2>1. The Two Symmetrical Vowel Sets</h2>
-<p>Modern Igbo divides its eight vowels into two harmony groups based on tongue-root advancement (+ATR vs. -ATR):</p>
-<ul>
-  <li><b>Heavy Set (+ATR):</b> <b>e, i, o, u</b></li>
-  <li><b>Light Set (-ATR):</b> <b>a, ị, ọ, ụ</b></li>
-</ul>
-<h2>2. How Harmony Shapes Everyday Grammar</h2>
-<p>Prefixes and suffixes automatically harmonize with the verb root. For example, the infinitive prefix <em>i-/ị-</em> yields <b>i-ri</b> ("to eat") with heavy <em>i</em>, but <b>ị-za</b> ("to sweep") with light <em>a</em>. Preserving sub-dots (<em>ị, ọ, ụ</em>) is essential for accurate reading and pronunciation.</p>""",
-        },
-        {
-            "slug": "tonal-grammar-and-semantic-precision",
-            "title": "Ụdaolu: Tonal Grammar and Meaning Distinction in Contemporary Igbo",
-            "subtitle": "High (´), Low (`), and Downstep (ˉ) tones across nouns, verbs, and associative constructions",
-            "order": 2,
-            "sources": "Green, M. M. &amp; Igwe, G. E. (1963), A Descriptive Grammar of Igbo.",
-            "content": """<h2>1. Tone as a Core Lexical Feature</h2>
-<p>Igbo is a register-tone language where pitch pattern distinguishes otherwise identical consonant-vowel sequences:</p>
-<ul>
-  <li><b>ákwá</b> (High-High) = Cry / weeping</li>
-  <li><b>àkwà</b> (Low-Low) = Bed / bridge</li>
-  <li><b>àkwá</b> (Low-High) = Egg</li>
-  <li><b>ákwà</b> (High-Low) = Cloth / wrapper</li>
-</ul>
-<h2>2. Associative Tone Shift</h2>
-<p>Tone also encodes grammatical possession without prepositions: combining <em>isi</em> (head) + <em>ewu</em> (goat) shifts the tonal contour to express <em>isi ewu</em> ("goat's head"), demonstrating why accurate orthography must account for both segmental consonants (Nkomigbo's 43-letter thesis) and prosodic tone.</p>""",
-        },
-        {
-            "slug": "dialect-continuum-and-standard-igbo-evolution",
-            "title": "From Isuama and Union Igbo to Living Central &amp; Standard Igbo",
-            "subtitle": "How regional dialects enrich contemporary literature, broadcast, and digital Igbo",
-            "order": 3,
-            "sources": "Oraka, L. N. (1983), The Foundations of Igbo Studies; Manfredi, V. (1991).",
-            "content": """<h2>1. Historical Standardization Milestones</h2>
-<p>Written Igbo evolved through Crowther's 19th-century <em>Isuama</em> primers, Archdeacon Dennis's <em>Union Igbo</em> Bible (1913), the 1961 <em>Ọnwụ Orthography</em>, and contemporary Central/Standard Igbo.</p>
-<h2>2. Living Adoption of Phonemic Corrections</h2>
-<p>Contemporary speakers across Onitsha, Owerri, Nsukka, Ngwa, Abakaliki, and Anioma retain rich aspirated, nasalized, and labialized consonants (<em>bh, gh, zh, ts, cw</em>) in daily speech—demonstrating how living usage continually informs Nkomigbo's 43-letter orthography reforms.</p>""",
-        },
+                {
+                    "slug": "igbo-vowel-harmony-nkwekọrịta-ụdaume",
+                    "title": "Nkwekọrịta Ụdaume: The Eight-Vowel Harmony System in Living Speech",
+                    "subtitle": "Light (ATR-) vs. Heavy (ATR+) vowel sets governing affixes and verb conjugation",
+                    "order": 1,
+                    "sources": "Emenanjo, E. N. (1978), Elements of Modern Igbo Grammar; Williamson, K. (1972).",
+                    "content": """<h2>1. The Two Symmetrical Vowel Sets</h2>
+        <p>Modern Igbo divides its eight vowels into two harmony groups based on tongue-root advancement (+ATR vs. -ATR):</p>
+        <ul>
+          <li><b>Heavy Set (+ATR):</b> <b>e, i, o, u</b></li>
+          <li><b>Light Set (-ATR):</b> <b>a, ị, ọ, ụ</b></li>
+        </ul>
+        <h2>2. How Harmony Shapes Everyday Grammar</h2>
+        <p>Prefixes and suffixes automatically harmonize with the verb root. For example, the infinitive prefix <em>i-/ị-</em> yields <b>i-ri</b> ("to eat") with heavy <em>i</em>, but <b>ị-za</b> ("to sweep") with light <em>a</em>. Preserving sub-dots (<em>ị, ọ, ụ</em>) is essential for accurate reading and pronunciation.</p>""",
+                },
+                {
+                    "slug": "tonal-grammar-and-semantic-precision",
+                    "title": "Ụdaolu: Tonal Grammar and Meaning Distinction in Contemporary Igbo",
+                    "subtitle": "High (´), Low (`), and Downstep (ˉ) tones across nouns, verbs, and associative constructions",
+                    "order": 2,
+                    "sources": "Green, M. M. &amp; Igwe, G. E. (1963), A Descriptive Grammar of Igbo.",
+                    "content": """<h2>1. Tone as a Core Lexical Feature</h2>
+        <p>Igbo is a register-tone language where pitch pattern distinguishes otherwise identical consonant-vowel sequences:</p>
+        <ul>
+          <li><b>ákwá</b> (High-High) = Cry / weeping</li>
+          <li><b>àkwà</b> (Low-Low) = Bed / bridge</li>
+          <li><b>àkwá</b> (Low-High) = Egg</li>
+          <li><b>ákwà</b> (High-Low) = Cloth / wrapper</li>
+        </ul>
+        <h2>2. Associative Tone Shift</h2>
+        <p>Tone also encodes grammatical possession without prepositions: combining <em>isi</em> (head) + <em>ewu</em> (goat) shifts the tonal contour to express <em>isi ewu</em> ("goat's head"), demonstrating why accurate orthography must account for both segmental consonants (Nkomigbo's 43-letter thesis) and prosodic tone.</p>""",
+                },
+                {
+                    "slug": "dialect-continuum-and-standard-igbo-evolution",
+                    "title": "From Isuama and Union Igbo to Living Central &amp; Standard Igbo",
+                    "subtitle": "How regional dialects enrich contemporary literature, broadcast, and digital Igbo",
+                    "order": 3,
+                    "sources": "Oraka, L. N. (1983), The Foundations of Igbo Studies; Manfredi, V. (1991).",
+                    "content": """<h2>1. Historical Standardization Milestones</h2>
+        <p>Written Igbo evolved through Crowther's 19th-century <em>Isuama</em> primers, Archdeacon Dennis's <em>Union Igbo</em> Bible (1913), the 1961 <em>Ọnwụ Orthography</em>, and contemporary Central/Standard Igbo.</p>
+        <h2>2. Living Adoption of Phonemic Corrections</h2>
+        <p>Contemporary speakers across Onitsha, Owerri, Nsukka, Ngwa, Abakaliki, and Anioma retain rich aspirated, nasalized, and labialized consonants (<em>bh, gh, zh, ts, cw</em>) in daily speech—demonstrating how living usage continually informs Nkomigbo's 43-letter orthography reforms.</p>""",
+                },
     ],
 }
 
@@ -1232,3 +1446,5 @@ class Command(BaseCommand):
                 f"{created_pages} pages created, {updated_pages} pages updated. Total published pages: {Page.objects.filter(is_published=True).count()}."
             )
         )
+        
+    help = "Unify the 24 canonical subjects and seed rich reference pages across Nkomigbo."
