@@ -1,3 +1,4 @@
+<!-- C:\hosting\nkomigbo_hosting\subjects\templates\subjects\page_detail.html -->
 {% extends "core/base.html" %}
 {% block content %}
 <style>
@@ -26,6 +27,38 @@
   .mkomigbo-content h2 { background:#2c5f2d; color:white !important; padding:10px 14px; border-radius:6px; margin-top:2rem; }
   .mkomigbo-badge { background:#0a4a3a; color:#d4a017; padding:12px; border-radius:8px; text-align:center; font-weight:bold; margin:1rem 0; }
   .mkomigbo-alert { border-left:5px solid #d4a017; background:#fff8dc; padding:12px 16px; margin:1rem 0; border-radius:4px; }
+
+  /* Uniform Nkomigbo Reference Hierarchy (applies to ALL numbered pages) */
+  .page-body h2,
+  .article-content h2,
+  .nk-belief-article h2 {
+    background: #ecfdf5 !important;
+    border-left: 6px solid #0a4a3a !important;
+    padding: 12px 18px !important;
+    border-radius: 8px !important;
+    margin: 34px 0 14px 0 !important;
+    color: #0a4a3a !important;
+    font-size: 1.35rem !important;
+    font-weight: 800 !important;
+    line-height: 1.35 !important;
+    display: block !important;
+  }
+
+  .page-body h3,
+  .article-content h3,
+  .nk-belief-article h3 {
+    background: #f8fafc !important;
+    border-left: 4px solid #16a34a !important;
+    padding: 8px 14px !important;
+    border-radius: 6px !important;
+    margin: 22px 0 10px 18px !important;
+    color: #065f46 !important;
+    font-size: 1.1rem !important;
+    font-weight: 700 !important;
+    line-height: 1.35 !important;
+    display: block !important;
+  }
+
 </style>
 <div class="container mt-4">
 <nav style="font-size:0.9rem"><a href="{% url 'subjects:list' %}">All Subjects</a> > <a href="{% url 'subjects:detail' subject.slug %}">{{ subject.name }}</a> > {{ page.title }}</nav>
