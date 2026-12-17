@@ -1,3 +1,4 @@
+<!-- C:\hosting\nkomigbo_hosting\subjects\templates\subjects\subject_detail.html -->
 {% extends "core/base.html" %}
 {% block content %}
 <style>
@@ -15,39 +16,42 @@
 </style>
 
 <div class="detail-hero">
-<div class="breadcrumb"><a href="/">Home</a> > <a href="/subjects/">Subjects</a> > {{ subject.name }}</div>
-<h1>{{ subject.name }} - Child Pages</h1>
-<p>Parent: Subjects (21) > This subject: {{ subject.name }} - {{ pages|length }} pages. Square balanced, 5 per row, not touching margins.</p>
+  <div class="breadcrumb"><a href="/">Home</a> &gt; <a href="/subjects/">Subjects</a> &gt; {{ subject.name }}</div>
+  <h1>{{ subject.name }} &mdash; Reference Pages</h1>
+  <p>{{ pages|length }} page{{ pages|length|pluralize }} in {{ subject.name }}.</p>
 </div>
 
 <div class="detail-wrap">
-<h2>📖 {{ subject.name }} Pages (Level Below Subject)</h2>
-<p style="color:#666">These pages belong only to {{ subject.name }}. Inter-subject links allowed where needed for reference.</p>
+  <h2>📖 {{ subject.name }} Pages</h2>
+  <p style="color:#666">These pages belong to {{ subject.name }}. Inter-subject links appear where needed for cross-reference.</p>
 
-<div class="child-grid">
-{% if subject.slug == 'spirituality' %}
-<div style='background:linear-gradient(135deg,#0a4a3a 0%,#1a5e20 100%);color:white;padding:16px;border-radius:12px;margin:0 5% 20px 5%;text-align:center;border:2px solid #FFD700'>
-<b>🔥 Today's Igbo Day (Amuzhi):</b> <a href='/amuzhi/today/' style='color:#FFD700;font-weight:900;text-decoration:underline'>Check Today - EKE ORIE AFO NKWO</a> | 
-<a href='/amuzhi/' style='color:white'>13 Months Calendar</a> | 
-<a href='/amuzhi/calculator/' style='color:#FFD700'>Find Your Birth Day</a> | 
-<a href='/awag/'>AWAG</a>
-</div>
-{% endif %}
-{% for page in pages %}
-<div class="page-card">
-<h3 style="color:#0a4a3a;margin:0 0 8px 0">{{ page.title }}</h3>
-<p style="font-size:0.8rem;color:#888">Slug: {{ page.slug }}</p>
-<p style="font-size:0.85rem;color:#555;margin-top:8px">{{ page.excerpt|default:"Page content..."|truncatewords:18 }}</p>
-<a href="/subjects/{{ subject.slug }}/{{ page.slug }}/" style="background:#0a4a3a;color:white;padding:8px 14px;border-radius:20px;text-decoration:none;font-size:0.85rem;margin-top:12px;display:inline-block">Read →</a>
-</div>
-{% empty %}
-<div style="grid-column:1/-1;background:#fff8e1;padding:24px;border-radius:14px;text-align:center">No child pages yet for {{ subject.name }}. Add in Admin > Subjects > Pages. This subject will hold: {% if subject.slug == 'spirituality' %}EKE, ORIE, AFO, NKWO, Deities, Shrines, Cults{% else %}5-15 pages{% endif %}</div>
-{% endfor %}
-</div>
+  {% if subject.slug == 'odinala' or subject.slug == 'spirituality' %}
+  <div style="background:linear-gradient(135deg,#0a4a3a 0%,#1a5e20 100%);color:white;padding:16px;border-radius:12px;margin:0 0 20px 0;text-align:center;border:2px solid #FFD700">
+    <b>🔥 Today's Igbo Day (Amuzhi):</b> <a href="/amuzhi/today/" style="color:#FFD700;font-weight:900;text-decoration:underline">Check Today - EKE ORIE AFO NKWO</a> |
+    <a href="/amuzhi/" style="color:white">13 Months Calendar</a> |
+    <a href="/amuzhi/calculator/" style="color:#FFD700">Find Your Birth Day</a> |
+    <a href="/awag/" style="color:white">AWAG</a>
+  </div>
+  {% endif %}
 
-<div style="margin-top:30px;background:#f5f5f5;padding:16px;border-radius:12px">
-<b>Navigation:</b> <a href="/">Home (21 subjects)</a> | <a href="/subjects/">All Subjects</a> | <a href="/community/">Community</a>
-</div>
+  <div class="child-grid">
+    {% for page in pages %}
+    <div class="page-card">
+      <h3 style="color:#0a4a3a;margin:0 0 8px 0">{{ page.title }}</h3>
+      <p style="font-size:0.8rem;color:#888">Slug: {{ page.slug }}</p>
+      <p style="font-size:0.85rem;color:#555;margin-top:8px">{{ page.excerpt|default:"Read chapter..."|truncatewords:18 }}</p>
+      <a href="/subjects/{{ subject.slug }}/{{ page.slug }}/" style="background:#0a4a3a;color:white;padding:8px 14px;border-radius:20px;text-decoration:none;font-size:0.85rem;margin-top:12px;display:inline-block">Read →</a>
+    </div>
+    {% empty %}
+    <div style="grid-column:1/-1;background:#fff8e1;padding:24px;border-radius:14px;text-align:center">
+      No child pages yet for {{ subject.name }}. Add in Admin &gt; Subjects &gt; Pages.
+    </div>
+    {% endfor %}
+  </div>
+
+  <div style="margin-top:30px;background:#f5f5f5;padding:16px;border-radius:12px">
+    <b>Navigation:</b> <a href="/">Home</a> | <a href="/subjects/">All Subjects</a> | <a href="/community/">Community</a>
+  </div>
 </div>
 
 <div style="max-width:860px;margin:28px auto;padding:16px 20px;background:#fffbeb;border:1.5px solid #facc15;border-radius:14px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;font-family:'Segoe UI',sans-serif">
