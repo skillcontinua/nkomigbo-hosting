@@ -249,26 +249,84 @@ ENRICHED_PAGES = {
             ],
     "belief": [
                 {
-                    "slug": "chukwu-chi-and-igbo-metaphysics",
-                    "title": "Chukwu, Chi, and Igbo Metaphysics of Personhood",
-                    "subtitle": "Supreme Creator (Chineke), personal divine spark (Chi), and destiny (Akaraka)",
-                    "order": 1,
-                    "sources": "Achebe, C. (1975), 'Chi in Igbo Cosmology' in Morning Yet on Creation Day; Metuh, E. I. (1981).",
-                    "content": """<h2>1. Chukwu and Chineke</h2>
-        <p>In Igbo cosmology, <b>Chukwu</b> (<em>Chi-Ukwu</em>, the Great Spirit) or <b>Chineke</b> (<em>Chi na-eke</em>, the Creator Spirit) is the ultimate source of existence, order, and moral law (<em>Omenala</em>).</p>
-        <h2>2. Personal Chi and Co-Creation</h2>
-        <p>Every human being enters the world accompanied by a personal <b>Chi</b>—an individualized divine spark and spiritual guardian. Igbo philosophy teaches neither fatalism nor isolated individualism: <em>Onye kwe, Chi ya ekwe</em> ("When a person affirms with resolve, their Chi affirms with them").</p>""",
-                },
-                {
-                    "slug": "ilo-uwa-reincarnation-and-ancestral-continuity",
-                    "title": "Ịlọ Ụwa: Cyclical Return, Ancestral Lineage, and Ethical Accountability",
-                    "subtitle": "How Ndị Ichịe (ancestors) bridge the visible world (Ụwa) and spirit realm (Ala Mmụọ)",
-                    "order": 2,
-                    "sources": "Onyewuenyi, I. C. (1996), African Belief in Reincarnation: A Philosophical Reappraisal.",
-                    "content": """<h2>1. Continuity Between Living and Ancestors</h2>
-        <p>Death in Igbo thought is a transition rather than extinction. Elders who lived upright lives and received full burial rites join <b>Ndị Ichịe</b> (the honored ancestors), continuing to watch over their <em>Umunna</em>.</p>
-        <h2>2. Ịlọ Ụwa (Return to the World)</h2>
-        <p>Through <em>Ịlọ Ụwa</em>, ancestral traits, character strengths, and unresolved life missions reappear within descendants—often identified through naming ceremonies (<em>Ịgụ Aha</em>) and divination (<em>Afa</em>).</p>""",
+                    "slug": "belief-systems-overview",
+                    "title": "Belief Systems: An Expository Narrative and Comparative Map",
+                    "subtitle": "From the nature of belief to monotheism, pantheism, panentheism, nonbelief, and Igbo cosmology",
+                    "order": 0,
+                    "sources": "Schwitzgebel, E. (2019), 'Belief', Stanford Encyclopedia of Philosophy; Culp, J. (2017), 'Panentheism', SEP; Mbiti, J. S. (1969); Idowu, E. B. (1973), African Traditional Religion; Metuh, E. I. (1981), God and Man in African Religion.",
+                    "content": """<h2>1. The Nature of Belief</h2>
+        <p>To believe something, in the standard philosophical sense, is to take it to be the case or regard it as true. This minimal definition deliberately strips away the intensity or certainty that everyday speech often attaches to the word "belief." On this account, belief is not necessarily conscious, reflective, or deeply held; it is simply the cognitive stance of a rational agent toward a proposition.</p>
+        <p>Beliefs share five core features that matter for understanding belief systems: they are largely involuntary; they aim at truth; they are responsive to evidence; they strive toward internal coherence; and they come in <b>degrees</b> (confidence is a spectrum, not merely a binary switch). A <b>belief system</b> is therefore not just a list of claims, but an integrated, degree-graded framework through which a person or community navigates reality.</p>
+        <p>In religion and metaphysics, belief systems organize answers about ultimate reality along two primary axes: (1) the number and nature of divine entities, and (2) the relationship between the divine and the cosmos.</p>
+
+        <h2>2. The Spectrum of Theism</h2>
+
+        <h3>2.1 Monotheism</h3>
+        <p><b>Monotheism</b> is the belief in a single, exclusive deity who is personal, ultimate, and uniquely worthy of worship—exemplified by Judaism, Christianity, Islam, ancient Egyptian Atenism, and certain strands of Zoroastrianism. Its philosophical power lies in unifying existence, providence, and moral law in one Ground. Its sharpest tension is the <b>problem of evil</b>: if God is both omnipotent and perfectly good, why does suffering exist?</p>
+
+        <h3>2.2 Classical Theism (Distinct from Broad Monotheism)</h3>
+        <p>In philosophical theology, <b>theism</b> designates a specific conception of God as the single, personal Ground of the universe—<b>both transcendent and immanent</b>: sovereign over creation yet actively working within it. It differs from deism (transcendence without active involvement) and pantheism (immanence without distinction).</p>
+
+        <h3>2.3 Henotheism and Monolatry</h3>
+        <p><b>Henotheism</b> acknowledges a supreme deity (or a plurality of lesser spiritual powers) while devoting primary reverence to one supreme God. <b>Monolatry</b> goes a step further, permitting belief that other deities exist while insisting that a community worship only one. These categories are essential for understanding ancient Near Eastern traditions as well as many African indigenous cosmologies—including Igbo concepts of <em>Chukwu</em> alongside <em>Alusi</em> and ancestors.</p>
+
+        <h3>2.4 Polytheism</h3>
+        <p><b>Polytheism</b> affirms a plurality of distinct gods, each with its own domain, character, and sphere of influence—as seen in classical Greek, Roman, Mesopotamian, Norse, and many Hindu and East Asian traditions. Rather than a "primitive" stage, polytheism offers a coherent way to explain the diversity of human experience and diffuses the monotheistic problem of evil, since no single deity is unlimited. Its philosophical tension is <b>ultimacy</b>: if each god is limited by others, none is truly absolute.</p>
+
+        <h3>2.5 Pantheism</h3>
+        <p><b>Pantheism</b> (Greek <em>pan</em> + <em>theos</em>, "all is God") holds that God and Nature are identical. Articulated rigorously by Baruch Spinoza—and echoed in the Upanishads, Daoist metaphysics, and Stoicism—pantheism sees mind and matter as attributes of one infinite substance. Its tension is <b>moral distinction</b>: if everything is divine, drawing a sharp ontological line between good and evil becomes difficult.</p>
+
+        <h3>2.6 Panentheism</h3>
+        <p><b>Panentheism</b> (<em>pan</em> + <em>en</em> + <em>theos</em>, "all-in-God") positions itself between classical theism and pantheism. The cosmos exists <em>within</em> God, yet God is more than the cosmos—an asymmetric relationship often illustrated by how winds move through open space without confining space itself. Found in the <em>Bhagavad-Gita</em>, Christian mysticism, Kabbalah, Sufism, and process theology, panentheism preserves both transcendence and intimacy while facing the challenge of defining "in" with conceptual precision.</p>
+
+        <h2>3. Beyond the Theistic Spectrum</h2>
+
+        <h3>3.1 Dualism</h3>
+        <p><b>Dualism</b> posits two co-eternal, opposing principles—such as Good and Evil or Spirit and Matter (seen in classical Zoroastrianism, Manichaeism, and Gnostic schools). It takes evil seriously as a real, positive force rather than a mere absence of good, but at the cost of unity: if evil is eternal, final redemption becomes harder to secure.</p>
+
+        <h3>3.2 Deism</h3>
+        <p><b>Deism</b> affirms a Creator or First Cause who designs the cosmos and sets natural laws in motion, then steps back without ongoing miracles or special revelation. Prominent during the Enlightenment, deism preserves rational order and transcendence at the cost of personal providence and relationship.</p>
+
+        <h3>3.3 Atheism and Nonbelief</h3>
+        <p><b>Atheism</b> rejects the existence of gods and takes multiple forms—including academic atheists, activist atheists, antitheists (who critique religion directly), non-theists (who simply lack belief), and ritual atheists (who participate in traditions for community value). Grounded in naturalism, materialism, or skepticism, atheism argues that nature requires no divine hypothesis—while placing full responsibility for meaning and ethics on human agents.</p>
+
+        <h3>3.4 Agnosticism, Apatheism, and Ignosticism</h3>
+        <p><b>Agnosticism</b> is primarily a claim about <em>knowledge</em>: the existence of God is unknown or unknowable, warranting suspended judgment (either provisionally pending evidence or as a principled limit of human reason). Related stances include <b>apatheism</b> (pragmatic indifference to whether deities exist) and <b>ignosticism</b> (the view that the question cannot even be answered until the word "God" is defined clearly).</p>
+
+        <h2>4. Comparative Overview Matrix</h2>
+        <table style="width:100%;border-collapse:collapse;margin:16px 0;font-size:0.92rem">
+          <thead>
+            <tr style="background:#0a4a3a;color:#fff;text-align:left">
+              <th style="padding:10px;border:1px solid #d1fae5">Position</th>
+              <th style="padding:10px;border:1px solid #d1fae5">What Is Ultimate?</th>
+              <th style="padding:10px;border:1px solid #d1fae5">Primary Insight</th>
+              <th style="padding:10px;border:1px solid #d1fae5">Core Tension</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td style="padding:8px;border:1px solid #e2e8f0"><b>Monotheism / Theism</b></td><td style="padding:8px;border:1px solid #e2e8f0">One personal God</td><td style="padding:8px;border:1px solid #e2e8f0">Unity of truth &amp; moral order</td><td style="padding:8px;border:1px solid #e2e8f0">Problem of evil</td></tr>
+            <tr style="background:#f8fafc"><td style="padding:8px;border:1px solid #e2e8f0"><b>Henotheism</b></td><td style="padding:8px;border:1px solid #e2e8f0">One supreme God over lesser powers</td><td style="padding:8px;border:1px solid #e2e8f0">Balances unity with local mediation</td><td style="padding:8px;border:1px solid #e2e8f0">Boundary of devotion</td></tr>
+            <tr><td style="padding:8px;border:1px solid #e2e8f0"><b>Polytheism</b></td><td style="padding:8px;border:1px solid #e2e8f0">Many distinct deities</td><td style="padding:8px;border:1px solid #e2e8f0">Honors diversity of experience</td><td style="padding:8px;border:1px solid #e2e8f0">No single absolute</td></tr>
+            <tr style="background:#f8fafc"><td style="padding:8px;border:1px solid #e2e8f0"><b>Pantheism</b></td><td style="padding:8px;border:1px solid #e2e8f0">God = Nature / Reality</td><td style="padding:8px;border:1px solid #e2e8f0">Total sacredness of the cosmos</td><td style="padding:8px;border:1px solid #e2e8f0">Blurring good vs. evil</td></tr>
+            <tr><td style="padding:8px;border:1px solid #e2e8f0"><b>Panentheism</b></td><td style="padding:8px;border:1px solid #e2e8f0">Cosmos exists <em>in</em> God</td><td style="padding:8px;border:1px solid #e2e8f0">Transcendence + intimacy</td><td style="padding:8px;border:1px solid #e2e8f0">Defining "inclusion"</td></tr>
+            <tr style="background:#f8fafc"><td style="padding:8px;border:1px solid #e2e8f0"><b>Dualism</b></td><td style="padding:8px;border:1px solid #e2e8f0">Two opposing eternal forces</td><td style="padding:8px;border:1px solid #e2e8f0">Takes evil seriously</td><td style="padding:8px;border:1px solid #e2e8f0">Redemption &amp; unity</td></tr>
+            <tr><td style="padding:8px;border:1px solid #e2e8f0"><b>Deism</b></td><td style="padding:8px;border:1px solid #e2e8f0">Non-intervening Creator</td><td style="padding:8px;border:1px solid #e2e8f0">Reconciles order &amp; science</td><td style="padding:8px;border:1px solid #e2e8f0">Absence of providence</td></tr>
+            <tr style="background:#f8fafc"><td style="padding:8px;border:1px solid #e2e8f0"><b>Atheism</b></td><td style="padding:8px;border:1px solid #e2e8f0">Nature alone</td><td style="padding:8px;border:1px solid #e2e8f0">Natural sufficiency &amp; autonomy</td><td style="padding:8px;border:1px solid #e2e8f0">Grounding objective meaning</td></tr>
+            <tr><td style="padding:8px;border:1px solid #e2e8f0"><b>Agnosticism</b></td><td style="padding:8px;border:1px solid #e2e8f0">Unknown / unknowable</td><td style="padding:8px;border:1px solid #e2e8f0">Epistemic humility</td><td style="padding:8px;border:1px solid #e2e8f0">Inconclusive stance</td></tr>
+          </tbody>
+        </table>
+
+        <h2>5. Where Does Igbo Cosmology Sit on This Spectrum?</h2>
+        <p>Traditional Igbo worldview resists being forced neatly into European labels like "polytheism" or "animism." Scholars such as E. Bolaji Idowu and Emefie Ikenga-Metuh describe it as a form of <b>diffused monotheism</b> or <b>relational panentheism</b>:</p>
+        <ul>
+          <li><b>Chukwu / Chineke (Supreme Source):</b> One ultimate creative Ground—never represented by an idol or confined to a single shrine.</li>
+          <li><b>Personal Chi (Immanent Spark):</b> Every individual carries a unique divine portion, making the relationship with ultimate reality both deeply personal and co-creative (<em>Onye kwe, Chi ya ekwe</em>).</li>
+          <li><b>Alusi &amp; Ndị Ichịe (Mediating Forces):</b> Spiritual agents and honored ancestors govern ecological and moral domains under <em>Ala</em> (the Earth) and <em>Omenala</em>, echoing aspects of henotheistic mediation without displacing the supremacy of Chukwu.</li>
+        </ul>
+
+        <h2>6. Conclusion: Belief Systems as Existential Orientations</h2>
+        <p>The spectrum of belief systems is not a ladder from error to truth, nor a progression from primitive to advanced. Each position is a lived existential posture—trust and submission (monotheism), negotiation and balance (polytheism and henotheism), identification and contemplation (pantheism), participation and communion (panentheism), or autonomy and responsibility (atheism).</p>
+        <p>The philosophical task—and Nkomigbo's goal in this Belief section—is not to declare a hasty winner, but to understand the internal logic of each worldview, the insights it preserves, and the costs it incurs.</p>""",
                 },
             ],
     "esoterism": [
