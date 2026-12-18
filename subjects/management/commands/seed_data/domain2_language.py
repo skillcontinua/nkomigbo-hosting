@@ -1,4 +1,53 @@
+# subjects/management/commands/seed_data/domain2_language.py
+
 LANGUAGE_PAGES = {
-    "language1": [ ... ],
-    "lang2": [ ... ],
-}
+    "language1": [
+        {
+            "slug": "onu-ogugu-igbo-counting-and-vigecimal-mathematics",
+            "title": "Ọnụ Ọgụgụ: Traditional Igbo Counting, Base-20 Arithmetic, and Record Keeping",
+            "subtitle": "Otu, Iri, Ogu (20), Nnu (400), and tally systems in commerce and calendar reckoning",
+            "order": 2,
+            "sources": "Zaslavsky, C. (1973), Africa Counts: Number and Pattern in African Cultures.",
+            "content": """<h2>1. Vigesimal (Base-20) Architecture</h2>
+        <p>Classical Igbo numeration builds on <b>10 (<em>Iri</em>)</b>, <b>20 (<em>Ogu</em>)</b>, and <b>400 (<em>Nnu</em> = 20 × 20)</b>, allowing rapid mental grouping of cowries, yams, and market days without positional zeros:</p>
+        <ul>
+          <li><b>1–10:</b> Otu, Abụọ, Atọ, Anọ, Ise, Isii, Asaa, Asatọ, Itoolu, Iri.</li>
+          <li><b>20 &amp; 40:</b> Ogu (20), Ogu abụọ (40).</li>
+          <li><b>400 &amp; 8,000:</b> Nnu (400), Nnu iri abụọ (8,000).</li>
+        </ul>
+        <h2>2. Record Keeping and Adaptive Modernization</h2>
+        <p>Merchants tracked debts with knotted cords, chalk tally strokes (<em>nzu</em>), and cowrie bundles. Modern decimal adaptations (<em>Narị</em> = 100, <em>Puku</em> = 1,000, <em>Nde</em> = 1,000,000) standardized Igbo arithmetic for contemporary banking and education while preserving <em>Ogu</em> in proverb and ritual speech.</p>""",
+        },
+    ],
+    "lang2": [
+        {
+            "slug": "igbo-vowel-harmony-nkwekọrịta-ụdaume",
+            "title": "Nkwekọrịta Ụdaume: The Eight-Vowel Harmony System in Living Speech",
+            "subtitle": "Light (ATR-) vs. Heavy (ATR+) vowel sets governing affixes and verb conjugation",
+            "order": 1,
+            "sources": "Emenanjo, E. N. (1978), Elements of Modern Igbo Grammar; Williamson, K. (1972).",
+            "content": """<h2>1. The Two Symmetrical Vowel Sets</h2>
+        <p>Modern Igbo divides its eight vowels into two harmony groups based on tongue-root advancement (+ATR vs. -ATR):</p>
+        <ul>
+          <li><b>Heavy Set (+ATR):</b> <b>e, i, o, u</b></li>
+          <li><b>Light Set (-ATR):</b> <b>a, ị, ọ, ụ</b></li>
+        </ul>
+        <h2>2. How Harmony Shapes Everyday Grammar</h2>
+        <p>Prefixes and suffixes automatically harmonize with the verb root. For example, the infinitive prefix <em>i-/ị-</em> yields <b>i-ri</b> ("to eat") with heavy <em>i</em>, but <b>ị-za</b> ("to sweep") with light <em>a</em>. Preserving sub-dots (<em>ị, ọ, ụ</em>) is essential for accurate reading and pronunciation.</p>""",
+        },
+        {
+            "slug": "tonal-grammar-and-semantic-precision",
+            "title": "Ụdaolu: Tonal Grammar and Meaning Distinction in Contemporary Igbo",
+            "subtitle": "High (´), Low (`), and Downstep (ˉ) tones across nouns, verbs, and associative constructions",
+            "order": 2,
+            "sources": "Green, M. M. &amp; Igwe, G. E. (1963), A Descriptive Grammar of Igbo.",
+            "content": """<h2>1. Tone as a Core Lexical Feature</h2>
+        <p>Igbo is a register-tone language where pitch pattern distinguishes otherwise identical consonant-vowel sequences:</p>
+        <ul>
+          <li><b>ákwá</b> (High-High) = Cry / weeping</li>
+          <li><b>àkwà</b> (Low-Low) = Bed / bridge</li>
+          <li><b>àkwá</b> (Low-High) = Egg</li>
+          <li><b>ákwà</b> (High-Low) = Cloth / wrapper</li>
+        </ul>
+        <h2>2. Associative Tone Shift</h2>
+        <p>Tone also encodes grammatical possession without prepositions: combining <em>isi
