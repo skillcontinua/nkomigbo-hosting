@@ -655,5 +655,98 @@ COSMOLOGY_PAGES = {
         <h2>2. Ogu (Moral Innocence)</h2>
         <p>While <em>Ọfọ</em> represents righteous authority, <em>Ogu</em> represents clean hands and innocence before conflict. An Igbo elder invokes <em>Ọfọ na Ogu</em> to affirm that they have neither provoked injustice nor harmed an innocent neighbor.</p>""",
         },
+        {
+                    "slug": "kola-nut-lobes-1-to-9-complete-igbo-exposition",
+                    "title": "The Kola-Nut Lobes (1 to 9+): A Complete Igbo Cosmological Exposition",
+                    "subtitle": "Reading Oji Mmụọ, Oji Gworo, Oji Ikenga, Oji Udo na Ngozi, Oji Ọmụmụ, Oji Ndi Ichie, Oji Asaa, Oji Asatọ, and beyond",
+                    "order": 4,
+                    "sources": "Eze, J. (2022), The Cosmology of Kola Nut (Oji-Igbo), JATR UNN; Igbo Studies Review Vol. 10 (2022); Aro News Online — Arochukwu Kingdom Example; NAJP — Ontology of Oji Igbo.",
+                    "content": """<p>The kola nut, <em>ọjị Igbo</em> (<em>Cola acuminata</em>), is one of the most sacred objects in Igbo life. It is the first thing presented at a gathering, the medium through which prayers are offered, and a living sign through which the living commune with Chukwu, the ancestors, and the deities.</p>
+        <p>Its lobes are not random; they are read as a <b>sacred numerical language</b>. While interpretations vary across Nri, Arochukwu, Onitsha, Ngwa, Isuofia, and other communities, the broad traditional framework reveals the character of a gathering, the mood of the ancestors, and the balance of cosmic forces.</p>
+        <h2>1. The Lobes From One to Nine and Beyond</h2>
+        <ul>
+          <li><b>1 Lobe — <em>Oji Mmụọ</em> (or <em>Oji Ogbi</em>):</b> The kola of the spirit or &ldquo;dumb kola.&rdquo; Generally not eaten by humans because it belongs to the spirit world. Lesson: reverence for sacred boundaries.</li>
+          <li><b>2 Lobes — <em>Oji Gworo</em>:</b> Represents duality (male/female, spirit/body, self/other). Many traditions regard it as unsuitable for major sacred ceremonies. Lesson: discernment.</li>
+          <li><b>3 Lobes — <em>Oji Ikenga</em> (or <em>Oji Dike</em> / <em>Oji Echichi</em>):</b> Kola of strength, courage, achievement, and titled persons. Often kept close rather than shared widely. Lesson: courage and discipline.</li>
+          <li><b>4 Lobes — <em>Oji Udo na Ngozi</em>:</b> The most celebrated and widely accepted sign—peace, blessing, and completeness—mirroring the four market days: <b>Èkè</b> (fire, beginning, light), <b>Órìè</b> (water, cleansing, reconciliation), <b>Àfọ̀</b> (earth, fertility, harvest), and <b>Ǹkwọ̀</b> (air, breath, movement, community). Lesson: balance.</li>
+          <li><b>5 Lobes — <em>Oji Ọmụmụ</em>:</b> Kola of procreation, fertility, children, wealth, progress, protection, and good fortune. Lesson: fruitfulness.</li>
+          <li><b>6 Lobes — <em>Oji Ndi Ichie</em>:</b> Kola of the ancestors, covenant, blood-and-spirit ties, and doubled Ikenga (2 × 3). Often handled with ritual care, with one lobe cast to the ground for the ancestors. Lesson: continuity.</li>
+          <li><b>7 Lobes — <em>Oji Asaa</em> (or <em>Oji Asaa-asota</em>):</b> Rare and deeply sacred—&ldquo;mother of all kola nuts,&rdquo; symbolizing perfection, fulfillment, royalty, prophecy, and eternity. Unites the <b>4 market days</b> with the <b>3 dimensions of the human person</b> (body, spirit/soul, and Chi). Lesson: fulfillment.</li>
+          <li><b>8 Lobes — <em>Oji Asatọ</em>:</b> Extremely rare doubled fourfold blessing (2 × 4). Read as extraordinary wealth and fruitfulness, though some communities offer it ritually rather than eating it because excessive potency requires restraint. Lesson: abundance with wisdom.</li>
+          <li><b>9+ Lobes — Rare Sacred Threshold:</b> Exceptionally rare; often read as triple completeness (3 × 3) or intensified ancestral presence. Handled with ritual caution, offered to the ancestors, or interpreted by elders and diviners. Lesson: awe.</li>
+        </ul>
+        <h2>2. The Numerical Language of the Kola Nut</h2>
+        <div style="overflow-x:auto;border-radius:10px;border:1px solid #cbd5e1;margin:16px 0 22px 0">
+          <table style="width:100%;border-collapse:collapse;font-size:0.92rem">
+            <thead>
+              <tr style="background:#0a4a3a;color:#fff;text-align:left">
+                <th style="padding:10px 12px;border-bottom:2px solid #fde047">Lobes</th>
+                <th style="padding:10px 12px;border-bottom:2px solid #fde047">Common Name</th>
+                <th style="padding:10px 12px;border-bottom:2px solid #fde047">Principal Meaning</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">1</td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0"><em>Oji Mmụọ</em></td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">Spirit, mystery; not for human eating</td></tr>
+              <tr style="background:#f8fafc"><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">2</td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0"><em>Oji Gworo</em></td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">Duality; usually unsuitable for major ritual</td></tr>
+              <tr><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">3</td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0"><em>Oji Ikenga</em></td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">Courage, achievement, strength, good fortune</td></tr>
+              <tr style="background:#f8fafc"><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">4</td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0"><em>Oji Udo na Ngozi</em></td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">Peace, blessing, completeness, the four market days</td></tr>
+              <tr><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">5</td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0"><em>Oji Ọmụmụ</em></td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">Fertility, children, wealth, progress</td></tr>
+              <tr style="background:#f8fafc"><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">6</td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0"><em>Oji Ndi Ichie</em></td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">Ancestors, covenant, prosperity, spiritual power</td></tr>
+              <tr><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">7</td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0"><em>Oji Asaa</em></td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">Perfection, fulfillment, royalty, prophecy, eternity</td></tr>
+              <tr style="background:#f8fafc"><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">8</td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0"><em>Oji Asatọ</em></td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">Doubled blessing, wealth, fruitfulness, extraordinary omen</td></tr>
+              <tr><td style="padding:8px 12px">9+</td><td style="padding:8px 12px">Rare sacred sign</td><td style="padding:8px 12px">Intensified ancestral or spiritual significance; ritual caution</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2>3. The Kola Nut as a Miniature Cosmos</h2>
+        <p>When broken, the living are not merely sharing food—they are asking whether their intentions stand within the blessing of Chukwu, the ancestors, and the fourfold order of creation. Its deepest message is simple: <b>life is measured not only by what we possess, but by whether our relationships—with the living, the dead, the earth, and the divine—are in balance.</b></p>""",
+                },
+                {
+                    "slug": "when-a-kola-nut-is-rejected-moral-test-and-restoration",
+                    "title": "When a Kola Nut Is Rejected: Moral Test, Public Rebuke, and Restoration",
+                    "subtitle": "Understanding why refusing ọjị is a serious ritual act of protest in Odinala",
+                    "order": 5,
+                    "sources": "IJAH Bahir; OWIJOPA Vol. 8 No. 2; Historical Dynamics of Ọjị Ezinihitte Cultural Festival; An Anthropolinguistic Perspective to Ịgọ Ọjị.",
+                    "content": """<p>In Igbo tradition, the <b>rejection of kola nut</b> is a serious social and spiritual act—not merely a refusal of food, but a public statement of disapproval, broken relationship, or moral objection. To reject kola is to reject the covenant of hospitality, peace, and goodwill that it represents.</p>
+        <h2>1. The Meaning of Rejection</h2>
+        <p>To offer kola is to say, <em>&ldquo;You are welcome; we are at peace.&rdquo;</em> To reject it is a ritual act of protest communicating what words alone cannot:</p>
+        <ul>
+          <li>&ldquo;I do not accept your hospitality.&rdquo;</li>
+          <li>&ldquo;I do not accept your peace.&rdquo;</li>
+          <li>&ldquo;I do not approve of your conduct.&rdquo;</li>
+          <li>&ldquo;I do not recognize your authority or moral standing.&rdquo;</li>
+        </ul>
+        <h2>2. Circumstances of Rejection</h2>
+        <div style="overflow-x:auto;border-radius:10px;border:1px solid #cbd5e1;margin:16px 0 22px 0">
+          <table style="width:100%;border-collapse:collapse;font-size:0.92rem">
+            <thead>
+              <tr style="background:#0a4a3a;color:#fff;text-align:left">
+                <th style="padding:10px 12px;border-bottom:2px solid #fde047">Situation</th>
+                <th style="padding:10px 12px;border-bottom:2px solid #fde047">Meaning</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0"><b>Moral violation</b></td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">The host has committed a serious offense such as violence, injustice, or sacrilege.</td></tr>
+              <tr style="background:#f8fafc"><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0"><b>Ritual impropriety</b></td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">The kola rite was not performed correctly or respectfully.</td></tr>
+              <tr><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0"><b>Dispute or conflict</b></td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">There is unresolved conflict between the host and the guest.</td></tr>
+              <tr style="background:#f8fafc"><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0"><b>Disapproval of conduct</b></td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">The guest disapproves of the host's behavior or moral standing.</td></tr>
+              <tr><td style="padding:8px 12px"><b>Protest or warning</b></td><td style="padding:8px 12px">The rejection serves as a public warning or rebuke.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2>3. The Case of Okonkwo</h2>
+        <p>A famous literary illustration appears in Chinua Achebe's <em>Things Fall Apart</em>. When Okonkwo beats his wife during the Week of Peace, Ezeani—priest of the Earth goddess—refuses his kola: <em>&ldquo;Take away your kola nut. I shall not eat in the house of a man who has no respect for our gods.&rdquo;</em> The refusal publicly marks a breach of the moral order.</p>
+        <h2>4. The Path to Restoration</h2>
+        <p>When kola is rejected, restoration follows five clear steps before kola may be offered and accepted again:</p>
+        <ol>
+          <li><b>Acknowledge the wrong</b> without denying or minimizing the offense.</li>
+          <li><b>Apologize sincerely</b> to the offended party.</li>
+          <li><b>Make restitution</b> by repairing harm or fulfilling neglected duties.</li>
+          <li><b>Perform appropriate cleansing</b> under the guidance of elders or ritual authorities, if needed.</li>
+          <li><b>Change conduct</b> so the wrong is not repeated.</li>
+        </ol>
+        <h2>5. A Living Expression of Odinala</h2>
+        <p>Kola is not merely a nut; it is a moral test and a mirror of the soul. To offer kola is to extend a hand of peace; to accept it is to receive that peace; to reject it is to declare that peace is not yet possible.</p>""",
+                },
     ],
 }
