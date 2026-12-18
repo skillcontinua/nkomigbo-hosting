@@ -155,7 +155,99 @@ HERITAGE_PAGES = {
           <li><b>Ọgbọ / Otu Ebiri (Age Grades):</b> Organizes cohorts born within 3–5 year spans to execute public works, security, sanitation, and mutual aid.</li>
         </ul>""",
         },
-    ],
+        {
+                    "slug": "kolanut-sharing-protocol-at-igbo-gatherings",
+                    "title": "Ọjị Sharing Protocol: How Kola Nuts Are Shared at Igbo Gatherings",
+                    "subtitle": "Presentation, elder acknowledgment, prayer, ancestral offering, and distribution by seniority",
+                    "order": 4,
+                    "sources": "Arborpedia — Kola Nut; The Zambian Observer — The Significant Role of Kola Nuts Among the Igbo People; Aro News Online — Kola Nut In Igbo Culture: Arochukwu Kingdom Example.",
+                    "content": """<p>Kola nuts are shared at Igbo gatherings through a formal sequence of <b>presentation, acknowledgment, prayer, breaking, ancestral offering, and distribution according to seniority and relationship</b>. The purpose is not merely to eat; it is to establish hospitality, peace, respect, and communion among everyone present.</p>
+        <h2>1. Presentation by the Host</h2>
+        <p>The host brings out kola on a saucer or wooden platter, often reserved specifically for kola presentation. The host touches the kola to their lips to show that it is offered in good faith and without malice.</p>
+        <p>The tray is then passed to the most senior visitor or guest, who acknowledges it. This gesture affirms that the guest accepts the host's goodwill and that the gathering may proceed.</p>
+        <h2>2. Acknowledgment by Elders</h2>
+        <p>The kola is shown to elders, titled men, or leaders according to local protocol. In royal or highly structured communities, the king and senior chiefs may each select a kola before the remaining nuts are broken for the general assembly. This order matters because kola is a language of respect—recognizing seniority prevents offense and affirms the social hierarchy of the gathering.</p>
+        <h2>3. Prayer Before Breaking (Ịgọ Ọjị)</h2>
+        <p>Before the kola is broken, the eldest man, chief, priest, or recognized elder offers the <em>ịgọ ọjị</em> prayer. The prayer invokes Chukwu, the ancestors, and sometimes the earth, asking for peace, long life, protection, prosperity, and unity. The prayer is essential: kola cannot traditionally be broken without it. This is why the saying exists, <em>&ldquo;He who brings kola brings life.&rdquo;</em></p>
+        <h2>4. Breaking the Kola</h2>
+        <p>After prayer, the kola is broken with the hands or a knife. In many communities, the eldest man breaks it, while in others a younger man may break it after the elder has prayed. The breaking is symbolic—it opens the way for truth, fellowship, and shared purpose, while making the kola ready for distribution.</p>
+        <h2>5. Portion for the Ancestors</h2>
+        <p>Before everyone eats, the smallest piece or cotyledon may be set aside and thrown away for the ancestors. This acknowledges that the living gather under the watchful presence of those who came before them. In reconciliation rites, this ancestral portion is especially important because it invites ancestral witness and blessing over the restored relationship.</p>
+        <h2>6. Distribution by Seniority and Inclusion</h2>
+        <p>Kola is shared according to age, title, lineage, and relationship. The eldest or most senior person usually receives first, followed by other elders, guests, and then the wider assembly.</p>
+        <ul>
+          <li><b>The Host's Share:</b> The host may reserve two lobes for himself as <em>aka ọjị onye nwe ụlọ</em> before distributing the rest, sharing his portion with his own household or lineage.</li>
+          <li><b>No One Excluded:</b> In large gatherings, kola is shared along relationship lines so that no family, kindred, or delegation is neglected—reflecting the Igbo value of communal belonging.</li>
+          <li><b>A Whole Kola for the Visitor:</b> In some traditions, one unbroken kola is given to the leader of visiting guests to take home as a witness to the visit and a sign that they were received with honor.</li>
+        </ul>
+        <h2>7. Accompaniments</h2>
+        <p>Kola is often accompanied by palm wine, garden eggs, groundnuts, or peanut butter. The combination of kola and palm wine is especially common at reconciliation, marriage discussions, and community meetings.</p>
+        <h2>8. Who Breaks Ceremonial Kola</h2>
+        <p>In many traditional settings, women are not permitted to break ceremonial kola in mixed male gatherings. However, women may break kola in their own cultural groupings, where they control the ritual order themselves. This rule is a matter of local social order and varies across communities; it should not be treated as a universal rule for all Igbo contexts.</p>
+        <h2>9. Meaning for Ndị Igbo</h2>
+        <p>Kola sharing expresses the Igbo belief that a gathering is sacred. It welcomes strangers, honors elders, remembers ancestors, opens dialogue, and seals peace. For Ndị Igbo, the kola is therefore more than a stimulant or refreshment: it is a covenant of hospitality, respect, and communal unity.</p>""",
+                },
+                {
+                    "slug": "okwa-oji-role-in-settling-disputes",
+                    "title": "Ọkwa Ọjị: Its Role in Settling Disputes and Reconciliation",
+                    "subtitle": "The carved wooden kola tray as sacred space, moral covenant, and altar of peace",
+                    "order": 5,
+                    "sources": "Gender, Symbols and Traditional Peacemaking; Kola Nut's Role in Igbo Peace-Building; Ozi Ikòrò — Oji Igbo and Its Significance; Conflict Resolution Mechanism in Traditional Uzuakoli (NOUN).",
+                    "content": """<p>The <b>ọkwa ọjị</b>—the carved wooden tray or dish used to present kola nut—is not merely a serving vessel. In Igbo dispute settlement, it is a <b>sacred instrument of reconciliation</b>, a physical and symbolic space where truth, peace, and ancestral witness converge. When two parties are in conflict, the <em>ọkwa ọjị</em> becomes the altar of peace: holding the kola that will be prayed over, broken, and shared to seal the agreement.</p>
+        <h2>1. What Is the Ọkwa Ọjị?</h2>
+        <p>The <em>ọkwa ọjị</em> is a traditional wooden dish used to present kola nut, often accompanied by alligator pepper, garden egg, bitter kola, groundnut butter (<em>ọkwa ose</em>), white chalk (<em>nzu</em>), and sometimes money. It is a ritual object carrying the weight of the gathering's purpose—whether welcome, marriage, burial, or dispute settlement.</p>
+        <h2>2. The Ọkwa Ọjị as Sacred Space</h2>
+        <p>Treated with reverence and used only for serious purposes, the tray becomes the meeting point of the human and the divine. It symbolizes:</p>
+        <ul>
+          <li><b>Community:</b> Holding the kola shared among all present.</li>
+          <li><b>Covenant:</b> Carrying the kola that seals the agreement.</li>
+          <li><b>Ancestral presence:</b> The surface upon which the ancestors are invoked and witnessed.</li>
+        </ul>
+        <h2>3. The Ritual Sequence of Dispute Settlement</h2>
+        <ol>
+          <li><b>Presentation (<em>ịgọsi ọjị</em>):</b> The host presents the kola on the <em>ọkwa ọjị</em> to the most senior person present.</li>
+          <li><b>Prayer (<em>ịgọ ọjị</em>):</b> The eldest lifts the kola and invokes Chukwu, the ancestors, and the Earth goddess.</li>
+          <li><b>Breaking (<em>ịwa ọjị</em>):</b> The kola is broken into lobes, by hand or with a knife placed in the <em>ọkwa ọjị</em>.</li>
+          <li><b>Sharing (<em>ịta ọjị</em>):</b> Pieces are distributed among those present, including the disputing parties.</li>
+          <li><b>Eating and reconciliation:</b> The disputants eat the kola—the climax of the ritual—publicly declaring that peace has returned.</li>
+        </ol>
+        <h2>4. Roles of the Elder, Ancestors, and Diviner</h2>
+        <ul>
+          <li><b>The Elder:</b> Carries spiritual as well as social authority, acting as <em>mediator</em>, <em>intercessor</em>, <em>witness</em>, and <em>guarantor</em> of the peace agreement.</li>
+          <li><b>The Ancestors:</b> Active participants who witness the sincerity of the parties, enforce the agreement against breach, and bless the restored relationship.</li>
+          <li><b>The Diviner (<em>dibia afa</em>):</b> Consulted when truth is hard to determine, to discern the mind of the ancestors, identify root causes, and prescribe the right remedy or ritual.</li>
+        </ul>
+        <h2>5. Symbolism of Lobes in Dispute Settlement</h2>
+        <div style="overflow-x:auto;border-radius:10px;border:1px solid #cbd5e1;margin:16px 0 22px 0">
+          <table style="width:100%;border-collapse:collapse;font-size:0.92rem">
+            <thead>
+              <tr style="background:#0a4a3a;color:#fff;text-align:left">
+                <th style="padding:10px 12px;border-bottom:2px solid #fde047">Lobe Count</th>
+                <th style="padding:10px 12px;border-bottom:2px solid #fde047">Meaning in Dispute Settlement</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0"><b>Four lobes</b></td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">Used in oath-taking during dispute settlement, often placed in a dug hole (<em>uhi-ala</em>) with wine.</td></tr>
+              <tr style="background:#f8fafc"><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0"><b>Five lobes</b></td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">Invites the gods and ancestors as witnesses to the resolution.</td></tr>
+              <tr><td style="padding:8px 12px"><b>Six lobes</b></td><td style="padding:8px 12px">Invites the gods and ancestors as witnesses to the oath or agreement.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2>6. The Moral Dimension</h2>
+        <p>Kola prayers reinforce the moral covenant with timeless proverbs:</p>
+        <blockquote style="background:#fffbeb;border-left:4px solid #d4a017;padding:12px 18px;margin:12px 0;border-radius:8px;font-style:italic;color:#78350f">
+          <b>Onye wetara ọjị wetara ndụ.</b><br/>
+          <em>The one who brings kola brings life.</em>
+        </blockquote>
+        <blockquote style="background:#fffbeb;border-left:4px solid #d4a017;padding:12px 18px;margin:12px 0;border-radius:8px;font-style:italic;color:#78350f">
+          <b>Egbe bere, ugo bere; nke sị ibe ya ebela, nkụ kwaa ya.</b><br/>
+          <em>Let the kite perch and the eagle perch; whoever prevents the other from perching, may their wing break.</em>
+        </blockquote>
+        <h2>7. The Table Where Enemies Become Brothers</h2>
+        <p>To place kola on the <em>ọkwa ọjị</em> is to extend a hand of peace; to break it is to declare that peace is possible; to eat it is to seal the peace. In this way, the <em>ọkwa ọjị</em> is a living expression of <em>Odinala</em>—the sacred art of reconciliation, restoration, and communal harmony.</p>""",
+                },
+        
+           ],
     "persons": [
         {
             "slug": "olaudah-equiano-and-early-igbo-autobiography",
