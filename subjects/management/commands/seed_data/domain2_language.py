@@ -50,4 +50,18 @@ LANGUAGE_PAGES = {
           <li><b>ákwà</b> (High-Low) = Cloth / wrapper</li>
         </ul>
         <h2>2. Associative Tone Shift</h2>
-        <p>Tone also encodes grammatical possession without prepositions: combining <em>isi
+        <p>Tone also encodes grammatical possession without prepositions: combining <em>isi</em> (head) + <em>ewu</em> (goat) shifts the tonal contour to express <em>isi ewu</em> ("goat's head"), demonstrating why accurate orthography must account for both segmental consonants (Nkomigbo's 43-letter thesis) and prosodic tone.</p>""",
+        },
+        {
+            "slug": "dialect-continuum-and-standard-igbo-evolution",
+            "title": "From Isuama and Union Igbo to Living Central &amp; Standard Igbo",
+            "subtitle": "How regional dialects enrich contemporary literature, broadcast, and digital Igbo",
+            "order": 3,
+            "sources": "Oraka, L. N. (1983), The Foundations of Igbo Studies; Manfredi, V. (1991).",
+            "content": """<h2>1. Historical Standardization Milestones</h2>
+        <p>Written Igbo evolved through Crowther's 19th-century <em>Isuama</em> primers, Archdeacon Dennis's <em>Union Igbo</em> Bible (1913), the 1961 <em>Ọnwụ Orthography</em>, and contemporary Central/Standard Igbo.</p>
+        <h2>2. Living Adoption of Phonemic Corrections</h2>
+        <p>Contemporary speakers across Onitsha, Owerri, Nsukka, Ngwa, Abakaliki, and Anioma retain rich aspirated, nasalized, and labialized consonants (<em>bh, gh, zh, ts, cw</em>) in daily speech—demonstrating how living usage continually informs Nkomigbo's 43-letter orthography reforms.</p>""",
+        },
+    ],
+}
