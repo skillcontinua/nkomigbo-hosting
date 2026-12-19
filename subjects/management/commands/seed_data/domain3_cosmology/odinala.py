@@ -634,7 +634,7 @@ PAGES = [{'slug': 'four-market-days-and-four-elements-of-nature',
 {
         "slug": "eke-fire-east-creation-and-deities",
         "title": "Èkè (Ọkụ / Fire): The First Spark, Creation, Deities, and Symbols",
-        "subtitle": "The eldest messenger of Chukwu—East, Dawn, Amadioha, Anyịnụ, the sacred python, and the transformative fire of Chi",
+        "subtitle": "The eldest messenger of Chukwu—East, Dawn, Agwu, Amadioha, Anyanwụ (Anyịnụ), Ikenga, Chukwu Abiama, and the sacred python",
         "order": 7,
         "sources": "Nkomigbo Odinala Archive — eke_igbo_spirituality.txt; Igbo Cosmological Framework of the Four Market Days.",
         "content": """<p><b>Èkè</b> is the <b>Fire principle (<em>Ọkụ</em>)</b> in Igbo spirituality—the first market day, the spark of creation, the sun at dawn, the lightning in the sky, the hearth in the home, the forge in the village, and the inner flame in the human heart. It is not merely a day of the week, but a personified spiritual being: the eldest of the four messengers sent by <b>Chukwu</b> to establish time, order, and the rhythm of life.</p>
@@ -648,11 +648,33 @@ PAGES = [{'slug': 'four-market-days-and-four-elements-of-nature',
         <p>Mythically, legend tells of four mysterious visitors who arrived at the court of the first <b>Eze Nri</b>, refusing to speak until offered hospitality before revealing their names: <b>Èkè, Órìè, Àfọ̀, and Ǹkwọ̀</b>. Èkè is the first-born—the day when Chukwu first spoke light into darkness and the first act of will moved spirit into matter.</p>
         <p>Scientifically, fire is rapid oxidation requiring fuel, oxygen, and heat. From nuclear fusion in the sun to cellular respiration inside every human cell (slow fire), warmth, cooking, and toolmaking, fire is stellar, planetary, and biological. Symbolically, Èkè represents will, transformation, purification, sacrifice, passion, courage, destruction, and rebirth.</p>
 
-        <h2>2. Deities, Sacred Symbols, and Cardinal Alignments</h2>
+        <h2>2. Pantheon of Èkè: Deities, Regional Variations, and Sacred Symbols</h2>
+        <p>Because Igbo cosmology is decentralized, the deities linked to <b>Èkè</b> vary across communities—yet a clear constellation of patrons, cosmic forces, and symbols recurs consistently in oral tradition, divination, and modern calendar analysis.</p>
+
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin:20px 0">
           <figure style="margin:0;text-align:center;background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px;padding:12px">
-            <img src="/static/images/subjects/odinala/eke-python-rainbow-amadioha.jpg" alt="Sacred python eke, rainbow egwu eke, and lightning of Amadioha" style="max-width:100%;height:auto;border-radius:8px">
-            <figcaption style="font-size:0.84rem;color:#475569;margin-top:8px"><b>Amadioha, Anyịnụ &amp; Eke (Python)</b><br/>Lightning, the rising sun, the sacred python, and the rainbow (<em>egwu eke</em>).</figcaption>
+            <img src="/static/images/subjects/odinala/eke-deity-agwu-nsi.jpg" alt="Agwu Nsi deity of divination and health" style="max-width:100%;height:auto;border-radius:8px">
+            <figcaption style="font-size:0.84rem;color:#475569;margin-top:8px"><b>Agwu (Agwu Nsi)</b><br/>Patron of health, healing, divination, and sacred insight.</figcaption>
+          </figure>
+          <figure style="margin:0;text-align:center;background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px;padding:12px">
+            <img src="/static/images/subjects/odinala/eke-deity-nne-agwu.jpg" alt="Nne Agwu mother of divination" style="max-width:100%;height:auto;border-radius:8px">
+            <figcaption style="font-size:0.84rem;color:#475569;margin-top:8px"><b>Nne Agwu</b><br/>Mother of divination; primordial source of prophetic clarity.</figcaption>
+          </figure>
+          <figure style="margin:0;text-align:center;background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px;padding:12px">
+            <img src="/static/images/subjects/odinala/eke-deity-amadioha-lightning.jpg" alt="Amadioha god of thunder and lightning" style="max-width:100%;height:auto;border-radius:8px">
+            <figcaption style="font-size:0.84rem;color:#475569;margin-top:8px"><b>Amadioha</b><br/>Thunder, lightning, and swift justice; sky-fire of Èkè.</figcaption>
+          </figure>
+          <figure style="margin:0;text-align:center;background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px;padding:12px">
+            <img src="/static/images/subjects/odinala/eke-deity-anyinu-sun.jpg" alt="Anyanwu cosmic sun deity" style="max-width:100%;height:auto;border-radius:8px">
+            <figcaption style="font-size:0.84rem;color:#475569;margin-top:8px"><b>Anyanwụ (Anyịnụ)</b><br/>The cosmic sun, dawn, light, and eye of Chukwu.</figcaption>
+          </figure>
+          <figure style="margin:0;text-align:center;background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px;padding:12px">
+            <img src="/static/images/subjects/odinala/eke-deity-ikenga.jpg" alt="Ikenga carved wooden figure of strength and achievement" style="max-width:100%;height:auto;border-radius:8px">
+            <figcaption style="font-size:0.84rem;color:#475569;margin-top:8px"><b>Ikenga</b><br/>Spirit of right-hand strength, courage, and personal achievement.</figcaption>
+          </figure>
+          <figure style="margin:0;text-align:center;background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px;padding:12px">
+            <img src="/static/images/subjects/odinala/eke-symbol-sacred-python.jpg" alt="Eke sacred python and creator symbol" style="max-width:100%;height:auto;border-radius:8px">
+            <figcaption style="font-size:0.84rem;color:#475569;margin-top:8px"><b>Eke (Python &amp; Creator)</b><br/>Sacred messenger of peace, wisdom, and the Creator force.</figcaption>
           </figure>
           <figure style="margin:0;text-align:center;background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px;padding:12px">
             <img src="/static/images/subjects/odinala/eke-forge-hearth-altar.jpg" alt="Igbo blacksmith forge uzu and sacred hearth fire" style="max-width:100%;height:auto;border-radius:8px">
@@ -661,9 +683,13 @@ PAGES = [{'slug': 'four-market-days-and-four-elements-of-nature',
         </div>
 
         <ul>
+          <li><b>Agwu (Most Commonly Named Patron):</b> Agwu is the deity of health, healing, and divination—the bridge between the human mind and spiritual knowledge. He is also linked to unusual behavior and insanity when a person called to his service resists or neglects the imbalance in their spirit.</li>
+          <li><b>Nne Agwu:</b> In analyses that pair Èkè with the forces of divination, <em>Nne Agwu</em> stands as the mother of divination—representing the nurturing, ancestral womb from which prophetic clarity emerges.</li>
+          <li><b>Amadioha (Thunder &amp; Lightning):</b> Many communities that honor Èkè maintain a direct connection to Amadioha, the sky-fire of thunder, lightning, and justice. Notably, regional variation exists: while some sources assign Amadioha to <b>Èkè</b>, another places him with <b>Àfọ̀</b>.</li>
+          <li><b>Anyanwụ (Anyịnụ) &amp; Ikenga:</b> Paired with Èkè in cosmic-force analysis, <em>Anyanwụ</em> embodies the sun as a cosmic force (dawn, light, heat), while <em>Ikenga</em> embodies the spirit of strength, personal effort, and achievement.</li>
+          <li><b>Chukwu Abiama (&ldquo;the Creator&rsquo;s Market&rdquo;):</b> Modern calendar expositions associate Èkè directly with <em>Chukwu Abiama</em>, framing Èkè as the first and foundational market day where creation enters time.</li>
+          <li><b>Eke the Python &amp; the Creator:</b> The name <em>eke</em> carries a profound dual resonance—referring both to the sacred python (revered as a messenger of peace, wisdom, and ancient fire moving on the earth) and to the Creator aspect of the divine. The rainbow is called <em>egwu eke</em> (&ldquo;the python&rsquo;s dance&rdquo;), uniting earth, light, and sky.</li>
           <li><b>Cardinal Direction — East:</b> Rising sun, dawn, new light, and the ancestors of the morning.</li>
-          <li><b><em>Amadioha</em> &amp; <em>Anyịnụ</em>:</b> Amadioha is the god of lightning, thunder, and swift justice; Anyịnụ is the sun—the eye of Chukwu.</li>
-          <li><b>The Sacred Python (<em>Eke</em>) &amp; Rainbow (<em>Egwu Eke</em>):</b> <em>Eke</em> also means python—a sacred symbol of peace, wisdom, and ancient fire on earth. The rainbow is called <em>egwu eke</em> (&ldquo;the python&rsquo;s dance&rdquo;), a bridge of light between earth and sky.</li>
           <li><b>The Thumb (<em>Ịgụ Aka</em>):</b> In traditional hand-reading, Èkè corresponds to the thumb—the digit that gives grip, will, and the power to create and build.</li>
           <li><b><em>Ogu</em> (Equity &amp; Truth):</b> The fire of Èkè protects the honest and exposes the liar. Oaths taken by fire bind the swearer to truth.</li>
           <li><b>Color:</b> Red, orange, and yellow—the colors of blood, vitality, heat, and flame.</li>
@@ -691,7 +717,7 @@ PAGES = [{'slug': 'four-market-days-and-four-elements-of-nature',
             </thead>
             <tbody>
               <tr><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0"><b>Origin</b></td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">First messenger of Chukwu; primordial spark; rising sun; lightning from the sky</td></tr>
-              <tr style="background:#f8fafc"><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0"><b>Element &amp; Deities</b></td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">Fire (<em>Ọkụ</em>) · <em>Anyịnụ</em> (Sun), <em>Amadioha</em> (Lightning &amp; Justice)</td></tr>
+              <tr style="background:#f8fafc"><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0"><b>Element &amp; Deities</b></td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">Fire (<em>Ọkụ</em>) · <em>Agwu</em>, <em>Nne Agwu</em>, <em>Amadioha</em>, <em>Anyanwụ (Anyịnụ)</em>, <em>Ikenga</em>, <em>Chukwu Abiama</em></td></tr>
               <tr><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0"><b>Direction &amp; Finger</b></td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">East (Dawn) · Thumb (<em>Ịgụ Aka</em>)</td></tr>
               <tr style="background:#f8fafc"><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0"><b>Role &amp; Virtues</b></td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">Beginnings, creation, courage, will, passion, transformation, purification, justice</td></tr>
               <tr><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0"><b>Shadow / Imbalance</b></td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">Anger, violence, burnout, destruction, arrogance, recklessness</td></tr>
