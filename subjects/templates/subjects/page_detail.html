@@ -2,85 +2,175 @@
 {% extends "core/base.html" %}
 {% block content %}
 <style>
-  .mkomigbo-content table {
-    width: 100%;
-    border-collapse: collapse;
-    margin: 1.5rem 0;
-    font-size: 0.95rem;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-  }
-  .mkomigbo-content th, .mkomigbo-content td {
-    border: 1.5px solid #2c5f2d !important;
-    padding: 10px 12px;
-    text-align: left;
-  }
-  .mkomigbo-content th {
-    background: #2c5f2d !important;
-    color: #fff !important;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-  }
-  .mkomigbo-content tr:nth-child(even) { background: #f0f7f0; }
-  .mkomigbo-content tr:hover { background: #e0efe0; }
-  .mkomigbo-content h1 { color: #2c5f2d; border-bottom: 3px solid #d4a017; padding-bottom: 8px; }
-  .mkomigbo-badge { background: #0a4a3a; color: #d4a017; padding: 12px; border-radius: 8px; text-align: center; font-weight: bold; margin: 1rem 0; }
-  .mkomigbo-alert { border-left: 5px solid #d4a017; background: #fff8dc; padding: 12px 16px; margin: 1rem 0; border-radius: 4px; }
+  .nk-article-shell { max-width: 960px; margin: 0 auto; padding: 24px 20px 56px; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+  .nk-article-nav { font-size: 0.86rem; color: #64748b; margin-bottom: 18px; }
+  .nk-article-nav a { color: #0a4a3a; font-weight: 600; text-decoration: none; }
+  .nk-article-nav a:hover { text-decoration: underline; }
 
-  /* Uniform Nkomigbo Reference Hierarchy across ALL subject pages */
+  .nk-article-header {
+    background: linear-gradient(135deg, #06372b 0%, #0a4a3a 100%);
+    color: #fff;
+    padding: 32px 36px;
+    border-radius: 18px 18px 0 0;
+    border-bottom: 4px solid #d4a017;
+  }
+  .nk-article-kicker { color: #fde047; font-size: 0.78rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.9px; margin-bottom: 8px; }
+  .nk-article-header h1 { font-size: clamp(1.55rem, 2.8vw, 2.15rem); font-weight: 800; line-height: 1.25; margin: 0 0 10px; color: #fff; }
+  .nk-article-subtitle { color: #d1fae5; font-size: 1rem; line-height: 1.5; margin: 0; }
+
+  .nk-article-body {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-top: none;
+    border-radius: 0 0 18px 18px;
+    padding: 36px 40px;
+    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.05);
+    overflow-x: auto;
+  }
+  @media(max-width:640px){
+    .nk-article-header { padding: 24px 20px; }
+    .nk-article-body { padding: 24px 18px; }
+  }
+
+  .mkomigbo-content { color: #1e293b; font-size: 1.02rem; line-height: 1.75; }
+  .mkomigbo-content p { margin: 0 0 16px; }
+  .mkomigbo-content ul, .mkomigbo-content ol { padding-left: 24px; margin: 0 0 18px; }
+  .mkomigbo-content li { margin-bottom: 8px; }
+  .mkomigbo-content img { max-width: 100%; height: auto; border-radius: 10px; }
+
   .mkomigbo-content h2 {
     background: #ecfdf5 !important;
-    border-left: 6px solid #0a4a3a !important;
+    border-left: 5px solid #0a4a3a !important;
     padding: 12px 18px !important;
     border-radius: 8px !important;
-    margin: 34px 0 14px 0 !important;
-    color: #0a4a3a !important;
-    font-size: 1.35rem !important;
+    margin: 34px 0 16px !important;
+    color: #064e3b !important;
+    font-size: 1.32rem !important;
     font-weight: 800 !important;
     line-height: 1.35 !important;
-    display: block !important;
   }
-
   .mkomigbo-content h3 {
     background: #f8fafc !important;
     border-left: 4px solid #16a34a !important;
     padding: 8px 14px !important;
     border-radius: 6px !important;
-    margin: 22px 0 10px 18px !important;
+    margin: 22px 0 10px !important;
     color: #065f46 !important;
     font-size: 1.1rem !important;
     font-weight: 700 !important;
-    line-height: 1.35 !important;
-    display: block !important;
+  }
+
+  .mkomigbo-content table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 22px 0;
+    font-size: 0.93rem;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
+  }
+  .mkomigbo-content th, .mkomigbo-content td {
+    border: 1px solid #cbd5e1 !important;
+    padding: 11px 14px;
+    text-align: left;
+  }
+  .mkomigbo-content th {
+    background: #0a4a3a !important;
+    color: #fff !important;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid #d4a017 !important;
+  }
+  .mkomigbo-content tr:nth-child(even) { background: #f8fafc; }
+  .mkomigbo-content tr:hover { background: #ecfdf5; }
+
+  .nk-sources {
+    margin-top: 32px;
+    padding-top: 16px;
+    border-top: 1px dashed #cbd5e1;
+    font-size: 0.86rem;
+    color: #64748b;
+  }
+  .nk-pager {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+    margin-top: 26px;
+    flex-wrap: wrap;
+  }
+  .nk-pager a {
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 999px;
+    font-size: 0.88rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.15s ease;
+  }
+  .nk-pager-prev { background: #fff; color: #0a4a3a; border: 1.5px solid #0a4a3a; }
+  .nk-pager-prev:hover { background: #ecfdf5; }
+  .nk-pager-next { background: #0a4a3a; color: #fff; border: 1.5px solid #0a4a3a; }
+  .nk-pager-next:hover { background: #06372b; color: #fde047; }
+
+  .nk-cta-box {
+    margin: 28px 0 0;
+    padding: 18px 22px;
+    background: #fffbeb;
+    border: 1.5px solid #facc15;
+    border-radius: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
   }
 </style>
 
-<div class="container mt-4">
-  <nav style="font-size:0.9rem">
-    <a href="{% url 'subjects:list' %}">All Subjects</a> &gt;
-    <a href="{% url 'subjects:detail' subject.slug %}">{{ subject.name }}</a> &gt;
-    {{ page.title }}
+<div class="nk-article-shell">
+  <nav class="nk-article-nav">
+    <a href="/">Home</a> &rsaquo;
+    <a href="{% url 'subjects:list' %}">All Subjects</a> &rsaquo;
+    <a href="{% url 'subjects:detail' subject.slug %}">{{ subject.name }}</a> &rsaquo;
+    <span>{{ page.title }}</span>
   </nav>
-  <h1 class="mt-3">{{ page.title }}</h1>
-  <p><small class="text-muted">{{ subject.name }} / {{ page.slug }} &bull; Order {{ page.order }}</small></p>
-  <div class="card">
-    <div class="card-body mkomigbo-content" style="overflow-x:auto;">
+
+  <header class="nk-article-header">
+    <div class="nk-article-kicker">{{ subject.name }} &bull; Chapter {{ page.order }}</div>
+    <h1>{{ page.title }}</h1>
+    {% if page.subtitle %}<p class="nk-article-subtitle">{{ page.subtitle }}</p>{% endif %}
+  </header>
+
+  <article class="nk-article-body">
+    <div class="mkomigbo-content">
       {{ page.content|safe }}
     </div>
-  </div>
-  <div class="mt-4 d-flex justify-content-between">
-    {% if prev_page %}<a href="{% url 'subjects:page' subject.slug prev_page.slug %}" class="btn btn-outline-success">&larr; {{ prev_page.title }}</a>{% else %}<span></span>{% endif %}
-    {% if next_page %}<a href="{% url 'subjects:page' subject.slug next_page.slug %}" class="btn btn-success">{{ next_page.title }} &rarr;</a>{% endif %}
-  </div>
-</div>
+    {% if page.sources %}
+    <div class="nk-sources">
+      <strong>Sources &amp; Archival References:</strong> {{ page.sources|safe }}
+    </div>
+    {% endif %}
+  </article>
 
-<div style="max-width:860px;margin:28px auto;padding:16px 20px;background:#fffbeb;border:1.5px solid #facc15;border-radius:14px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;font-family:'Segoe UI',sans-serif">
-  <div>
-    <strong style="color:#78350f;font-size:0.98rem">📥 Prefer an offline, print-ready edition?</strong>
-    <div style="color:#92400e;font-size:0.86rem">Download all chapters of <b>{{ subject.name }}</b> in a formatted PDF monograph.</div>
+  <div class="nk-pager">
+    {% if prev_page %}
+      <a href="{% url 'subjects:page' subject.slug prev_page.slug %}" class="nk-pager-prev">&larr; {{ prev_page.title|truncatewords:6 }}</a>
+    {% else %}<span></span>{% endif %}
+    {% if next_page %}
+      <a href="{% url 'subjects:page' subject.slug next_page.slug %}" class="nk-pager-next">{{ next_page.title|truncatewords:6 }} &rarr;</a>
+    {% endif %}
   </div>
-  <a href="/subjects/monographs/?subject={{ subject.slug }}" style="background:#0a4a3a;color:#fff;padding:10px 18px;border-radius:999px;font-weight:800;font-size:0.88rem;text-decoration:none;white-space:nowrap">
-    Get {{ subject.name }} PDF →
-  </a>
+
+  <div class="nk-cta-box">
+    <div>
+      <strong style="color:#78350f;font-size:0.98rem">Prefer an offline, print-ready edition?</strong>
+      <div style="color:#92400e;font-size:0.86rem">Download all chapters of <b>{{ subject.name }}</b> in a formatted PDF monograph.</div>
+    </div>
+    <a href="/subjects/monographs/?subject={{ subject.slug }}" style="background:#0a4a3a;color:#fff;padding:10px 18px;border-radius:999px;font-weight:700;font-size:0.88rem;text-decoration:none;white-space:nowrap">
+      Get {{ subject.name }} PDF &rarr;
+    </a>
+  </div>
 </div>
 {% endblock %}

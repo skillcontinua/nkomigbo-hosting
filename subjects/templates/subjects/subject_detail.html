@@ -2,65 +2,158 @@
 {% extends "core/base.html" %}
 {% block content %}
 <style>
-.detail-wrap{max-width:1280px;margin:0 auto;padding:0 5%}
-.detail-hero{background:#0a4a3a;color:white;padding:2.5rem 5%;border-radius:18px;margin:20px 5%}
-.breadcrumb{color:#FFD700;margin-bottom:10px}
-.breadcrumb a{color:#FFD700;text-decoration:none}
-.child-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;margin:20px 0}
-@media(max-width:1200px){.child-grid{grid-template-columns:repeat(4,1fr)}}
-@media(max-width:900px){.child-grid{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:600px){.child-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:400px){.child-grid{grid-template-columns:1fr}}
-.page-card{background:white;border:2px solid #eef6ee;border-radius:16px;padding:20px;min-height:160px;display:flex;flex-direction:column;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,0.04)}
-.page-card:hover{border-color:#0a4a3a;box-shadow:0 8px 20px rgba(0,0,0,0.1)}
+  .nk-subject-shell { max-width: 1200px; margin: 0 auto; padding: 0 24px 48px; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+  .nk-hero {
+    background: linear-gradient(135deg, #06372b 0%, #0a4a3a 55%, #11614c 100%);
+    color: #fff;
+    padding: 36px 40px;
+    border-radius: 20px;
+    margin: 24px auto 28px;
+    border-bottom: 4px solid #d4a017;
+    box-shadow: 0 12px 30px rgba(6, 55, 43, 0.16);
+  }
+  .nk-breadcrumb { font-size: 0.86rem; color: #fde047; margin-bottom: 12px; letter-spacing: 0.2px; }
+  .nk-breadcrumb a { color: #fde047; text-decoration: none; opacity: 0.92; }
+  .nk-breadcrumb a:hover { text-decoration: underline; opacity: 1; }
+  .nk-hero h1 { font-size: clamp(1.75rem, 3vw, 2.4rem); font-weight: 800; margin: 0 0 8px; letter-spacing: -0.02em; }
+  .nk-hero-meta { color: #d1fae5; font-size: 0.96rem; margin: 0; }
+
+  .nk-amuzhi-strip {
+    background: linear-gradient(90deg, #0a4a3a 0%, #14532d 100%);
+    color: #fff;
+    padding: 14px 20px;
+    border-radius: 14px;
+    margin: 0 0 28px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 10px 18px;
+    border: 1.5px solid #d4a017;
+    font-size: 0.9rem;
+    box-shadow: 0 4px 14px rgba(10, 74, 58, 0.12);
+  }
+  .nk-amuzhi-strip a { color: #fde047; font-weight: 700; text-decoration: none; }
+  .nk-amuzhi-strip a:hover { text-decoration: underline; }
+
+  .nk-section-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; border-bottom: 1.5px solid #e2e8f0; padding-bottom: 10px; }
+  .nk-section-head h2 { color: #0a4a3a; font-size: 1.4rem; font-weight: 800; margin: 0; }
+  .nk-section-head p { color: #64748b; font-size: 0.9rem; margin: 0; }
+
+  .nk-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 20px; margin: 20px 0 36px; }
+  .nk-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-top: 4px solid #0a4a3a;
+    border-radius: 16px;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+  }
+  .nk-card:hover { transform: translateY(-3px); border-color: #0a4a3a; box-shadow: 0 12px 26px rgba(10, 74, 58, 0.11); }
+  .nk-card-badge { display: inline-block; background: #ecfdf5; color: #065f46; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.6px; padding: 3px 9px; border-radius: 999px; margin-bottom: 10px; }
+  .nk-card h3 { color: #0f172a; font-size: 1.08rem; font-weight: 700; line-height: 1.38; margin: 0 0 8px; }
+  .nk-card-desc { font-size: 0.88rem; color: #475569; line-height: 1.55; margin: 0 0 18px; }
+  .nk-read-btn {
+    align-self: flex-start;
+    background: #0a4a3a;
+    color: #fff;
+    padding: 8px 16px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-size: 0.84rem;
+    font-weight: 700;
+    transition: background 0.15s ease;
+  }
+  .nk-read-btn:hover { background: #06372b; color: #fde047; }
+
+  .nk-cta-box {
+    margin: 32px 0 20px;
+    padding: 20px 24px;
+    background: #fffbeb;
+    border: 1.5px solid #facc15;
+    border-radius: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .nk-nav-footer {
+    margin-top: 20px;
+    padding: 14px 20px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    font-size: 0.9rem;
+    color: #475569;
+  }
+  .nk-nav-footer a { color: #0a4a3a; font-weight: 600; text-decoration: none; margin: 0 6px; }
+  .nk-nav-footer a:hover { text-decoration: underline; }
 </style>
 
-<div class="detail-hero">
-  <div class="breadcrumb"><a href="/">Home</a> &gt; <a href="/subjects/">Subjects</a> &gt; {{ subject.name }}</div>
-  <h1>{{ subject.name }} &mdash; Reference Pages</h1>
-  <p>{{ pages|length }} page{{ pages|length|pluralize }} in {{ subject.name }}.</p>
-</div>
-
-<div class="detail-wrap">
-  <h2>📖 {{ subject.name }} Pages</h2>
-  <p style="color:#666">These pages belong to {{ subject.name }}. Inter-subject links appear where needed for cross-reference.</p>
+<div class="nk-subject-shell">
+  <div class="nk-hero">
+    <div class="nk-breadcrumb">
+      <a href="/">Home</a> &rsaquo; <a href="/subjects/">Subjects</a> &rsaquo; {{ subject.name }}
+    </div>
+    <h1>{{ subject.name }}</h1>
+    <p class="nk-hero-meta">{{ pages|length }} published chapter{{ pages|length|pluralize }} &bull; Nkomigbo Open Reference Library</p>
+  </div>
 
   {% if subject.slug == 'odinala' or subject.slug == 'spirituality' %}
-  <div style="background:linear-gradient(135deg,#0a4a3a 0%,#1a5e20 100%);color:white;padding:16px;border-radius:12px;margin:0 0 20px 0;text-align:center;border:2px solid #FFD700">
-    <b>🔥 Today's Igbo Day (Amuzhi):</b> <a href="/amuzhi/today/" style="color:#FFD700;font-weight:900;text-decoration:underline">Check Today - EKE ORIE AFO NKWO</a> |
-    <a href="/amuzhi/" style="color:white">13 Months Calendar</a> |
-    <a href="/amuzhi/calculator/" style="color:#FFD700">Find Your Birth Day</a> |
-    <a href="/awag/" style="color:white">AWAG</a>
+  <div class="nk-amuzhi-strip">
+    <span><strong>Today&rsquo;s Igbo Day (Amuzhi):</strong></span>
+    <a href="/amuzhi/today/">Check Today (Èkè &bull; Órìè &bull; Àfọ̀ &bull; Ǹkwọ̀)</a>
+    <span>|</span>
+    <a href="/amuzhi/">13-Month Calendar</a>
+    <span>|</span>
+    <a href="/amuzhi/calculator/">Find Your Birth Day</a>
+    <span>|</span>
+    <a href="/awag/">AWAG</a>
   </div>
   {% endif %}
 
-  <div class="child-grid">
+  <div class="nk-section-head">
+    <h2>Reference Chapters</h2>
+    <p>Explore the structured monographs and primary expositions in {{ subject.name }}.</p>
+  </div>
+
+  <div class="nk-grid">
     {% for page in pages %}
-    <div class="page-card">
-      <h3 style="color:#0a4a3a;margin:0 0 8px 0">{{ page.title }}</h3>
-      <p style="font-size:0.8rem;color:#888">Slug: {{ page.slug }}</p>
-      <p style="font-size:0.85rem;color:#555;margin-top:8px">{{ page.excerpt|default:"Read chapter..."|truncatewords:18 }}</p>
-      <a href="/subjects/{{ subject.slug }}/{{ page.slug }}/" style="background:#0a4a3a;color:white;padding:8px 14px;border-radius:20px;text-decoration:none;font-size:0.85rem;margin-top:12px;display:inline-block">Read →</a>
-    </div>
+    <article class="nk-card">
+      <div>
+        <span class="nk-card-badge">Chapter {{ page.order|default:forloop.counter }}</span>
+        <h3>{{ page.title }}</h3>
+        <p class="nk-card-desc">{{ page.subtitle|default:page.excerpt|default:"Open chapter for the full thesis-level exposition, tables, and visual references."|truncatewords:22 }}</p>
+      </div>
+      <a href="/subjects/{{ subject.slug }}/{{ page.slug }}/" class="nk-read-btn">Read Chapter &rarr;</a>
+    </article>
     {% empty %}
-    <div style="grid-column:1/-1;background:#fff8e1;padding:24px;border-radius:14px;text-align:center">
-      No child pages yet for {{ subject.name }}. Add in Admin &gt; Subjects &gt; Pages.
+    <div style="grid-column:1/-1;background:#fff8e1;border:1px solid #facc15;padding:28px;border-radius:14px;text-align:center;color:#78350f">
+      No chapters published yet for {{ subject.name }}.
     </div>
     {% endfor %}
   </div>
 
-  <div style="margin-top:30px;background:#f5f5f5;padding:16px;border-radius:12px">
-    <b>Navigation:</b> <a href="/">Home</a> | <a href="/subjects/">All Subjects</a> | <a href="/community/">Community</a>
+  <div class="nk-cta-box">
+    <div>
+      <strong style="color:#78350f;font-size:1rem">Prefer an offline, print-ready edition?</strong>
+      <div style="color:#92400e;font-size:0.88rem;margin-top:2px">Download all chapters of <b>{{ subject.name }}</b> in a formatted PDF monograph.</div>
+    </div>
+    <a href="/subjects/monographs/?subject={{ subject.slug }}" style="background:#0a4a3a;color:#fff;padding:10px 20px;border-radius:999px;font-weight:700;font-size:0.88rem;text-decoration:none;white-space:nowrap">
+      Get {{ subject.name }} PDF &rarr;
+    </a>
   </div>
-</div>
 
-<div style="max-width:860px;margin:28px auto;padding:16px 20px;background:#fffbeb;border:1.5px solid #facc15;border-radius:14px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;font-family:'Segoe UI',sans-serif">
-  <div>
-    <strong style="color:#78350f;font-size:0.98rem">📥 Prefer an offline, print-ready edition?</strong>
-    <div style="color:#92400e;font-size:0.86rem">Download all chapters of <b>{{ subject.name }}</b> in a formatted PDF monograph.</div>
+  <div class="nk-nav-footer">
+    <strong>Quick Navigation:</strong>
+    <a href="/">Home</a> &bull;
+    <a href="/subjects/">All Subjects</a> &bull;
+    <a href="/community/">Community</a>
   </div>
-  <a href="/subjects/monographs/?subject={{ subject.slug }}" style="background:#0a4a3a;color:#fff;padding:10px 18px;border-radius:999px;font-weight:800;font-size:0.88rem;text-decoration:none;white-space:nowrap">
-    Get {{ subject.name }} PDF →
-  </a>
 </div>
 {% endblock %}
