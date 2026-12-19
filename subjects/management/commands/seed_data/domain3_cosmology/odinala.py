@@ -546,4 +546,89 @@ PAGES = [{'slug': 'four-market-days-and-four-elements-of-nature',
              'whether their intentions stand within the blessing of Chukwu, the ancestors, and the '
              'fourfold order of creation. Its deepest message is simple: <b>life is measured not '
              'only by what we possess, but by whether our relationships—with the living, the dead, '
-             'the earth, and the divine—are in balance.</b></p>'}]
+             'the earth, and the divine—are in balance.</b></p>'},
+{
+        "slug": "four-forces-eke-orie-afo-nkwo-combined-cosmology",
+        "title": "The Four Forces: Èkè, Órìè, Àfọ̀, and Ǹkwọ̀ as a Complete System",
+        "subtitle": "Fire, Water, Earth, and Air as the four movements of Chukwu, the breath of time, and the mandala of Igbo cosmology",
+        "order": 6,
+        "sources": "Nkomigbo Odinala Archive — four_forces_combined.txt; Igbo Cosmological Framework of the Four Market Days.",
+        "content": """<p>In Igbo spirituality, the four elements are not isolated forces. They are one reality expressed in four modes—four faces of the same divine energy, four movements of the same breath, four chambers of the same heart. Emerging from <b>Chukwu</b>, the Great Spirit, they embody the principle of complementarity: <em>&ldquo;Ihe kwuru, ihe akwudebe ya&rdquo;</em> (&ldquo;When something stands, something else stands beside it&rdquo;).</p>
+        <p>At the center of this mandala stands <b>Chi</b>—the personal spirit, the divine spark within each person. Chi is the fifth element, the point where all four forces converge.</p>
+
+        <h2>1. The Four Market Days as Elemental Forces</h2>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin:20px 0">
+          <figure style="margin:0;text-align:center;background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px;padding:12px">
+            <img src="/static/images/subjects/odinala/market-day-eke-fire.jpg" alt="Eke market day - Fire, East, Beginning" style="max-width:100%;height:auto;border-radius:8px">
+            <figcaption style="font-size:0.84rem;color:#475569;margin-top:8px"><b>Èkè — Fire (Ọkụ) · East</b><br/>The spark, creation, dawn, Amadioha &amp; Anyịnụ.</figcaption>
+          </figure>
+          <figure style="margin:0;text-align:center;background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px;padding:12px">
+            <img src="/static/images/subjects/odinala/market-day-orie-water.jpg" alt="Orie market day - Water, West, Cleansing" style="max-width:100%;height:auto;border-radius:8px">
+            <figcaption style="font-size:0.84rem;color:#475569;margin-top:8px"><b>Órìè — Water (Mmiri) · West</b><br/>Reflection, flow, cleansing, Idemili &amp; Ogbuide.</figcaption>
+          </figure>
+          <figure style="margin:0;text-align:center;background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px;padding:12px">
+            <img src="/static/images/subjects/odinala/market-day-afo-earth.jpg" alt="Afo market day - Earth, North, Grounding" style="max-width:100%;height:auto;border-radius:8px">
+            <figcaption style="font-size:0.84rem;color:#475569;margin-top:8px"><b>Àfọ̀ — Earth (Ala) · North</b><br/>Form, body, harvest, memory, Ala.</figcaption>
+          </figure>
+          <figure style="margin:0;text-align:center;background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px;padding:12px">
+            <img src="/static/images/subjects/odinala/market-day-nkwo-air.jpg" alt="Nkwo market day - Air, South, Spirit" style="max-width:100%;height:auto;border-radius:8px">
+            <figcaption style="font-size:0.84rem;color:#475569;margin-top:8px"><b>Ǹkwọ̀ — Air (Ikuku) · South</b><br/>Breath, voice, trade, grand market, Agwu.</figcaption>
+          </figure>
+        </div>
+
+        <h2>2. The Cycle of Creation (Èkè → Órìè → Àfọ̀ → Ǹkwọ̀ → Èkè)</h2>
+        <p>The four elements move in a continuous spiral—the breath of Chukwu (inhale, hold, exhale, pause, inhale again):</p>
+        <ol>
+          <li><b>Èkè / Fire (The Spark):</b> Initiation, will, the first light. Father of the cycle—the initiating principle.</li>
+          <li><b>Órìè / Water (The Flow):</b> Emotion, reflection, gestation. Mother of the cycle—the nurturing principle.</li>
+          <li><b>Àfọ̀ / Earth (The Form):</b> Grounding, body, community, lineage. Elder of the cycle—the sustaining principle.</li>
+          <li><b>Ǹkwọ̀ / Air (The Breath):</b> Speech, trade, spirit, connection. Messenger of the cycle—the connecting principle.</li>
+          <li><b>Return to Èkè / Fire (Transformation):</b> Death and rebirth; the old burns away so the new begins.</li>
+        </ol>
+
+        <h2>3. The Complementary Pairs and the Cross</h2>
+        <p>Fire and Water (<b>Èkè</b> and <b>Órìè</b>) hold the tension of active heat and cooling reflection. Earth and Air (<b>Àfọ̀</b> and <b>Ǹkwọ̀</b>) hold the tension of solid grounding and mobile breath. Placed in a cross, they form the four directions around <b>Chi</b> at the center:</p>
+        <pre style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:10px;padding:14px;text-align:center;font-family:monospace;font-size:0.95rem;overflow-x:auto">
+                    ÀFỌ̀ (Earth, North)
+                          |
+                          |
+    ÓRÌÈ (Water, West) — CHI — ÈKÈ (Fire, East)
+                          |
+                          |
+                   ǸKWỌ̀ (Air, South)</pre>
+
+        <h2>4. Summary Matrix: The Four Market Days</h2>
+        <div style="overflow-x:auto;border-radius:10px;border:1px solid #cbd5e1;margin:16px 0 22px 0">
+          <table style="width:100%;border-collapse:collapse;font-size:0.92rem">
+            <thead>
+              <tr style="background:#0a4a3a;color:#fff;text-align:left">
+                <th style="padding:10px 12px;border-bottom:2px solid #fde047">Market Day</th>
+                <th style="padding:10px 12px;border-bottom:2px solid #fde047">Element</th>
+                <th style="padding:10px 12px;border-bottom:2px solid #fde047">Direction</th>
+                <th style="padding:10px 12px;border-bottom:2px solid #fde047">Spirits</th>
+                <th style="padding:10px 12px;border-bottom:2px solid #fde047">Body / Life Stage</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0"><b>Èkè</b></td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">Fire (Ọkụ)</td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">East (Dawn)</td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">Amadioha, Anyịnụ</td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">Heart · Birth &amp; Childhood</td></tr>
+              <tr style="background:#f8fafc"><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0"><b>Órìè</b></td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">Water (Mmiri)</td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">West (Dusk)</td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">Idemili, Ogbuide, Urashi</td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">Blood · Youth &amp; Initiation</td></tr>
+              <tr><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0"><b>Àfọ̀</b></td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">Earth (Ala)</td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">North (Midnight)</td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">Ala, Spirits of the Land</td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">Bones · Adulthood</td></tr>
+              <tr style="background:#f8fafc"><td style="padding:8px 12px"><b>Ǹkwọ̀</b></td><td style="padding:8px 12px">Air (Ikuku)</td><td style="padding:8px 12px">South (Noon)</td><td style="padding:8px 12px">Agwu, Ekwensu</td><td style="padding:8px 12px">Lungs · Elderhood &amp; Ancestorhood</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>5. The Four in Ritual Space and Daily Life</h2>
+        <ul>
+          <li><b>Èkè (Invocation):</b> Begin. Light the fire. No fighting, no killing of pythons, no false oaths. Color: Red, orange, yellow.</li>
+          <li><b>Órìè (Purification):</b> Reflect, cleanse, dream, divine. No fighting, no fishing, no polluting the river. Color: White, blue, silver.</li>
+          <li><b>Àfọ̀ (Offering):</b> Ground, rest, honor the land and ancestors. No farming, no fighting, no polluting the earth. Color: Green, brown, black.</li>
+          <li><b>Ǹkwọ̀ (Sending):</b> Speak, connect, trade at the grand market, listen to the flute (<em>ọjà</em>) and the wind. No fighting, no lying, no cheating in the market. Color: Gold, yellow, white.</li>
+        </ul>
+
+        <blockquote style="background:#fffbeb;border-left:4px solid #d4a017;padding:12px 18px;margin:16px 0;border-radius:8px;font-style:italic;color:#78350f">
+          <b>Onye kwe, Chi ya ekwe.</b><br/>
+          <em>When a person agrees, their Chi agrees. The four market days are the tools; Chi is the hand that holds them; Chukwu is the will that moves the hand.</em>
+        </blockquote>""",
+    },             
+]
