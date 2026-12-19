@@ -128,7 +128,7 @@
       <div>
         <span class="nk-card-badge">Chapter {{ page.order|default:forloop.counter }}</span>
         <h3>{{ page.title }}</h3>
-        <p class="nk-card-desc">{{ page.subtitle|default:page.excerpt|default:"Open chapter for the full thesis-level exposition, tables, and visual references."|truncatewords:22 }}</p>
+        <p class="nk-card-desc">{{ page.subtitle|default:"Open chapter for the full thesis-level exposition, tables, and visual references."|truncatewords:22 }}</p>
       </div>
       <a href="/subjects/{{ subject.slug }}/{{ page.slug }}/" class="nk-read-btn">Read Chapter &rarr;</a>
     </article>
