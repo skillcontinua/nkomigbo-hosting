@@ -630,5 +630,79 @@ PAGES = [{'slug': 'four-market-days-and-four-elements-of-nature',
           <b>Onye kwe, Chi ya ekwe.</b><br/>
           <em>When a person agrees, their Chi agrees. The four market days are the tools; Chi is the hand that holds them; Chukwu is the will that moves the hand.</em>
         </blockquote>""",
-    },             
+    },
+{
+        "slug": "eke-fire-east-creation-and-deities",
+        "title": "Èkè (Ọkụ / Fire): The First Spark, Creation, Deities, and Symbols",
+        "subtitle": "The eldest messenger of Chukwu—East, Dawn, Amadioha, Anyịnụ, the sacred python, and the transformative fire of Chi",
+        "order": 7,
+        "sources": "Nkomigbo Odinala Archive — eke_igbo_spirituality.txt; Igbo Cosmological Framework of the Four Market Days.",
+        "content": """<p><b>Èkè</b> is the <b>Fire principle (<em>Ọkụ</em>)</b> in Igbo spirituality—the first market day, the spark of creation, the sun at dawn, the lightning in the sky, the hearth in the home, the forge in the village, and the inner flame in the human heart. It is not merely a day of the week, but a personified spiritual being: the eldest of the four messengers sent by <b>Chukwu</b> to establish time, order, and the rhythm of life.</p>
+
+        <figure style="margin:22px 0;text-align:center">
+          <img src="/static/images/subjects/odinala/market-day-eke-fire.jpg" alt="Eke market day symbolizing Fire, East, dawn, and primordial creation" style="max-width:100%;height:auto;border-radius:12px;border:1px solid #cbd5e1;box-shadow:0 4px 12px rgba(15,23,42,0.06)">
+          <figcaption style="font-size:0.86rem;color:#64748b;margin-top:8px"><b>Figure 1 — Èkè (Ọkụ / Fire):</b> The East, the rising sun, and the first spark of creation that initiates the four-day Igbo week.</figcaption>
+        </figure>
+
+        <h2>1. Origin: The First Messenger and the Primordial Fire</h2>
+        <p>Mythically, legend tells of four mysterious visitors who arrived at the court of the first <b>Eze Nri</b>, refusing to speak until offered hospitality before revealing their names: <b>Èkè, Órìè, Àfọ̀, and Ǹkwọ̀</b>. Èkè is the first-born—the day when Chukwu first spoke light into darkness and the first act of will moved spirit into matter.</p>
+        <p>Scientifically, fire is rapid oxidation requiring fuel, oxygen, and heat. From nuclear fusion in the sun to cellular respiration inside every human cell (slow fire), warmth, cooking, and toolmaking, fire is stellar, planetary, and biological. Symbolically, Èkè represents will, transformation, purification, sacrifice, passion, courage, destruction, and rebirth.</p>
+
+        <h2>2. Deities, Sacred Symbols, and Cardinal Alignments</h2>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin:20px 0">
+          <figure style="margin:0;text-align:center;background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px;padding:12px">
+            <img src="/static/images/subjects/odinala/eke-python-rainbow-amadioha.jpg" alt="Sacred python eke, rainbow egwu eke, and lightning of Amadioha" style="max-width:100%;height:auto;border-radius:8px">
+            <figcaption style="font-size:0.84rem;color:#475569;margin-top:8px"><b>Amadioha, Anyịnụ &amp; Eke (Python)</b><br/>Lightning, the rising sun, the sacred python, and the rainbow (<em>egwu eke</em>).</figcaption>
+          </figure>
+          <figure style="margin:0;text-align:center;background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px;padding:12px">
+            <img src="/static/images/subjects/odinala/eke-forge-hearth-altar.jpg" alt="Igbo blacksmith forge uzu and sacred hearth fire" style="max-width:100%;height:auto;border-radius:8px">
+            <figcaption style="font-size:0.84rem;color:#475569;margin-top:8px"><b>The Forge (<em>Ụzụ</em>), Hearth &amp; Altar</b><br/>Fire as creator of tools, nourisher of the home, and medium of sacrifice.</figcaption>
+          </figure>
+        </div>
+
+        <ul>
+          <li><b>Cardinal Direction — East:</b> Rising sun, dawn, new light, and the ancestors of the morning.</li>
+          <li><b><em>Amadioha</em> &amp; <em>Anyịnụ</em>:</b> Amadioha is the god of lightning, thunder, and swift justice; Anyịnụ is the sun—the eye of Chukwu.</li>
+          <li><b>The Sacred Python (<em>Eke</em>) &amp; Rainbow (<em>Egwu Eke</em>):</b> <em>Eke</em> also means python—a sacred symbol of peace, wisdom, and ancient fire on earth. The rainbow is called <em>egwu eke</em> (&ldquo;the python&rsquo;s dance&rdquo;), a bridge of light between earth and sky.</li>
+          <li><b>The Thumb (<em>Ịgụ Aka</em>):</b> In traditional hand-reading, Èkè corresponds to the thumb—the digit that gives grip, will, and the power to create and build.</li>
+          <li><b><em>Ogu</em> (Equity &amp; Truth):</b> The fire of Èkè protects the honest and exposes the liar. Oaths taken by fire bind the swearer to truth.</li>
+          <li><b>Color:</b> Red, orange, and yellow—the colors of blood, vitality, heat, and flame.</li>
+        </ul>
+
+        <h2>3. The Seven Dimensions of Fire in Igbo Life</h2>
+        <ul>
+          <li><b>Biological &amp; Psychological Life:</b> Metabolism, body heat, fever, will, ambition, courage, and charisma. Too much fire becomes rage, burnout, and violence; too little becomes apathy, coldness, and stagnation.</li>
+          <li><b>Sustenance (The Fire That Feeds):</b> Cooking transforms raw into nourishing; the hearth fire is kept burning at the center of the home. Fire provides warmth, light, energy, and spiritual sustenance through candles, lamps, and incense.</li>
+          <li><b>Cleansing (The Fire That Purifies):</b> Sterilization, boiling water, ritual smoke from sacred herbs, passing tools and initiates through flame, and moral purification through truth.</li>
+          <li><b>Providing (Gifts of the Flame):</b> Food, medicine, tools forged by the blacksmith (<em>ụzụ</em>), clay fired by the potter, inspiration for the artist, and the spark of <b>Chi</b>.</li>
+          <li><b>Protecting (The Fire That Guards):</b> Ward against predators and darkness, ritual boundaries against malevolent spirits, moral protection through Amadioha&rsquo;s justice, and the inner fire of unbreakable courage.</li>
+          <li><b>Death, Sacrifice &amp; Rebirth:</b> Smoke carries prayers upward to Chukwu and the ancestors; the ancestral flame preserves lineage continuity; grief burns clean so a new self can emerge like the phoenix.</li>
+          <li><b>Community Roles:</b> The blacksmith (<em>ụzụ</em>), potter, cook, priest, warrior, artist, leader, and newborn child all carry distinct expressions of Èkè&rsquo;s flame.</li>
+        </ul>
+
+        <h2>4. Summary Matrix: Èkè / Ọkụ / Fire</h2>
+        <div style="overflow-x:auto;border-radius:10px;border:1px solid #cbd5e1;margin:16px 0 22px 0">
+          <table style="width:100%;border-collapse:collapse;font-size:0.92rem">
+            <thead>
+              <tr style="background:#0a4a3a;color:#fff;text-align:left">
+                <th style="padding:10px 12px;border-bottom:2px solid #fde047">Dimension</th>
+                <th style="padding:10px 12px;border-bottom:2px solid #fde047">Èkè / Fire</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0"><b>Origin</b></td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">First messenger of Chukwu; primordial spark; rising sun; lightning from the sky</td></tr>
+              <tr style="background:#f8fafc"><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0"><b>Element &amp; Deities</b></td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">Fire (<em>Ọkụ</em>) · <em>Anyịnụ</em> (Sun), <em>Amadioha</em> (Lightning &amp; Justice)</td></tr>
+              <tr><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0"><b>Direction &amp; Finger</b></td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">East (Dawn) · Thumb (<em>Ịgụ Aka</em>)</td></tr>
+              <tr style="background:#f8fafc"><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0"><b>Role &amp; Virtues</b></td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">Beginnings, creation, courage, will, passion, transformation, purification, justice</td></tr>
+              <tr><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0"><b>Shadow / Imbalance</b></td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">Anger, violence, burnout, destruction, arrogance, recklessness</td></tr>
+              <tr style="background:#f8fafc"><td style="padding:8px 12px"><b>Sacred Symbols</b></td><td style="padding:8px 12px">Sun, lightning, hearth, forge, altar, flame, red, thumb, python (<em>eke</em>), rainbow (<em>egwu eke</em>)</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <blockquote style="background:#fffbeb;border-left:4px solid #d4a017;padding:12px 18px;margin:16px 0;border-radius:8px;font-style:italic;color:#78350f">
+          <b>Ọkụ na-enwu, ọ na-ekpo ọkụ, ọ na-ere ọkụ.</b><br/>
+          <em>Fire shines, it warms, it burns. To honor Èkè is to tend the inner flame, respect the power of change, and walk in the light of truth.</em>
+        </blockquote>""",
+    },    
 ]
