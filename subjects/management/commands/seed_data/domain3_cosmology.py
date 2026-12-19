@@ -788,6 +788,93 @@ COSMOLOGY_PAGES = {
         </ol>
         <h2>5. A Living Expression of Odinala</h2>
         <p>Kola is not merely a nut; it is a moral test and a mirror of the soul. To offer kola is to extend a hand of peace; to accept it is to receive that peace; to reject it is to declare that peace is not yet possible.</p>""",
-                },
+            },
+            {
+                    "slug": "kola-nut-lobes-1-to-9-complete-igbo-exposition",
+                    "title": "The Kola-Nut Lobes (1 to 9+): A Complete Igbo Cosmological Exposition",
+                    "subtitle": "Reading Oji Mmụọ, Oji Gworo, Oji Ikenga, Oji Udo na Ngozi, Oji Ọmụmụ, Oji Ndi Ichie, Oji Asaa, Oji Asatọ, and beyond",
+                    "order": 4,
+                    "sources": "Eze, J. (2022), The Cosmology of Kola Nut (Oji-Igbo), JATR UNN; Igbo Studies Review Vol. 10 (2022); Aro News Online — Arochukwu Kingdom Example; NAJP — Ontology of Oji Igbo.",
+                    "content": """<p>The kola nut, <em>ọjị Igbo</em> (<em>Cola acuminata</em>), is one of the most sacred objects in Igbo life. It is the first thing presented at a gathering, the medium through which prayers are offered, and a living sign through which the living commune with Chukwu, the ancestors, and the deities.</p>
+        <p>Its lobes are not random; they are read as a <b>sacred numerical language</b>. While interpretations vary across Nri, Arochukwu, Onitsha, Ngwa, Isuofia, and other communities, the broad traditional framework reveals the character of a gathering, the mood of the ancestors, and the balance of cosmic forces.</p>
+
+        <figure style="margin:22px 0;text-align:center">
+          <img src="/static/images/subjects/odinala/cola-acuminata-vs-cola-nitida.jpg" alt="Comparison of multi-lobed Cola acuminata (Oji Igbo) and two-lobed Cola nitida (Gworo)" style="max-width:100%;height:auto;border-radius:12px;border:1px solid #cbd5e1;box-shadow:0 4px 12px rgba(15,23,42,0.06)">
+          <figcaption style="font-size:0.86rem;color:#64748b;margin-top:8px"><b>Figure 1:</b> <em>Cola acuminata</em> (Ọjị Igbo, multi-lobed) compared with <em>Cola nitida</em> (Gworo, two-lobed).</figcaption>
+        </figure>
+
+        <h2>1. The Lobes From One to Nine and Beyond</h2>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin:20px 0">
+          <figure style="margin:0;text-align:center;background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px;padding:12px">
+            <img src="/static/images/subjects/odinala/oji-1-lobe-mmuo.jpg" alt="One-lobed kola nut Oji Mmuo" style="max-width:100%;height:auto;border-radius:8px">
+            <figcaption style="font-size:0.84rem;color:#475569;margin-top:8px"><b>1 Lobe — <em>Oji Mmụọ / Ogbi</em></b><br/>Kola of the spirit; not for human eating.</figcaption>
+          </figure>
+          <figure style="margin:0;text-align:center;background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px;padding:12px">
+            <img src="/static/images/subjects/odinala/oji-2-lobes-gworo.jpg" alt="Two-lobed kola nut Oji Gworo" style="max-width:100%;height:auto;border-radius:8px">
+            <figcaption style="font-size:0.84rem;color:#475569;margin-top:8px"><b>2 Lobes — <em>Oji Gworo</em></b><br/>Duality; generally unsuitable for major ritual.</figcaption>
+          </figure>
+          <figure style="margin:0;text-align:center;background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px;padding:12px">
+            <img src="/static/images/subjects/odinala/oji-3-lobes-ikenga.jpg" alt="Three-lobed kola nut Oji Ikenga" style="max-width:100%;height:auto;border-radius:8px">
+            <figcaption style="font-size:0.84rem;color:#475569;margin-top:8px"><b>3 Lobes — <em>Oji Ikenga</em></b><br/>Strength, courage, achievement, and titled people.</figcaption>
+          </figure>
+          <figure style="margin:0;text-align:center;background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px;padding:12px">
+            <img src="/static/images/subjects/odinala/oji-4-lobes-udo-na-ngozi.jpg" alt="Four-lobed kola nut Oji Udo na Ngozi" style="max-width:100%;height:auto;border-radius:8px">
+            <figcaption style="font-size:0.84rem;color:#475569;margin-top:8px"><b>4 Lobes — <em>Oji Udo na Ngozi</em></b><br/>Peace, blessing, and the four market days (Èkè, Órìè, Àfọ̀, Ǹkwọ̀).</figcaption>
+          </figure>
+          <figure style="margin:0;text-align:center;background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px;padding:12px">
+            <img src="/static/images/subjects/odinala/oji-5-lobes-omumu.jpg" alt="Five-lobed kola nut Oji Omumu" style="max-width:100%;height:auto;border-radius:8px">
+            <figcaption style="font-size:0.84rem;color:#475569;margin-top:8px"><b>5 Lobes — <em>Oji Ọmụmụ</em></b><br/>Procreation, fertility, wealth, and progress.</figcaption>
+          </figure>
+          <figure style="margin:0;text-align:center;background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px;padding:12px">
+            <img src="/static/images/subjects/odinala/oji-6-lobes-ndi-ichie.jpg" alt="Six-lobed kola nut Oji Ndi Ichie" style="max-width:100%;height:auto;border-radius:8px">
+            <figcaption style="font-size:0.84rem;color:#475569;margin-top:8px"><b>6 Lobes — <em>Oji Ndi Ichie</em></b><br/>Ancestors, covenant, and doubled Ikenga (2 × 3).</figcaption>
+          </figure>
+          <figure style="margin:0;text-align:center;background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px;padding:12px">
+            <img src="/static/images/subjects/odinala/oji-7-lobes-asaa.jpg" alt="Seven-lobed kola nut Oji Asaa" style="max-width:100%;height:auto;border-radius:8px">
+            <figcaption style="font-size:0.84rem;color:#475569;margin-top:8px"><b>7 Lobes — <em>Oji Asaa</em></b><br/>Perfection, fulfillment, royalty, and prophecy.</figcaption>
+          </figure>
+          <figure style="margin:0;text-align:center;background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px;padding:12px">
+            <img src="/static/images/subjects/odinala/oji-8-lobes-asato.jpg" alt="Eight-lobed kola nut Oji Asato" style="max-width:100%;height:auto;border-radius:8px">
+            <figcaption style="font-size:0.84rem;color:#475569;margin-top:8px"><b>8 Lobes — <em>Oji Asatọ</em></b><br/>Doubled fourfold blessing (2 × 4); extraordinary omen.</figcaption>
+          </figure>
+        </div>
+
+        <ul>
+          <li><b>1 Lobe — <em>Oji Mmụọ</em> (or <em>Oji Ogbi</em>):</b> The kola of the spirit or &ldquo;dumb kola.&rdquo; Generally not eaten by humans because it belongs to the spirit world. Lesson: reverence for sacred boundaries.</li>
+          <li><b>2 Lobes — <em>Oji Gworo</em>:</b> Represents duality (male/female, spirit/body, self/other). Many traditions regard it as unsuitable for major sacred ceremonies. Lesson: discernment.</li>
+          <li><b>3 Lobes — <em>Oji Ikenga</em> (or <em>Oji Dike</em> / <em>Oji Echichi</em>):</b> Kola of strength, courage, achievement, and titled persons. Often kept close rather than shared widely. Lesson: courage and discipline.</li>
+          <li><b>4 Lobes — <em>Oji Udo na Ngozi</em>:</b> The most celebrated and widely accepted sign—peace, blessing, and completeness—mirroring the four market days: <b>Èkè</b> (fire, beginning, light), <b>Órìè</b> (water, cleansing, reconciliation), <b>Àfọ̀</b> (earth, fertility, harvest), and <b>Ǹkwọ̀</b> (air, breath, movement, community). Lesson: balance.</li>
+          <li><b>5 Lobes — <em>Oji Ọmụmụ</em>:</b> Kola of procreation, fertility, children, wealth, progress, protection, and good fortune. Lesson: fruitfulness.</li>
+          <li><b>6 Lobes — <em>Oji Ndi Ichie</em>:</b> Kola of the ancestors, covenant, blood-and-spirit ties, and doubled Ikenga (2 × 3). Often handled with ritual care, with one lobe cast to the ground for the ancestors. Lesson: continuity.</li>
+          <li><b>7 Lobes — <em>Oji Asaa</em> (or <em>Oji Asaa-asota</em>):</b> Rare and deeply sacred—&ldquo;mother of all kola nuts,&rdquo; symbolizing perfection, fulfillment, royalty, prophecy, and eternity. Unites the <b>4 market days</b> with the <b>3 dimensions of the human person</b> (body, spirit/soul, and Chi). Lesson: fulfillment.</li>
+          <li><b>8 Lobes — <em>Oji Asatọ</em>:</b> Extremely rare doubled fourfold blessing (2 × 4). Read as extraordinary wealth and fruitfulness, though some communities offer it ritually rather than eating it because excessive potency requires restraint. Lesson: abundance with wisdom.</li>
+          <li><b>9+ Lobes — Rare Sacred Threshold:</b> Exceptionally rare; often read as triple completeness (3 × 3) or intensified ancestral presence. Handled with ritual caution, offered to the ancestors, or interpreted by elders and diviners. Lesson: awe.</li>
+        </ul>
+        <h2>2. The Numerical Language of the Kola Nut</h2>
+        <div style="overflow-x:auto;border-radius:10px;border:1px solid #cbd5e1;margin:16px 0 22px 0">
+          <table style="width:100%;border-collapse:collapse;font-size:0.92rem">
+            <thead>
+              <tr style="background:#0a4a3a;color:#fff;text-align:left">
+                <th style="padding:10px 12px;border-bottom:2px solid #fde047">Lobes</th>
+                <th style="padding:10px 12px;border-bottom:2px solid #fde047">Common Name</th>
+                <th style="padding:10px 12px;border-bottom:2px solid #fde047">Principal Meaning</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">1</td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0"><em>Oji Mmụọ</em></td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">Spirit, mystery; not for human eating</td></tr>
+              <tr style="background:#f8fafc"><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">2</td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0"><em>Oji Gworo</em></td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">Duality; usually unsuitable for major ritual</td></tr>
+              <tr><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">3</td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0"><em>Oji Ikenga</em></td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">Courage, achievement, strength, good fortune</td></tr>
+              <tr style="background:#f8fafc"><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">4</td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0"><em>Oji Udo na Ngozi</em></td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">Peace, blessing, completeness, the four market days</td></tr>
+              <tr><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">5</td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0"><em>Oji Ọmụmụ</em></td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">Fertility, children, wealth, progress</td></tr>
+              <tr style="background:#f8fafc"><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">6</td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0"><em>Oji Ndi Ichie</em></td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">Ancestors, covenant, prosperity, spiritual power</td></tr>
+              <tr><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">7</td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0"><em>Oji Asaa</em></td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">Perfection, fulfillment, royalty, prophecy, eternity</td></tr>
+              <tr style="background:#f8fafc"><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">8</td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0"><em>Oji Asatọ</em></td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0">Doubled blessing, wealth, fruitfulness, extraordinary omen</td></tr>
+              <tr><td style="padding:8px 12px">9+</td><td style="padding:8px 12px">Rare sacred sign</td><td style="padding:8px 12px">Intensified ancestral or spiritual significance; ritual caution</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h2>3. The Kola Nut as a Miniature Cosmos</h2>
+        <p>When broken, the living are not merely sharing food—they are asking whether their intentions stand within the blessing of Chukwu, the ancestors, and the fourfold order of creation. Its deepest message is simple: <b>life is measured not only by what we possess, but by whether our relationships—with the living, the dead, the earth, and the divine—are in balance.</b></p>""",
+                },    
     ],
 }
