@@ -1,8 +1,52 @@
-<h1>Four-Day Week Overview</h1>
-<p>Draft overview for the Igbo Four-Day Week (Odinala).</p>
-<ul>
-<li><a href="/subjects/odinala/four-day-week/eke/">Eke</a></li>
-<li><a href="/subjects/odinala/four-day-week/orie/">Orie</a></li>
-<li><a href="/subjects/odinala/four-day-week/afo/">Afọ</a></li>
-<li><a href="/subjects/odinala/four-day-week/nkwo/">Nkwo</a></li>
-</ul>
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Four-Day Week Overview — Igbo Four-Day Week | Ǹkọ̀ mị̀ Ìgbò{% endblock %}
+
+{% block content %}
+<main class="container py-5" style="max-width: 920px;">
+  <nav aria-label="Breadcrumb" class="mb-3 small text-muted">
+    <a href="/">Home</a> /
+    <a href="/subjects/">Subjects</a> /
+    <a href="/subjects/odinala/four-day-week/">Four-Day Week</a>
+  </nav>
+
+  <header class="border-bottom pb-3 mb-4">
+    <p class="text-uppercase small fw-semibold mb-1" style="letter-spacing: 0.08em;">Ọ̀dịnàlà · Ìzù Cycle</p>
+    <h1 class="display-6 fw-bold mb-2">The Igbo Four-Day Week (Ìzù)</h1>
+    <p class="lead text-muted mb-0">Master overview of Èkè, Órìè, Àfọ̀, and Ǹkwọ̀ across market rhythm, ritual observance, and community memory.</p>
+  </header>
+
+  <section class="mb-4">
+    <p>Select any of the four market-day monographs below to inspect its position in the Ìzù cycle and attach archival sources.</p>
+  </section>
+
+  <section class="row g-3 mb-4">
+    <div class="col-md-6">
+      <div class="card h-100">
+        <div class="card-body">
+          <h2 class="h6 text-uppercase text-muted">Archival &amp; Field Notes</h2>
+          <p class="small mb-0">
+            Working monograph slot for regional customs, oral traditions, deity notes, and comparative Ọ̀dịnàlà records.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="card h-100">
+        <div class="card-body">
+          <h2 class="h6 text-uppercase text-muted">Four-Day Cycle Navigation</h2>
+          <ul class="list-unstyled small mb-0">
+            <li><a href="/subjects/odinala/four-day-week/">Four-Day Week Overview</a></li>
+            <li><a href="/subjects/odinala/four-day-week/eke/">Èkè</a></li>
+            <li><a href="/subjects/odinala/four-day-week/orie/">Órìè</a></li>
+            <li><a href="/subjects/odinala/four-day-week/afo/">Àfọ̀</a></li>
+            <li><a href="/subjects/odinala/four-day-week/nkwo/">Ǹkwọ̀</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+</main>
+{% endblock %}

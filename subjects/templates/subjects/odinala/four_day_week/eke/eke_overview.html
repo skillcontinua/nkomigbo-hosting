@@ -1,1 +1,52 @@
-<h1>EKE Overview</h1><p>Draft route for Nkomigbo Four-Day Week.</p>
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Èkè — Igbo Four-Day Week | Ǹkọ̀ mị̀ Ìgbò{% endblock %}
+
+{% block content %}
+<main class="container py-5" style="max-width: 920px;">
+  <nav aria-label="Breadcrumb" class="mb-3 small text-muted">
+    <a href="/">Home</a> /
+    <a href="/subjects/">Subjects</a> /
+    <a href="/subjects/odinala/four-day-week/">Four-Day Week</a> / <span>Èkè</span>
+  </nav>
+
+  <header class="border-bottom pb-3 mb-4">
+    <p class="text-uppercase small fw-semibold mb-1" style="letter-spacing: 0.08em;">Ọ̀dịnàlà · Day 1 of Ìzù</p>
+    <h1 class="display-6 fw-bold mb-2">Èkè — First Day of the Igbo Four-Day Week</h1>
+    <p class="lead text-muted mb-0">Opening day of the traditional cycle, anchoring civic rhythm and transition into Órìè.</p>
+  </header>
+
+  <section class="mb-4">
+    <p>In the <em>Ìzù</em> cycle, <strong>Èkè</strong> opens the four-day sequence and leads directly into <strong>Órìè</strong>.</p>
+  </section>
+
+  <section class="row g-3 mb-4">
+    <div class="col-md-6">
+      <div class="card h-100">
+        <div class="card-body">
+          <h2 class="h6 text-uppercase text-muted">Archival &amp; Field Notes</h2>
+          <p class="small mb-0">
+            Working monograph slot for regional customs, oral traditions, deity notes, and comparative Ọ̀dịnàlà records.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="card h-100">
+        <div class="card-body">
+          <h2 class="h6 text-uppercase text-muted">Four-Day Cycle Navigation</h2>
+          <ul class="list-unstyled small mb-0">
+            <li><a href="/subjects/odinala/four-day-week/">Four-Day Week Overview</a></li>
+            <li><a href="/subjects/odinala/four-day-week/eke/">Èkè</a></li>
+            <li><a href="/subjects/odinala/four-day-week/orie/">Órìè</a></li>
+            <li><a href="/subjects/odinala/four-day-week/afo/">Àfọ̀</a></li>
+            <li><a href="/subjects/odinala/four-day-week/nkwo/">Ǹkwọ̀</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="d-flex justify-content-between mt-4"><a class="btn btn-sm btn-outline-secondary" href="/subjects/odinala/four-day-week/nkwo/">← Ǹkwọ̀</a><a class="btn btn-sm btn-outline-secondary" href="/subjects/odinala/four-day-week/orie/">Órìè →</a></div>
+</main>
+{% endblock %}
