@@ -4,49 +4,121 @@
 {% block title %}Èkè — Igbo Four-Day Week | Ǹkọ̀ mị̀ Ìgbò{% endblock %}
 
 {% block content %}
-<main class="container py-5" style="max-width: 920px;">
+<main class="container py-5" style="max-width: 980px;">
   <nav aria-label="Breadcrumb" class="mb-3 small text-muted">
     <a href="/">Home</a> /
     <a href="/subjects/">Subjects</a> /
-    <a href="/subjects/odinala/four-day-week/">Four-Day Week</a> / <span>Èkè</span>
+    <a href="/subjects/odinala/four-day-week/">Four-Day Week</a> /
+    <span>Èkè</span>
   </nav>
 
-  <header class="border-bottom pb-3 mb-4">
-    <p class="text-uppercase small fw-semibold mb-1" style="letter-spacing: 0.08em;">Ọ̀dịnàlà · Day 1 of Ìzù</p>
-    <h1 class="display-6 fw-bold mb-2">Èkè — First Day of the Igbo Four-Day Week</h1>
-    <p class="lead text-muted mb-0">Opening day of the traditional cycle, anchoring civic rhythm and transition into Órìè.</p>
-  </header>
-
-  <section class="mb-4">
-    <p>In the <em>Ìzù</em> cycle, <strong>Èkè</strong> opens the four-day sequence and leads directly into <strong>Órìè</strong>.</p>
+  <section class="border rounded-3 p-4 mb-4">
+    <div class="row align-items-center g-3">
+      <div class="col-md-8">
+        <p class="text-uppercase small fw-semibold mb-1" style="letter-spacing: 0.08em;">
+          Ọ̀dịnàlà · Day 1 of Ìzù
+        </p>
+        <h1 class="display-6 fw-bold mb-2">Èkè — First Day of the Igbo Four-Day Week</h1>
+        <p class="lead text-muted mb-0">Opening landing hub for Èkè: deities, emblems, archival recordings, and sub-pages.</p>
+      </div>
+      <div class="col-md-4 text-md-end">
+        <div class="d-inline-block border rounded-3 px-4 py-3 text-center">
+          <div class="fs-2 fw-bold">ÈKÈ</div>
+          <div class="small text-muted">Symbol / Signifier</div>
+        </div>
+      </div>
+    </div>
   </section>
 
   <section class="row g-3 mb-4">
-    <div class="col-md-6">
+    <div class="col-md-4">
       <div class="card h-100">
         <div class="card-body">
-          <h2 class="h6 text-uppercase text-muted">Archival &amp; Field Notes</h2>
-          <p class="small mb-0">
-            Working monograph slot for regional customs, oral traditions, deity notes, and comparative Ọ̀dịnàlà records.
-          </p>
+          <h2 class="h6 text-uppercase text-muted">Associated Deities &amp; Forces</h2>
+          <p class="small mb-0">Origin/threshold associations and lineage shrines (verify town-specific Ọ̀dịnàlà attributions).</p>
         </div>
       </div>
     </div>
-    <div class="col-md-6">
+    <div class="col-md-4">
       <div class="card h-100">
         <div class="card-body">
-          <h2 class="h6 text-uppercase text-muted">Four-Day Cycle Navigation</h2>
-          <ul class="list-unstyled small mb-0">
-            <li><a href="/subjects/odinala/four-day-week/">Four-Day Week Overview</a></li>
-            <li><a href="/subjects/odinala/four-day-week/eke/">Èkè</a></li>
-            <li><a href="/subjects/odinala/four-day-week/orie/">Órìè</a></li>
-            <li><a href="/subjects/odinala/four-day-week/afo/">Àfọ̀</a></li>
-            <li><a href="/subjects/odinala/four-day-week/nkwo/">Ǹkwọ̀</a></li>
-          </ul>
+          <h2 class="h6 text-uppercase text-muted">Symbols &amp; Emblems</h2>
+          <p class="small mb-0">Threshold markers, kolanut/libation motifs, and opening-cycle calendar signs.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card h-100">
+        <div class="card-body">
+          <h2 class="h6 text-uppercase text-muted">Civic &amp; Market Role</h2>
+          <p class="small mb-0">Initiates the four-day Ìzù cadence and sets comparative market-day baselines.</p>
         </div>
       </div>
     </div>
   </section>
-  <div class="d-flex justify-content-between mt-4"><a class="btn btn-sm btn-outline-secondary" href="/subjects/odinala/four-day-week/nkwo/">← Ǹkwọ̀</a><a class="btn btn-sm btn-outline-secondary" href="/subjects/odinala/four-day-week/orie/">Órìè →</a></div>
+
+  <section class="card mb-4">
+    <div class="card-body">
+      <h2 class="h5 mb-2">Overview &amp; Descriptions</h2>
+      <p class="mb-2">In the Igbo four-day week, Èkè anchors the opening of the cycle and frames transitions into Órìè.</p>
+      <p class="small text-muted mb-0">Attach manuscripts from I:\NKOMIGBO_FILES\ODINALA\ and verified photography once cleared.</p>
+      <div class="mt-3">
+        <p class="small fw-semibold mb-1">Archival Audio Reference</p>
+        <audio controls preload="none" class="w-100">
+          <source src="{% static 'audio/amuzhi/onwa_ife_eke.mp3' %}" type="audio/mpeg">
+        </audio>
+      </div>
+    </div>
+  </section>
+
+  <section class="card mb-4">
+    <div class="card-body">
+      <h2 class="h5 mb-3">Èkè Pages &amp; Monographs Hub</h2>
+      <div class="row g-3">
+      <div class="col-md-6">
+        <div class="border rounded p-3 h-100 bg-light-subtle">
+          <div class="d-flex justify-content-between align-items-center mb-1">
+            <strong class="small">Ritual & Shrine Notes</strong>
+            <span class="badge text-bg-secondary">Planned</span>
+          </div>
+          <p class="small text-muted mb-0">Town-by-town observance and libation protocols.</p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="border rounded p-3 h-100 bg-light-subtle">
+          <div class="d-flex justify-content-between align-items-center mb-1">
+            <strong class="small">Market & Trade Geography</strong>
+            <span class="badge text-bg-secondary">Planned</span>
+          </div>
+          <p class="small text-muted mb-0">Ahịa Èkè networks and regional timing.</p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="border rounded p-3 h-100 bg-light-subtle">
+          <div class="d-flex justify-content-between align-items-center mb-1">
+            <strong class="small">Visual Gallery & Symbols</strong>
+            <span class="badge text-bg-secondary">Planned</span>
+          </div>
+          <p class="small text-muted mb-0">Plates, carvings, and orthography notes.</p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="border rounded p-3 h-100 bg-light-subtle">
+          <div class="d-flex justify-content-between align-items-center mb-1">
+            <strong class="small">Primary Sources</strong>
+            <span class="badge text-bg-secondary">Planned</span>
+          </div>
+          <p class="small text-muted mb-0">Oral histories, proverbs, and archival citations.</p>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="d-flex flex-wrap justify-content-between gap-2">
+    <a class="btn btn-sm btn-outline-secondary" href="/subjects/odinala/four-day-week/nkwo/">← Ǹkwọ̀</a>
+    <a class="btn btn-sm btn-outline-secondary" href="/subjects/odinala/four-day-week/">All 4 Days</a>
+    <a class="btn btn-sm btn-outline-secondary" href="/subjects/odinala/four-day-week/orie/">Órìè →</a>
+  </div>
 </main>
 {% endblock %}
