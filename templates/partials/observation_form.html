@@ -1,0 +1,24 @@
+<section class="observation-section card mt-4" id="observation-form">
+  <div class="card-body">
+    <h3 class="h5 card-title">Observation or Correction?</h3>
+    <p class="small text-muted">
+      Spotted an archival discrepancy or want to add regional context? Submit an observation.
+    </p>
+    <form method="post" action="/observation/add/">
+      {% csrf_token %}
+      <input type="hidden" name="page_path" value="{{ request.path }}">
+      <div class="mb-3">
+        <label for="id_observation_text" class="form-label visually-hidden">Observation</label>
+        <textarea
+          id="id_observation_text"
+          name="observation_text"
+          rows="3"
+          class="form-control"
+          placeholder="Type your observation or historical note here..."
+          required
+        ></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary btn-sm">Send Observation</button>
+    </form>
+  </div>
+</section>
