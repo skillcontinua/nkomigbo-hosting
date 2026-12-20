@@ -29,6 +29,14 @@ urlpatterns = [
     # This handles /subjects/, /subjects/<slug>/, /subjects/<slug>/hub/,
     # and /subjects/<slug>/<section>/ cleanly via subjects.urls.
     # =========================================================================
+
+    # Four-Day Week Master Overview & Individual Day Routes
+    # Four-Day Week Master Overview & Individual Day Routes
+    path('subjects/odinala/four-day-week/', FourDayWeekOverviewView.as_view(), name='four_day_week_overview'),
+    path('subjects/odinala/four-day-week/eke/', TemplateView.as_view(template_name="subjects/odinala/four_day_week/eke/eke_overview.html"), name='eke_overview'),
+    path('subjects/odinala/four-day-week/orie/', TemplateView.as_view(template_name="subjects/odinala/four_day_week/orie/orie_overview.html"), name='orie_overview'),
+    path('subjects/odinala/four-day-week/afo/', TemplateView.as_view(template_name="subjects/odinala/four_day_week/afo/afo_overview.html"), name='afo_overview'),
+    path('subjects/odinala/four-day-week/nkwo/', TemplateView.as_view(template_name="subjects/odinala/four_day_week/nkwo/nkwo_overview.html"), name='nkwo_overview'),
     path('subjects/', include(('subjects.urls', 'subjects'), namespace='subjects')),
 
     # Admin & Authentication
@@ -54,12 +62,6 @@ urlpatterns = [
     path('subjects/history/isu-ancient-kingdom/', TemplateView.as_view(template_name='subjects/nwangele_ogu_nwaka.html'), name='isu_ancient'),
     path('subjects/history/abajah-history/', TemplateView.as_view(template_name='subjects/nwangele_ogu_nwaka.html'), name='abajah_history'),
 
-    # Four-Day Week Master Overview & Individual Day Routes
-    path('subjects/odinala/four-day-week/', FourDayWeekOverviewView.as_view(), name='four_day_week_overview'),
-    path('subjects/odinala/four-day-week/eke/', TemplateView.as_view(template_name="subjects/odinala/four_day_week/eke/eke_overview.html"), name='eke_overview'),
-    path('subjects/odinala/four-day-week/orie/', TemplateView.as_view(template_name="subjects/odinala/four_day_week/orie/orie_overview.html"), name='orie_overview'),
-    path('subjects/odinala/four-day-week/afo/', TemplateView.as_view(template_name="subjects/odinala/four_day_week/afo/afo_overview.html"), name='afo_overview'),
-    path('subjects/odinala/four-day-week/nkwo/', TemplateView.as_view(template_name="subjects/odinala/four_day_week/nkwo/nkwo_overview.html"), name='nkwo_overview'),
 
     # Other Core Apps & Sitemap
     path('community/', include('community.urls')),
