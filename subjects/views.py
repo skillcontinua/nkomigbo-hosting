@@ -7,6 +7,11 @@ from django.shortcuts import render, get_object_or_404, redirect
 from django.views.decorators.http import require_POST
 from .models import Subject, Page, MonographOrder
 
+from django.views.generic import TemplateView
+
+class FourDayWeekOverviewView(TemplateView):
+    template_name = "subjects/odinala/four_day_week/four_day_week_overview.html"
+
 
 THEMATIC_DOMAINS = [
     {
