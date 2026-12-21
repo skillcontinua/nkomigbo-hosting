@@ -320,15 +320,39 @@ def convert_view(request, day, month, year):
     return render(request, 'amuzhi_calendar/convert.html', {'date': d, 'market': market, 'meaning': meaning, 'moon': moon})
 def market_calculator_view(request):
     result = None
-    if request.method == 'POST':
+    selected_date = ''
+    target = None
+
+    date_str = (request.GET.get('date') or '').strip()
+    if date_str:
+        selected_date = date_str
         try:
-            d = int(request.POST.get('day')); m = int(request.POST.get('month')); y = int(request.POST.get('year'))
+            target = date.fromisoformat(date_str)
+            market, meaning = get_market_day(target)
+            result = {'date': target, 'market': market, 'meaning': meaning}
+        except ValueError as e:
+            result = {'error': f'Invalid date: {e}'}
+    elif request.method == 'POST':
+        try:
+            d = int(request.POST.get('day'))
+            m = int(request.POST.get('month'))
+            y = int(request.POST.get('year'))
             target = date(y, m, d)
+            selected_date = target.isoformat()
             market, meaning = get_market_day(target)
             result = {'date': target, 'market': market, 'meaning': meaning}
         except Exception as e:
             result = {'error': str(e)}
-    return render(request, 'amuzhi_calendar/calculator.html', {'result': result})
+
+    return render(
+        request,
+        'amuzhi_calendar/calculator.html',
+        {
+            'result': result,
+            'selected_date': selected_date,
+            'target_date': target,
+        },
+    )
 def quiz_view(request): return render(request, 'amuzhi_calendar/quiz.html', {'months': IGBO_MONTHS_AUTH})
 def festival_view(request): return render(request, 'amuzhi_calendar/festival.html', {'months': IGBO_MONTHS_AUTH})
 

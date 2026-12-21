@@ -1,12 +1,35 @@
-{% extends "base.html" %}{% block content %}
+<!-- C:\hosting\nkomigbo_hosting\amuzhi_calendar\templates\amuzhi_calendar\calculator.html -->
+{% extends "base.html" %}
+
+{% block content %}
 <h1>Market Day Calculator</h1>
 <div style="background:#0a4a3a;color:#fff;padding:20px;border-radius:12px">
-<form method="get">
-<label>Date: <input type="date" name="date" value="{{ target_date|date:'Y-m-d' }}"></label>
-<button type="submit" style="background:#ffd700;padding:8px 16px;border:none;border-radius:8px">Calculate</button>
-</form>
-<h2>{{ target_date|date:"l, M j, Y" }} -> <b style="background:#ffd700;color:#000;padding:6px 14px;border-radius:20px">{{ market }}</b></h2>
-<p>{{ meaning }}</p>
+  <form method="get" style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">
+    <label>
+      Date:
+      <input
+        type="date"
+        name="date"
+        value="{% if target_date %}{{ target_date|date:'Y-m-d' }}{% else %}{{ selected_date }}{% endif %}"
+      >
+    </label>
+    <button
+      type="submit"
+      style="background:#ffd700;color:#000;font-weight:700;padding:8px 16px;border:none;border-radius:8px;cursor:pointer"
+    >
+      Calculate
+    </button>
+  </form>
+
+  {% if result and result.error %}
+    <p style="margin-top:14px;color:#fde68a">{{ result.error }}</p>
+  {% elif market %}
+    <h2 style="margin-top:16px;background:#07362a;color:#fff;border-left-color:#ffd700">
+      {{ target_date|date:"l, M j, Y" }} ->
+      <b style="background:#ffd700;color:#000;padding:6px 14px;border-radius:20px">{{ market }}</b>
+    </h2>
+    <p style="margin-bottom:0">{{ meaning }}</p>
+  {% endif %}
 </div>
 <p><a href="/amuzhi/">Back</a></p>
 {% endblock %}
