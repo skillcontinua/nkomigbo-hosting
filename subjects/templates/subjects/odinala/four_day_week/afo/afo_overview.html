@@ -1,3 +1,4 @@
+<!-- C:\hosting\nkomigbo_hosting\subjects\templates\subjects\odinala\four_day_week\afo\afo_overview.html -->
 {% extends "base.html" %}
 {% load static %}
 
@@ -22,13 +23,27 @@
         <p class="lead text-muted mb-0">Landing hub for Àfọ̀: deities, mid-cycle symbols, descriptions, and sub-pages.</p>
       </div>
       <div class="col-md-4 text-md-end">
-        <div class="d-inline-block border rounded-3 px-4 py-3 text-center">
-          <div class="fs-2 fw-bold">ÀFỌ̀</div>
-          <div class="small text-muted">Symbol / Signifier</div>
+        <div class="d-inline-flex flex-column align-items-center border rounded-3 px-4 py-3 bg-light-subtle">
+          <img
+            src="{% static 'odinala/four_day_week/afo/emblem.svg' %}"
+            alt="Àfọ̀ — Ala emblem"
+            width="96"
+            height="96"
+            class="img-fluid rounded-3 mb-1"
+          />
+          <span class="small text-muted">Earth · North · Ala</span>
         </div>
       </div>
     </div>
   </section>
+
+  <nav class="nav nav-pills flex-wrap gap-2 mb-4" aria-label="Four-Day Week Navigation">
+    <a class="nav-link" href="/subjects/odinala/four-day-week/">Master Overview</a>
+    <a class="nav-link" href="/subjects/odinala/four-day-week/eke/">1. Èkè (Fire)</a>
+    <a class="nav-link" href="/subjects/odinala/four-day-week/orie/">2. Órìè (Water)</a>
+    <a class="nav-link active" aria-current="page" href="/subjects/odinala/four-day-week/afo/">3. Àfọ̀ (Earth)</a>
+    <a class="nav-link" href="/subjects/odinala/four-day-week/nkwo/">4. Ǹkwọ̀ (Air)</a>
+  </nav>
 
   <section class="row g-3 mb-4">
     <div class="col-md-4">
@@ -69,47 +84,49 @@
     <div class="card-body">
       <h2 class="h5 mb-3">Àfọ̀ Pages &amp; Monographs Hub</h2>
       <div class="row g-3">
-      <div class="col-md-6">
-        <div class="border rounded p-3 h-100 bg-light-subtle">
-          <div class="d-flex justify-content-between align-items-center mb-1">
-            <strong class="small">Ritual & Shrine Notes</strong>
-            <span class="badge text-bg-secondary">Planned</span>
+        <div class="col-md-6">
+          <div class="border rounded p-3 h-100 bg-light-subtle">
+            <div class="d-flex justify-content-between align-items-center mb-1">
+              <strong class="small">Ritual &amp; Shrine Notes</strong>
+              <span class="badge text-bg-secondary">Planned</span>
+            </div>
+            <p class="small text-muted mb-0">Observances and oral traditions for Àfọ̀.</p>
           </div>
-          <p class="small text-muted mb-0">Observances and oral traditions for Àfọ̀.</p>
         </div>
-      </div>
-      <div class="col-md-6">
-        <div class="border rounded p-3 h-100 bg-light-subtle">
-          <div class="d-flex justify-content-between align-items-center mb-1">
-            <strong class="small">Market & Trade Geography</strong>
-            <span class="badge text-bg-secondary">Planned</span>
+        <div class="col-md-6">
+          <div class="border rounded p-3 h-100 bg-light-subtle">
+            <div class="d-flex justify-content-between align-items-center mb-1">
+              <strong class="small">Market &amp; Trade Geography</strong>
+              <span class="badge text-bg-secondary">Planned</span>
+            </div>
+            <p class="small text-muted mb-0">Ahịa Àfọ̀ trade corridors.</p>
           </div>
-          <p class="small text-muted mb-0">Ahịa Àfọ̀ trade corridors.</p>
         </div>
-      </div>
-      <div class="col-md-6">
-        <div class="border rounded p-3 h-100 bg-light-subtle">
-          <div class="d-flex justify-content-between align-items-center mb-1">
-            <strong class="small">Visual Gallery & Symbols</strong>
-            <span class="badge text-bg-secondary">Planned</span>
+        <div class="col-md-6">
+          <div class="border rounded p-3 h-100 bg-light-subtle">
+            <div class="d-flex justify-content-between align-items-center mb-1">
+              <strong class="small">Visual Gallery &amp; Symbols</strong>
+              <span class="badge text-bg-secondary">Planned</span>
+            </div>
+            <p class="small text-muted mb-0">Illustrations and diacritic notes.</p>
           </div>
-          <p class="small text-muted mb-0">Illustrations and diacritic notes.</p>
         </div>
-      </div>
-      <div class="col-md-6">
-        <div class="border rounded p-3 h-100 bg-light-subtle">
-          <div class="d-flex justify-content-between align-items-center mb-1">
-            <strong class="small">Primary Sources</strong>
-            <span class="badge text-bg-secondary">Planned</span>
+        <div class="col-md-6">
+          <div class="border rounded p-3 h-100 bg-light-subtle">
+            <div class="d-flex justify-content-between align-items-center mb-1">
+              <strong class="small">Primary Sources</strong>
+              <span class="badge text-bg-secondary">Planned</span>
+            </div>
+            <p class="small text-muted mb-0">Archival excerpts and bibliography.</p>
           </div>
-          <p class="small text-muted mb-0">Archival excerpts and bibliography.</p>
         </div>
-      </div>
       </div>
     </div>
   </section>
 
-  <div class="d-flex flex-wrap justify-content-between gap-2">
+  {% include "partials/observation_form.html" %}
+
+  <div class="d-flex flex-wrap justify-content-between gap-2 mt-4">
     <a class="btn btn-sm btn-outline-secondary" href="/subjects/odinala/four-day-week/orie/">← Órìè</a>
     <a class="btn btn-sm btn-outline-secondary" href="/subjects/odinala/four-day-week/">All 4 Days</a>
     <a class="btn btn-sm btn-outline-secondary" href="/subjects/odinala/four-day-week/nkwo/">Ǹkwọ̀ →</a>
