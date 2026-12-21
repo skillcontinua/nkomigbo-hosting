@@ -3,6 +3,7 @@
 MOON_PHASES_OVERVIEW = {
 "title": "Moon Phases & Ọnwa",
 "observation_standard": "naked-eye",
+"hero_image_static": "odinala/moon-phases/cycle-overview.svg",
 "synodic_length": "29 days, 12 hours, 44 minutes (~29.53 days) reference average",
 "counting_note": (
     "Primary standard: human-eye observation from the compound. Both the Dark Moon "
@@ -24,6 +25,7 @@ MOON_PHASES_OVERVIEW = {
 }
 
 MOON_PHASES = {
+"image_static": "odinala/moon-phases/new-moon.svg",
 "new-moon": {
     "phase_label": "Dark Moon (New Moon Threshold)",
     "lit_portion": "0% (invisible)",
