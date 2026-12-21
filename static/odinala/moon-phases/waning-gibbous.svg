@@ -1,1 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><rect width="120" height="120" rx="12" fill="#0f172a"/><circle cx="60" cy="60" r="34" fill="#1e293b"/><path d="M 60 26 A 34 34 0 1 0 60 94 A 18 34 0 0 1 60 26 Z" fill="#f8fafc"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Waning gibbous moon">
+  <rect width="120" height="120" rx="12" fill="#0f172a"/>
+  <circle cx="60" cy="60" r="34" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+  <path d="M 60 26 A 34 34 0 0 1 60 94 A 16 34 0 0 0 60 26 Z" fill="#1e293b"/>
+</svg>
