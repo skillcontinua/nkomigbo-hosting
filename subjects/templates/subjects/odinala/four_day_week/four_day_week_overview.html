@@ -1,3 +1,4 @@
+<!-- C:\hosting\nkomigbo_hosting\subjects\templates\subjects\odinala\four_day_week\four_day_week_overview.html -->
 {% extends "base.html" %}
 {% load static %}
 
@@ -59,6 +60,19 @@
           <a class="btn btn-sm btn-outline-primary" href="/subjects/odinala/four-day-week/nkwo/">Open Ǹkwọ̀ Hub</a>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section class="border rounded-3 p-3 bg-light-subtle d-flex flex-wrap justify-content-between align-items-center gap-2">
+    <div>
+      <div class="small fw-semibold">Related Lunar &amp; Calendar Reference</div>
+      <div class="small text-muted">Explore naked-eye moon phases, 3-night windows, and Ọnwa notes.</div>
+    </div>
+    <div class="d-flex flex-wrap gap-2">
+      <a class="btn btn-sm btn-outline-primary" href="{% url 'subjects:moon_phases_overview' %}">
+        Moon Phases &amp; Ọnwa
+      </a>
+      <a class="btn btn-sm btn-outline-secondary" href="/subjects/spirituality/">Ọdịnala / Spirituality</a>
     </div>
   </section>
 </main>

@@ -1,0 +1,117 @@
+<!-- C:\hosting\nkomigbo_hosting\subjects\templates\subjects\odinala\four_day_week\monograph_detail.html -->
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}{{ section.title }} — {{ day_data.day_label }} | Ǹkọ̀ mị̀ Ìgbò{% endblock %}
+
+{% block content %}
+<main class="container py-5" style="max-width: 980px;">
+  <nav aria-label="Breadcrumb" class="mb-3 small text-muted">
+    <a href="/">Home</a> /
+    <a href="/subjects/">Subjects</a> /
+    <a href="/subjects/odinala/four-day-week/">Four-Day Week</a> /
+    <a href="{{ day_data.overview_url }}">{{ day_data.day_label }}</a> /
+    <span>{{ section.title }}</span>
+  </nav>
+
+  <section class="border rounded-3 p-4 mb-4">
+    <div class="row align-items-center g-3">
+      <div class="col-md-8">
+        <p class="text-uppercase small fw-semibold mb-1" style="letter-spacing: 0.08em;">
+          {{ day_data.day_label }} · {{ day_data.element }}
+        </p>
+        <h1 class="display-6 fw-bold mb-2">{{ section.title }}</h1>
+        <span class="badge {% if section.status == 'Draft' %}text-bg-warning text-dark{% else %}text-bg-info text-dark{% endif %} mb-2">
+          {{ section.status }}
+        </span>
+        <p class="lead text-muted mb-0">{{ section.summary }}</p>
+      </div>
+      <div class="col-md-4 text-md-end">
+        <div class="d-inline-flex flex-column align-items-center border rounded-3 px-4 py-3 bg-light-subtle">
+          <img
+            src="{% static 'odinala/four_day_week/'|add:day|add:'/emblem.svg' %}"
+            alt="{{ day_data.day_label }} emblem"
+            width="96"
+            height="96"
+            class="img-fluid rounded-3 mb-1"
+          />
+          <span class="small text-muted">{{ day_data.element }}</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <nav class="nav nav-pills flex-wrap gap-2 mb-4" aria-label="Day Monograph Topics">
+    {% for slug, title, status in topic_nav %}
+      <a
+        class="nav-link {% if slug == topic %}active{% endif %}"
+        href="{% url 'subjects:four_day_monograph_detail' day=day topic=slug %}"
+      >
+        <span>{{ title }}</span>
+        <span class="badge rounded-pill ms-1 {% if slug == topic %}text-bg-light text-dark{% else %}text-bg-secondary{% endif %}">
+          {{ status }}
+        </span>
+      </a>
+    {% endfor %}
+  </nav>
+
+  {% if section.highlights or section.notes or section.caveats %}
+    <section class="card mb-4">
+      <div class="card-body">
+        <h2 class="h5 mb-3">Working Monograph Notes</h2>
+
+        {% if section.highlights %}
+          <h3 class="h6 text-uppercase text-muted small mb-2">Key Points</h3>
+          <ul class="mb-3">
+            {% for item in section.highlights %}
+              <li>{{ item }}</li>
+            {% endfor %}
+          </ul>
+        {% endif %}
+
+        {% if section.notes %}
+          {% for paragraph in section.notes %}
+            <p class="{% if forloop.last and not section.caveats %}mb-0{% endif %}">{{ paragraph }}</p>
+          {% endfor %}
+        {% endif %}
+
+        {% if section.caveats %}
+          <div class="alert alert-secondary mt-3 mb-0" role="note">
+            <strong>Regional &amp; Source Caveat:</strong> {{ section.caveats }}
+          </div>
+        {% endif %}
+      </div>
+    </section>
+  {% endif %}
+
+  {% if day_data.audio_static and topic == "sources" %}
+    <section class="card mb-4">
+      <div class="card-body">
+        <h2 class="h5 mb-2">Archival Audio Reference</h2>
+        <p class="small text-muted mb-2">
+          Static asset: <code>{{ day_data.audio_static }}</code>
+        </p>
+        <audio controls preload="none" class="w-100">
+          <source src="{% static day_data.audio_static %}" type="audio/mpeg">
+        </audio>
+      </div>
+    </section>
+  {% elif topic == "sources" %}
+    <section class="card mb-4">
+      <div class="card-body">
+        <h2 class="h5 mb-2">Archival Audio Reference</h2>
+        <p class="text-muted mb-0">
+          No verified audio file is attached to {{ day_data.day_label }} yet (<code>orie_main.txt</code> was not found in the workspace).
+        </p>
+      </div>
+    </section>
+  {% endif %}
+
+  {% include "partials/observation_form.html" %}
+
+  <div class="d-flex flex-wrap justify-content-between gap-2 mt-4">
+    <a class="btn btn-sm btn-outline-secondary" href="{{ day_data.overview_url }}">← Back to {{ day_data.day_label }}</a>
+    <a class="btn btn-sm btn-outline-secondary" href="/subjects/odinala/four-day-week/">All 4 Days</a>
+  </div>
+</main>
+{% endblock %}

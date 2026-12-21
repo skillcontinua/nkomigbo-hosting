@@ -2,15 +2,19 @@
 import json
 import urllib.request
 from django.conf import settings
-from django.http import JsonResponse
+from django.http import Http404, JsonResponse
 from django.shortcuts import render, get_object_or_404, redirect
 from django.views.decorators.http import require_POST
+from .four_day_week_monographs import FOUR_DAY_MONOGRAPHS
 from .models import Subject, Page, MonographOrder
+from .four_day_week_monographs import FOUR_DAY_MONOGRAPHS
+from .moon_phases_odinala import MOON_PHASES, MOON_PHASES_OVERVIEW
 
 from django.views.generic import TemplateView
 
 class FourDayWeekOverviewView(TemplateView):
     template_name = "subjects/odinala/four_day_week/four_day_week_overview.html"
+    
 
 
 THEMATIC_DOMAINS = [
@@ -263,3 +267,50 @@ def monograph_reader_view(request, order_id):
         'order': order,
         'sections': sections,
     })
+
+
+def four_day_monograph_detail(request, day, topic):
+    day_data = FOUR_DAY_MONOGRAPHS.get(day)
+    if not day_data:
+        raise Http404("Unknown four-day week day.")
+
+    section = day_data["sections"].get(topic)
+    if not section:
+        raise Http404("Unknown monograph topic.")
+
+    context = {
+        "day": day,
+        "topic": topic,
+        "day_data": day_data,
+        "section": section,
+        "topic_nav": [
+            (slug, meta["title"], meta["status"])
+            for slug, meta in day_data["sections"].items()
+        ],
+    }
+    return render(
+        request,
+        "subjects/odinala/four_day_week/monograph_detail.html",
+        context,
+    )
+    
+def moon_phases_overview(request):
+    selected_slug = (request.GET.get("phase") or "").strip().lower()
+    selected_phase = MOON_PHASES.get(selected_slug) if selected_slug else None
+
+    phases_list = [
+        {"slug": slug, **meta}
+        for slug, meta in MOON_PHASES.items()
+    ]
+
+    context = {
+        "overview": MOON_PHASES_OVERVIEW,
+        "phases": phases_list,
+        "selected_slug": selected_slug if selected_phase else "",
+        "selected_phase": selected_phase,
+    }
+    return render(
+        request,
+        "subjects/odinala/moon_phases.html",
+        context,
+    )
