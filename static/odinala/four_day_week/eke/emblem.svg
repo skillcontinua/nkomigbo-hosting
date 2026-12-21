@@ -1,6 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="EKE emblem">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="eke-title eke-desc">
+  <title id="eke-title">Èkè Emblem</title>
+  <desc id="eke-desc">First day of the Igbo four-day week, associated with Ọkụ (fire), threshold, and dawn.</desc>
   <rect width="160" height="160" rx="20" fill="#fef2f2" stroke="#b91c1c" stroke-width="4"/>
-  <circle cx="80" cy="64" r="32" fill="none" stroke="#b91c1c" stroke-width="4"/>
-  <text x="80" y="72" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#b91c1c">EKE</text>
-  <text x="80" y="128" text-anchor="middle" font-family="sans-serif" font-size="14" letter-spacing="2" fill="#1f2937">OKU</text>
+  <rect x="34" y="28" width="92" height="76" rx="14" fill="#fff5f5" stroke="#b91c1c" stroke-width="2.5"/>
+  <path d="M80 42 C92 56 97 67 92 79 C90 85 85 89 80 89 C73 89 68 83 69 75 C70 69 75 65 77 60 C72 64 67 66 65 72 C61 61 68 50 80 42 Z" fill="#dc2626"/>
+  <line x1="48" y1="98" x2="112" y2="98" stroke="#991b1b" stroke-width="3" stroke-linecap="round"/>
+  <text x="80" y="126" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#991b1b">ÈKÈ</text>
+  <text x="80" y="145" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="600" letter-spacing="2" fill="#1f2937">ỌKỤ · EAST</text>
 </svg>
