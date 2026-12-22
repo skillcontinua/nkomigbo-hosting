@@ -107,6 +107,27 @@
     </section>
   {% endif %}
 
+  {% if topic == "sources" and section.source_extracts %}
+    <section class="card mb-4 monograph-extracts">
+      <div class="card-body">
+        <h2 class="h5 mb-3">Verified Archive Extracts</h2>
+        <ul class="list-group list-group-flush">
+          {% for item in section.source_extracts %}
+            <li class="list-group-item px-0">
+              <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2">
+                <code class="fw-semibold">{{ item.file }}</code>
+                <span class="badge text-bg-light border text-dark">{{ item.chars }} chars</span>
+              </div>
+              {% if item.excerpt %}
+                <p class="small text-muted mt-1 mb-0">{{ item.excerpt }}</p>
+              {% endif %}
+            </li>
+          {% endfor %}
+        </ul>
+      </div>
+    </section>
+  {% endif %}
+
   {% include "partials/observation_form.html" %}
 
   <div class="d-flex flex-wrap justify-content-between gap-2 mt-4">
