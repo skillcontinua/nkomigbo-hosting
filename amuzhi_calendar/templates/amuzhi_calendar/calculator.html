@@ -31,5 +31,15 @@
     <p style="margin-bottom:0">{{ meaning }}</p>
   {% endif %}
 </div>
-<p><a href="/amuzhi/">Back</a></p>
+
+<div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:14px;font-size:0.92rem;color:#475569">
+  <a href="/amuzhi/">Back</a>
+  <span>|</span>
+  <span>
+    Explore <a href="{% url 'subjects:moon_phases_overview' %}">Moon Phases &amp; Ọnwa</a>,
+    <a href="{% url 'subjects:moon_phases_significance' %}">significance</a>, and
+    <a href="{% url 'subjects:moon_phases_vocations' %}">vocational guides</a>
+    (naked-eye compound sighting vs. Gregorian reference overlay).
+  </span>
+</div>
 {% endblock %}
