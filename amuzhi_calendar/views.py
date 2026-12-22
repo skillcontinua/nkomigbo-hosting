@@ -351,6 +351,8 @@ def market_calculator_view(request):
             'result': result,
             'selected_date': selected_date,
             'target_date': target,
+            'market': result.get('market') if result else None,
+            'meaning': result.get('meaning') if result else None,
         },
     )
 def quiz_view(request): return render(request, 'amuzhi_calendar/quiz.html', {'months': IGBO_MONTHS_AUTH})
