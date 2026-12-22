@@ -1,6 +1,3 @@
-# C:\hosting\nkomigbo_hosting\subjects\test_sitemap_and_monograph_tests.py
-$utf8 = [System.Text.UTF8Encoding]::new($false)
-$testCode = @'
 import xml.etree.ElementTree as ET
 from django.test import Client, TestCase
 from django.urls import reverse
@@ -66,11 +63,3 @@ class NkomigboSeoAndMonographTests(TestCase):
                 )
                 resp = self.client.get(url)
                 self.assertEqual(resp.status_code, 200, msg=f"Failed {url}")
-'@
-[System.IO.File]::WriteAllText(
-    "C:\hosting\nkomigbo_hosting\subjects\test_sitemap_and_monograph_tests.py",
-    $testCode,
-    $utf8
-)
-python manage.py check
-python manage.py test subjects.test_sitemap_and_monograph_tests
