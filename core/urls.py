@@ -31,7 +31,6 @@ urlpatterns = [
     # =========================================================================
 
     # Four-Day Week Master Overview & Individual Day Routes
-    # Four-Day Week Master Overview & Individual Day Routes
     path('subjects/odinala/four-day-week/', FourDayWeekOverviewView.as_view(), name='four_day_week_overview'),
     path('subjects/odinala/four-day-week/eke/', TemplateView.as_view(template_name="subjects/odinala/four_day_week/eke/eke_overview.html"), name='eke_overview'),
     path('subjects/odinala/four-day-week/orie/', TemplateView.as_view(template_name="subjects/odinala/four_day_week/orie/orie_overview.html"), name='orie_overview'),
@@ -62,7 +61,6 @@ urlpatterns = [
     path('subjects/history/isu-ancient-kingdom/', TemplateView.as_view(template_name='subjects/nwangele_ogu_nwaka.html'), name='isu_ancient'),
     path('subjects/history/abajah-history/', TemplateView.as_view(template_name='subjects/nwangele_ogu_nwaka.html'), name='abajah_history'),
 
-
     # Other Core Apps & Sitemap
     path('community/', include('community.urls')),
     path('sitemap.xml', views_sitemap.custom_sitemap, name='sitemap_xml'),
@@ -73,6 +71,11 @@ urlpatterns = [
     path('lang1/', include('lang1.urls')),
 
     # Legacy & Shortcut Redirects
+    path(
+        'moon_phases/',
+        RedirectView.as_view(pattern_name='subjects:moon_phases_overview', permanent=True),
+        name='moon_phases_redirect',
+    ),
     path('ndebe/', RedirectView.as_view(url='/subjects/language1/', permanent=False)),
     path('odinala/', RedirectView.as_view(url='/subjects/spirituality/', permanent=False)),
     path('lang2/<path:path>/', RedirectView.as_view(url='/subjects/language2/%(path)s/', permanent=False)),
