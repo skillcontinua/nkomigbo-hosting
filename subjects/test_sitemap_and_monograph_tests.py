@@ -57,8 +57,13 @@ class NkomigboSeoAndMonographTests(TestCase):
         voc_html = self.client.get(reverse("subjects:moon_phases_vocations")).content.decode(
             "utf-8", errors="replace"
         )
+
+        moon_alias = self.client.get("/moon_phases/")
+        self.assertEqual(moon_alias.status_code, 301)
+        self.assertEqual(moon_alias["Location"], reverse("subjects:moon_phases_overview"))
+
         self.assertNotIn("{'new-moon':", voc_html)
-                
+
     def test_all_four_day_monograph_routes(self):
         for day, data in FOUR_DAY_MONOGRAPHS.items():
             for topic, section in data.get("sections", {}).items():

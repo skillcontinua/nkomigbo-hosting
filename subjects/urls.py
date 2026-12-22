@@ -1,5 +1,6 @@
 # C:\hosting\nkomigbo_hosting\subjects\urls.py
 from django.urls import path
+from django.views.generic import RedirectView
 from . import views
 
 app_name = 'subjects'
@@ -18,20 +19,6 @@ urlpatterns = [
         views.moon_phases_overview,
         name='moon_phases_overview',
     ),
-    path('', views.subject_list, name='list'),  # /subjects/ - 21 subjects, 121 pages
-    path('<slug:subject_slug>/', 
-        views.subject_detail, 
-        name='detail'
-    ),  # /subjects/history/
-    path('<slug:subject_slug>/<slug:page_slug>/', 
-        views.page_detail, 
-        name='page'
-    ),  # /subjects/history/history-intro/
-    path(
-        'odinala/moon-phases/',
-        views.moon_phases_overview,
-        name='moon_phases_overview',
-    ),
     path(
         'odinala/moon-phases/significance/',
         views.moon_phases_significance,
@@ -42,4 +29,20 @@ urlpatterns = [
         views.moon_phases_vocations,
         name='moon_phases_vocations',
     ),
+    path(
+        'moon_phases/',
+        RedirectView.as_view(pattern_name='subjects:moon_phases_overview', permanent=True),
+        name='moon_phases_redirect',
+    ),
+    path('', views.subject_list, name='list'),  # /subjects/ - 21 subjects, 121 pages
+    path(
+        '<slug:subject_slug>/',
+        views.subject_detail,
+        name='detail',
+    ),  # /subjects/history/
+    path(
+        '<slug:subject_slug>/<slug:page_slug>/',
+        views.page_detail,
+        name='page',
+    ),  # /subjects/history/history-intro/
 ]
