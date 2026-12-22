@@ -1,5 +1,17 @@
+# C:\hosting\nkomigbo_hosting\core\views_sitemap.py
+from xml.sax.saxutils import escape
 from django.http import HttpResponse
-from subjects.models import Subject, Page
+from subjects.four_day_week_monographs import FOUR_DAY_MONOGRAPHS
+from subjects.models import Page, Subject
+
+
+def _url_entry(loc: str, changefreq: str, priority: str) -> str:
+    safe_loc = escape(loc.strip())
+    return (
+        f"  <url><loc>{safe_loc}</loc>"
+        f"<changefreq>{changefreq}</changefreq>"
+        f"<priority>{priority}</priority></url>"
+    )
 
 
 def custom_sitemap(request):
@@ -21,23 +33,54 @@ def custom_sitemap(request):
         ("/community/", "0.7", "daily"),
     ]
 
-    urls = [
-        f"  <url><loc>{base}{path}</loc><changefreq>{freq}</changefreq><priority>{prio}</priority></url>"
-        for path, prio, freq in static_paths
-    ]
+    urls = []
+    seen = set()
 
-    for slug in Subject.objects.filter(is_public=True).order_by("order").values_list("slug", flat=True):
-        urls.append(
-            f"  <url><loc>{base}/subjects/{slug}/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>"
-        )
+    def add_loc(path: str, freq: str, prio: str) -> None:
+        cleaned = (path or "").strip()
+        if not cleaned:
+            return
+        if not cleaned.startswith("/"):
+            cleaned = "/" + cleaned
+        loc = f"{base}{cleaned}"
+        if loc in seen:
+            return
+        seen.add(loc)
+        urls.append(_url_entry(loc, freq, prio))
+
+    for path, prio, freq in static_paths:
+        add_loc(path, freq, prio)
+
+    for day, day_data in FOUR_DAY_MONOGRAPHS.items():
+        day_slug = (day or "").strip()
+        if not day_slug:
+            continue
+        for topic in (day_data.get("sections") or {}).keys():
+            topic_slug = (topic or "").strip()
+            if topic_slug:
+                add_loc(
+                    f"/subjects/odinala/four-day-week/{day_slug}/{topic_slug}/",
+                    "monthly",
+                    "0.6",
+                )
+
+    for slug in (
+        Subject.objects.filter(is_public=True)
+        .exclude(slug__isnull=True)
+        .exclude(slug="")
+        .order_by("order")
+        .values_list("slug", flat=True)
+    ):
+        add_loc(f"/subjects/{slug}/", "weekly", "0.8")
 
     for subj_slug, page_slug in (
         Page.objects.filter(is_published=True, subject__is_public=True)
+        .exclude(slug__isnull=True)
+        .exclude(slug="")
         .values_list("subject__slug", "slug")
     ):
-        urls.append(
-            f"  <url><loc>{base}/subjects/{subj_slug}/{page_slug}/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>"
-        )
+        if subj_slug and page_slug:
+            add_loc(f"/subjects/{subj_slug}/{page_slug}/", "monthly", "0.7")
 
     xml = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -45,7 +88,7 @@ def custom_sitemap(request):
         + "\n".join(urls)
         + "\n</urlset>"
     )
-    return HttpResponse(xml, content_type="application/xml")
+    return HttpResponse(xml, content_type="application/xml; charset=utf-8")
 
 
 def robots_txt(request):
@@ -57,4 +100,4 @@ def robots_txt(request):
         "Disallow: /payments/\n"
         f"Sitemap: {base}/sitemap.xml\n"
     )
-    return HttpResponse(content, content_type="text/plain")
+    return HttpResponse(content, content_type="text/plain; charset=utf-8")
