@@ -106,3 +106,87 @@ FOUR_DAY_MONOGRAPHS = {
         },
     },
 }
+
+FOUR_DAY_SOURCE_MANIFEST = {
+    "eke": {
+        "label": "\u00c8k\u00e8",
+        "role": "opening/foundational market day in the four-day Igbo cycle",
+        "scope": "Nsukka, Onitsha/Nri-Awka, and Owerri/Orlu comparisons pending elder attestation",
+        "files": [
+            "EKE ORIE AFO NKWO.docx",
+            "four_forces_combined.txt",
+            "eke/EKE & CHI.docx",
+            "eke/EKE & CREATION.docx",
+            "eke/EKE & RITUALS.docx",
+            "eke/EKE SIGNIFICANCES.docx",
+            "eke/EKE_FIRE IN IGBO SPIRITUALITY.docx",
+            "eke/eke_igbo_spirituality.txt",
+            "eke/THE SACRED FIRE.docx",
+        ],
+    },
+    "orie": {
+        "label": "\u00d3r\u00ec\u00e8",
+        "role": "second market day in the four-day Igbo cycle",
+        "scope": "town-specific market charters and oral histories pending archive verification",
+        "files": [
+            "EKE ORIE AFO NKWO.docx",
+            "four_forces_combined.txt",
+            "orie/ORIE RITUALS.docx",
+            "orie/orie_main.txt",
+            "orie/orie_water_second_in_igbo_marketday.odt",
+            "orie/ORIE, WATER IN IGBO SPIRITUALITY.docx",
+            "orie/SPIRITUAL SIGNIFICANCE OF ORIE.docx",
+        ],
+    },
+    "afo": {
+        "label": "\u00c0f\u1ecd\u0300",
+        "role": "third market day in the four-day Igbo cycle",
+        "scope": "regional trade corridors and festival-day overlaps pending source IDs",
+        "files": [
+            "EKE ORIE AFO NKWO.docx",
+            "four_forces_combined.txt",
+            "afo/AFO RITUALS ONLY.docx",
+            "afo/AFO RITUALS.docx",
+            "afo/afo_earth_third_in_Igbo_marketday.odt",
+            "afo/IGBO SPIRITUALITY IN-DEPTH WITH AFO.docx",
+            "afo/SPIRITUAL SIGNIFICANCE OF AFO.docx",
+        ],
+    },
+    "nkwo": {
+        "label": "\u00cckw\u1ecd\u0300",
+        "role": "fourth market day in the four-day Igbo cycle",
+        "scope": "closing-cycle customs and compound calendars pending town-level cross-checks",
+        "files": [
+            "EKE ORIE AFO NKWO.docx",
+            "four_forces_combined.txt",
+            "nkwo/NKWO _AIR IN IGBO SPIRITUALITY.docx",
+            "nkwo/RITUALS FOR NKWO.docx",
+            "nkwo/SPIRITUAL SIGNIFICANCE OF NKWO.docx",
+        ],
+    },
+}
+
+_SECTION_SUMMARIES = {
+    "rituals": "{label} ritual and ceremonial notes ({role}) are queued for structured extraction; treat town-specific observances as draft until verified against primary field notes.",
+    "markets": "{label} market-cycle records ({role}) track trading cadence, goods flow, and Amuzhi cross-links; verify local market charters before publication.",
+    "gallery": "{label} emblem and visual references for {role}; attach provenance, archivist credit, and town captions before public release.",
+    "sources": "{label} archive index ({role}) maps to I:\\NKOMIGBO_FILES\\ODINALA\\four_day_week\\ files: {files_preview}.",
+}
+
+for _day, _meta in FOUR_DAY_SOURCE_MANIFEST.items():
+    _day_obj = FOUR_DAY_MONOGRAPHS.get(_day)
+    if not _day_obj:
+        continue
+    _files_preview = ", ".join(_meta["files"][:4])
+    _caveat = "Draft monograph entry (" + _meta["scope"] + ")."
+    for _topic, _sec in _day_obj.get("sections", {}).items():
+        _cur = (_sec.get("summary") or "").strip()
+        if not _cur or _cur.lower().startswith(("todo", "placeholder", "draft")):
+            _tpl = _SECTION_SUMMARIES.get(_topic)
+            if _tpl:
+                _sec["summary"] = _tpl.format(
+                    label=_meta["label"],
+                    role=_meta["role"],
+                    files_preview=_files_preview,
+                )
+        _sec.setdefault("caveats", _caveat)
