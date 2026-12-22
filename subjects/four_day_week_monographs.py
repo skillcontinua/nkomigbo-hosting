@@ -1,4 +1,7 @@
 # C:\hosting\nkomigbo_hosting\subjects\four_day_week_monographs.py
+import json
+from pathlib import Path
+
 FOUR_DAY_MONOGRAPHS = {
     "eke": {
         "day_label": "Èkè",
@@ -25,18 +28,6 @@ FOUR_DAY_MONOGRAPHS = {
                 "title": "Primary Sources & Audio",
                 "status": "Draft",
                 "summary": "Oral histories, proverbs, onwa_ife_eke.mp3 reference notes, and archival citations.",
-            "source_extracts": [
-                {'file': 'four_forces_combined.txt', 'chars': 47469, 'excerpt': 'THE 4 FORCES EKE, ORIE, AFO, NKWO COMBINATION PART ONE: The Four Elements Working Together The Cosmology That Holds Them In Igbo spirituality, the four elements are not isolated forces. They are one reality expressed in four modes—four face'},
-                {'file': 'EKE ORIE AFO NKWO.docx', 'chars': 15242, 'excerpt': 'EKE ORIE AFO NKWO Eke, ORIE, AFO, Nkwo represent the 4 elements of Nature. Fire, Water, Air respectively. Each play a vital role in the physical, chemical, spiritual, astral, cosmological and so many events on earth. Afo which is earth as a'},
-                {'file': 'eke/EKE & CHI.docx', 'chars': 6728, 'excerpt': 'EKE & CHI How does Chi work together with Eke # How Chi Works Together with Èkè Chi and Èkè work together as the two complementary forces that bring a person into existence and shape the person’s journey through life. In the fullest Igbo fo'},
-                {'file': 'eke/EKE & CREATION.docx', 'chars': 6852, 'excerpt': 'EKE & CREATION How is the Èkè principle connected to creation # How the Èkè Principle Is Connected to Creation The Èkè principle is connected to creation as the **active force that brings a created being into the world, gives form to destin'},
-                {'file': 'eke/EKE & RITUALS.docx', 'chars': 9838, 'excerpt': 'EKE & RITUALS Explore, expand and explain the rituals associated with Eke # Rituals Associated with Èkè Èkè rituals are rituals of **beginning, invocation, protection, spiritual activation, and divine alignment**. Because Èkè is associated '},
-                {'file': 'eke/EKE SHRINES, DEITIES, GODS, GODDESSES, ROLES, ETC.docx', 'chars': 8811, 'excerpt': 'EKE SHRINES, DEITIES, GODS, GODDESSES, ROLES, ETC Eke is a complex and multifaceted concept in Igbo (Odinani) cosmology, appearing simultaneously as a primordial creative force, a personal ancestral guardian spirit, a sacred animal, and a d'},
-                {'file': 'eke/EKE SIGNIFICANCES.docx', 'chars': 7506, 'excerpt': 'EKE SIGNIFICANCES Tell me more about the spiritual significance of Eke # The Spiritual Significance of Èkè Èkè is the first day of the Igbo four-day week and is widely regarded as the day of fire, light, creation, spiritual power, and begin'},
-                {'file': 'eke/EKE_FIRE IN IGBO SPIRITUALITY.docx', 'chars': 39004, 'excerpt': 'EKE_FIRE IN IGBO SPIRITUALITY Eke is the Fire principle in Igbo spirituality—the first market day, the spark of creation, the sun at dawn, the lightning in the sky, the hearth in the home, the forge in the village, and the inner flame in th'},
-                {'file': 'eke/eke_igbo_spirituality.txt', 'chars': 39125, 'excerpt': 'EKE_FIRE IN IGBO SPIRITUALITY Eke is the Fire principle in Igbo spirituality—the first market day, the spark of creation, the sun at dawn, the lightning in the sky, the hearth in the home, the forge in the village, and the inner flame in th'},
-                {'file': 'eke/THE SACRED FIRE.docx', 'chars': 6452, 'excerpt': 'THE SACRED FIRE What is the significance of the sacred fire # The Significance of the Sacred Fire In Igbo spirituality, the sacred fire represents **divine presence, life-force, purification, transformation, protection, and the continuity b'},
-            ],
             },
         },
     },
@@ -92,16 +83,6 @@ FOUR_DAY_MONOGRAPHS = {
                     "Attach external archival citations (e.g., I:\\NKOMIGBO_FILES exports) once normalized into repository docs.",
                 ],
                 "caveats": "Do not treat unverified deity attributions (Ogwugwu, Amadioha) as uniform across all Igbo sub-regions.",
-            "source_extracts": [
-                {'file': 'four_forces_combined.txt', 'chars': 47469, 'excerpt': 'THE 4 FORCES EKE, ORIE, AFO, NKWO COMBINATION PART ONE: The Four Elements Working Together The Cosmology That Holds Them In Igbo spirituality, the four elements are not isolated forces. They are one reality expressed in four modes—four face'},
-                {'file': 'EKE ORIE AFO NKWO.docx', 'chars': 15242, 'excerpt': 'EKE ORIE AFO NKWO Eke, ORIE, AFO, Nkwo represent the 4 elements of Nature. Fire, Water, Air respectively. Each play a vital role in the physical, chemical, spiritual, astral, cosmological and so many events on earth. Afo which is earth as a'},
-                {'file': 'orie/ORIE RITUALS.docx', 'chars': 8819, 'excerpt': 'ORIE RITUALS Explore, expand, explain the rituals associated with Orie # Rituals Associated with Órìè Órìè rituals are rituals of **cleansing, reconciliation, peace-making, reflection, fertility, and restoration of flow**. Because Órìè is a'},
-                {'file': 'orie/ORIE, SHRINES, DEITIES, GODS, GODDESSES, ROLES, DUTIES, SIGNIFICANCES, SYMBOL, LOCALITIES ETC.docx', 'chars': 5011, 'excerpt': 'ORIE, SHRINES, DEITIES, GODS, GODDESSES, ROLES, DUTIES, SIGNIFICANCES, SYMBOL, LOCALITIES ETC In Igbo cosmology, Orie (also spelled Oye) is one of the four primordial deities who govern the Igbo four-day week (Eke, Orie, Afọ, and Nkwọ). She'},
-                {'file': 'orie/ORIE, WATER IN IGBO SPIRITUALITY.docx', 'chars': 10369, 'excerpt': 'ORIE, WATER IN IGBO SPIRITUALITY If Afo/Ala is the body, the womb, the ground that holds, then Mmiri is the blood, the milk, the tears, the flow that makes the body alive. Earth gives form; Water gives movement. Earth is memory; Water is em'},
-                {'file': 'orie/orie_main.txt', 'chars': 10435, 'excerpt': 'ORIE, (WATER) IN IGBO SPIRITUALITY If Afo (Ala) is the body, the womb, the ground that holds, then Mmiri is the blood, the milk, the tears, the flow that makes the body alive. Earth gives form; Water gives movement. Earth is memory; Water i'},
-                {'file': 'orie/orie_water_second_in_igbo_marketday.odt', 'chars': 10372, 'excerpt': 'ORIE, (WATER) IN IGBO SPIRITUALITY If Afo (Ala) is the body, the womb, the ground that holds, then Mmiri is the blood, the milk, the tears, the flow that makes the body alive. Earth gives form; Water gives movement. Earth is memory; Water i'},
-                {'file': 'orie/SPIRITUAL SIGNIFICANCE OF ORIE.docx', 'chars': 6776, 'excerpt': 'SPIRITUAL SIGNIFICANCE OF ORIE Tell me more about the spiritual significance of Orie # The Spiritual Significance of Órìè Órìè is the second day of the Igbo four-day week and is spiritually associated with water, purity, fertility, beauty, '},
-            ],
             },
         },
     },
@@ -113,16 +94,6 @@ FOUR_DAY_MONOGRAPHS = {
             "rituals": {"title": "Ritual & Shrine Notes", "status": "Draft", "summary": "Observances and kola/libation context."},
             "markets": {"title": "Market & Trade Geography", "status": "In Progress", "summary": "Ahịa Àfọ̀ corridors."},
             "gallery": {"title": "Visual Gallery & Symbols", "status": "In Progress", "summary": "Earth/kola emblem and diacritic notes."},
-            "source_extracts": [
-                {'file': 'four_forces_combined.txt', 'chars': 47469, 'excerpt': 'THE 4 FORCES EKE, ORIE, AFO, NKWO COMBINATION PART ONE: The Four Elements Working Together The Cosmology That Holds Them In Igbo spirituality, the four elements are not isolated forces. They are one reality expressed in four modes—four face'},
-                {'file': 'EKE ORIE AFO NKWO.docx', 'chars': 15242, 'excerpt': 'EKE ORIE AFO NKWO Eke, ORIE, AFO, Nkwo represent the 4 elements of Nature. Fire, Water, Air respectively. Each play a vital role in the physical, chemical, spiritual, astral, cosmological and so many events on earth. Afo which is earth as a'},
-                {'file': 'afo/AFO RITUALS ONLY.docx', 'chars': 11043, 'excerpt': 'AFO RITUALS ONLY Explore, expand and explain the rituals associated with AFO # Rituals Associated with Àfọ̀ Àfọ̀ rituals are rituals of **harvest, fertility, thanksgiving, ancestral communion, moral renewal, and sacred accountability**. Bec'},
-                {'file': 'afo/AFO RITUALS.docx', 'chars': 7469, 'excerpt': 'AFO RITUALS How do rituals on Afo differ from Eke and Orie # How Àfọ̀ Rituals Differ from Èkè and Órìè Àfọ̀ rituals center on the earth, fertility, harvest, ancestors, moral order, and the transformation of spiritual blessing into tangible '},
-                {'file': 'afo/AFO, SHRINES DEITIES GODS GODDESSES ROLES DUTIES SIGNIFICANCES SYMBOL LOCALITIES ETC.docx', 'chars': 9161, 'excerpt': 'AFO, SHRINES DEITIES GODS GODDESSES ROLES DUTIES SIGNIFICANCES SYMBOL LOCALITIES ETC The term AFO in African traditional religion is not a single entity but a polysemous concept that appears across several distinct cultural and linguistic c'},
-                {'file': 'afo/afo_earth_third_in_Igbo_marketday.odt', 'chars': 5062, 'excerpt': 'IGBO SPIRITUALITY IN-DEPTH WITH AFO Understood. I’ll treat Afo as the Earth principle. In Igbo thought, afọ means belly/womb/year, and ala means land/earth. Together they give us the deep meaning of Earth: not dead dirt, but the mother-body'},
-                {'file': 'afo/IGBO SPIRITUALITY IN-DEPTH WITH AFO.docx', 'chars': 5062, 'excerpt': 'IGBO SPIRITUALITY IN-DEPTH WITH AFO Understood. I’ll treat Afo as the Earth principle. In Igbo thought, afọ means belly/womb/year, and ala means land/earth. Together they give us the deep meaning of Earth: not dead dirt, but the mother-body'},
-                {'file': 'afo/SPIRITUAL SIGNIFICANCE OF AFO.docx', 'chars': 8481, 'excerpt': 'SPIRITUAL SIGNIFICANCE OF AFO Explore expand and explain more about the spiritual significance of Afo # The Spiritual Significance of Àfọ̀ Àfọ̀ is the third day of the Igbo four-day week and is spiritually associated with the earth, fertili'},
-            ],
             "sources": {"title": "Primary Sources", "status": "Draft", "summary": "Archival excerpts and bibliography."},
         },
     },
@@ -134,14 +105,6 @@ FOUR_DAY_MONOGRAPHS = {
             "rituals": {"title": "Ritual & Shrine Notes", "status": "Draft", "summary": "Closing-day customs and lineage records."},
             "markets": {"title": "Market & Trade Geography", "status": "In Progress", "summary": "Ahịa Ǹkwọ̀ cadence and regional notes."},
             "gallery": {"title": "Visual Gallery & Symbols", "status": "In Progress", "summary": "Wind/crossroads emblem and archival tags."},
-            "source_extracts": [
-                {'file': 'four_forces_combined.txt', 'chars': 47469, 'excerpt': 'THE 4 FORCES EKE, ORIE, AFO, NKWO COMBINATION PART ONE: The Four Elements Working Together The Cosmology That Holds Them In Igbo spirituality, the four elements are not isolated forces. They are one reality expressed in four modes—four face'},
-                {'file': 'EKE ORIE AFO NKWO.docx', 'chars': 15242, 'excerpt': 'EKE ORIE AFO NKWO Eke, ORIE, AFO, Nkwo represent the 4 elements of Nature. Fire, Water, Air respectively. Each play a vital role in the physical, chemical, spiritual, astral, cosmological and so many events on earth. Afo which is earth as a'},
-                {'file': 'nkwo/NKWO _AIR IN IGBO SPIRITUALITY.docx', 'chars': 14655, 'excerpt': 'NKWO _AIR IN IGBO SPIRITUALITY Nkwo is the Air principle in Igbo spirituality—the fourth market day, the breath of life, the realm of the ancestors, and the cosmic force of communication, intellect, and exchange. If Eke is the first spark o'},
-                {'file': 'nkwo/NKWO, SHRINES, DEITIES, GODS, GODDESSES, ROLES DUTIES SIGNIFICANCES SYMBOL LOCALITIES ETC.docx', 'chars': 5851, 'excerpt': 'NKWO, SHRINES, DEITIES, GODS, GODDESSES, ROLES DUTIES SIGNIFICANCES SYMBOL LOCALITIES ETC In Igbo cosmology, Nkwo is far more than just a day of the week; it is a fundamental spiritual force, a personified deity, and a pillar of the traditi'},
-                {'file': 'nkwo/RITUALS FOR NKWO.docx', 'chars': 9009, 'excerpt': 'RITUALS FOR NKWO Explore, expand and explain rituals associated with Nkwo # Rituals Associated with Ǹkwọ̀ Ǹkwọ̀ rituals are rituals of **communion, celebration, circulation, ancestral presence, public worship, and the completion of commun'},
-                {'file': 'nkwo/SPIRITUAL SIGNIFICANCE OF NKWO.docx', 'chars': 8173, 'excerpt': 'SPIRITUAL SIGNIFICANCE OF NKWO Explore, expand and explain about the spiritual SIGNIFICANCES of Nkwo # The Spiritual Significance of Ǹkwọ̀ Ǹkwọ̀ is the fourth and completing day of the Igbo four-day week. Spiritually, it is associated wit'},
-            ],
             "sources": {"title": "Primary Sources", "status": "Draft", "summary": "Citations, burial/ancestral cross-links, and notes."},
         },
     },
@@ -212,6 +175,14 @@ _SECTION_SUMMARIES = {
     "gallery": "{label} emblem and visual references for {role}; attach provenance, archivist credit, and town captions before public release.",
     "sources": "{label} archive index ({role}) maps to I:\\NKOMIGBO_FILES\\ODINALA\\four_day_week\\ files: {files_preview}.",
 }
+
+_EXTRACTS_PATH = Path(__file__).with_name("four_day_source_extracts.json")
+if _EXTRACTS_PATH.exists():
+    _extracts_by_day = json.loads(_EXTRACTS_PATH.read_text(encoding="utf-8"))
+    for _day, _entries in _extracts_by_day.items():
+        _day_obj = FOUR_DAY_MONOGRAPHS.get(_day)
+        if _day_obj and "sources" in _day_obj.get("sections", {}):
+            _day_obj["sections"]["sources"]["source_extracts"] = _entries
 
 for _day, _meta in FOUR_DAY_SOURCE_MANIFEST.items():
     _day_obj = FOUR_DAY_MONOGRAPHS.get(_day)
