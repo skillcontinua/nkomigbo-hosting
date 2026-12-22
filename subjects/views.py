@@ -5,16 +5,20 @@ from django.conf import settings
 from django.http import Http404, JsonResponse
 from django.shortcuts import render, get_object_or_404, redirect
 from django.views.decorators.http import require_POST
+from django.views.generic import TemplateView
 from .four_day_week_monographs import FOUR_DAY_MONOGRAPHS
 from .models import Subject, Page, MonographOrder
-from .four_day_week_monographs import FOUR_DAY_MONOGRAPHS
-from .moon_phases_odinala import MOON_PHASES, MOON_PHASES_OVERVIEW
+from .moon_phases_odinala import (
+    MOON_PHASE_LIST,
+    MOON_PHASES,
+    MOON_PHASES_OVERVIEW,
+    MOON_SIGNIFICANCE,
+    MOON_VOCATIONS,
+)
 
-from django.views.generic import TemplateView
 
 class FourDayWeekOverviewView(TemplateView):
     template_name = "subjects/odinala/four_day_week/four_day_week_overview.html"
-    
 
 
 THEMATIC_DOMAINS = [
@@ -293,7 +297,8 @@ def four_day_monograph_detail(request, day, topic):
         "subjects/odinala/four_day_week/monograph_detail.html",
         context,
     )
-    
+
+
 def moon_phases_overview(request):
     selected_slug = (request.GET.get("phase") or "").strip().lower()
     selected_phase = MOON_PHASES.get(selected_slug) if selected_slug else None
@@ -309,9 +314,50 @@ def moon_phases_overview(request):
         "selected_slug": selected_slug if selected_phase else "",
         "selected_phase": selected_phase,
     }
-    
+
     return render(
         request,
         "subjects/odinala/moon_phases/overview.html",
         context,
+    )
+
+
+def moon_phases_significance(request):
+    return render(
+        request,
+        'subjects/odinala/moon_phases/significance.html',
+        {
+            'overview': MOON_PHASES_OVERVIEW,
+            'phases': MOON_PHASES,
+            'phase_list': MOON_PHASE_LIST,
+            'significance': MOON_SIGNIFICANCE,
+        },
+    )
+
+
+def moon_phases_vocations(request):
+    vocation_sections = []
+    for key, spec in MOON_VOCATIONS.items():
+        rows = [
+            {
+                'phase': phase,
+                'guidance': spec['by_phase'].get(phase['slug'], ''),
+            }
+            for phase in MOON_PHASE_LIST
+        ]
+        vocation_sections.append({
+            'key': key,
+            'label': spec['label'],
+            'focus': spec['focus'],
+            'rows': rows,
+        })
+
+    return render(
+        request,
+        'subjects/odinala/moon_phases/vocations.html',
+        {
+            'overview': MOON_PHASES_OVERVIEW,
+            'vocations': MOON_VOCATIONS,
+            'vocation_sections': vocation_sections,
+        },
     )
