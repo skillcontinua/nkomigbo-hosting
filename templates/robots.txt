@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nkomigbo.skillscontinua.pro/sitemap.xml
