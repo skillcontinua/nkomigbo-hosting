@@ -1,0 +1,43 @@
+<!-- C:\hosting\nkomigbo_hosting\subjects\templates\subjects\odinala\moon_phases\significance.html -->
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Significance — {{ overview.title }} | Ǹkọ̀ mị̀ Ìgbò{% endblock %}
+
+{% block content %}
+<main class="container py-5" style="max-width: 1060px;">
+  <nav aria-label="Breadcrumb" class="mb-3 small text-muted">
+    <a href="/">Home</a> /
+    <a href="/subjects/">Subjects</a> /
+    <a href="{% url 'subjects:moon_phases_overview' %}">{{ overview.title }}</a> /
+    <span>Significance</span>
+  </nav>
+
+  <header class="mb-4">
+    <h1 class="display-6 fw-bold mb-1">Economic, Social &amp; Spiritual Significance</h1>
+    <p class="text-muted mb-3">{{ overview.counting_note }}</p>
+    <div class="d-flex flex-wrap gap-2">
+      <a class="btn btn-sm btn-outline-secondary" href="{% url 'subjects:moon_phases_overview' %}">Overview</a>
+      <a class="btn btn-sm btn-outline-primary" href="{% url 'subjects:moon_phases_vocations' %}">Farmers, Fishermen, Healers &amp; Others</a>
+    </div>
+  </header>
+
+  <section class="row g-3 mb-4">
+    {% for key, item in significance.items %}
+      <div class="col-md-4">
+        <article class="card h-100">
+          <div class="card-body">
+            <h2 class="h5">{{ item.title }}</h2>
+            <p class="small text-muted">{{ item.summary }}</p>
+            <ul class="small mb-0">
+              {% for note in item.highlights %}
+                <li class="mb-1">{{ note }}</li>
+              {% endfor %}
+            </ul>
+          </div>
+        </article>
+      </div>
+    {% endfor %}
+  </section>
+</main>
+{% endblock %}

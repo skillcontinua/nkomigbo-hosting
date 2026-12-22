@@ -41,7 +41,7 @@ MOON_PHASES = {
             "maternal-origin associations appear in specific accounts and require town-level verification."
         ),
         "global_comparative": "Rest, concealment, sowing intention, and rebirth (e.g., Congo renewal greeting).",
-        "practice_notes": "Retraint, listening, and preparation; hold public proclamation until sighting.",
+        "practice_notes": "Restraint, listening, and preparation; hold public proclamation until sighting.",
         "image_static": "odinala/moon-phases/new-moon.svg",
         "status": "Draft",
     },
@@ -147,3 +147,97 @@ MOON_PHASES = {
         "status": "Draft",
     },
 }
+
+MOON_SIGNIFICANCE = {
+    "economic": {
+        "title": "Economic Significance",
+        "summary": "Market cycles, harvest pacing, storage readiness, and resource allocation under Ọnwa.",
+        "highlights": [
+            "Communal sighting anchors forward planning without conflating town calendars with synodic averages.",
+            "Bright Full Moon windows favor evening transport, gathering, and exchange where visibility is safe.",
+            "Dark Moon thresholds favor accounting, tool maintenance, and withholding new public commitments.",
+        ],
+    },
+    "social": {
+        "title": "Social Significance",
+        "summary": "Compound gatherings, kinship coordination, restraint, and shared public etiquette.",
+        "highlights": [
+            "First-moon sighting marks communal renewal and shared awareness across households.",
+            "Quarter hinges act as check-ins for obligations, disputes, and course corrections.",
+            "Waning phases encourage passing on notes, sharing surplus, and closing open accounts.",
+        ],
+    },
+    "spiritual": {
+        "title": "Spiritual Significance",
+        "summary": "Ọdịnala thresholds, reverence, and town-verifiable iconography.",
+        "highlights": [
+            "3-night Dark Moon (Night 3 = New Moon threshold) remains unseen; avoid calling it 'last moon'.",
+            "3-night Full Moon window carries calm visibility (e.g., Nsukka Adada eight-circle full-moon motif).",
+            "Keep town-specific names (such as Ọma / Ọmagba or Ọnwa asaa markers) explicitly tagged for verification.",
+        ],
+    },
+}
+
+MOON_VOCATIONS = {
+    "farmers": {
+        "label": "Farmers & Cultivators",
+        "focus": "Soil prep, planting windows, weeding, and harvest timing",
+        "by_phase": {
+            "new-moon": "Rest, clearing boundaries, and planning seed stock during the 3-night dark window.",
+            "waxing-crescent": "Early-stage field commitments and light initial work after proclaimed sighting.",
+            "first-quarter": "Structural follow-through, ridging, and checking moisture/pest pressure.",
+            "waxing-gibbous": "Sustained tending and readying labor for peak harvest.",
+            "full-moon": "Harvesting, bundling, and evening transport under strong compound light.",
+            "waning-gibbous": "Distributing shares, drying/curing, and recording yield notes.",
+            "last-quarter": "Auditing tools, pruning excess growth, and repairing fences.",
+            "waning-crescent": "Closing accounts and resting fields before the next dark threshold.",
+        },
+    },
+    "fishermen": {
+        "label": "Fishermen & River/Coast Workers",
+        "focus": "Tidal range, night visibility, net care, and landing safety",
+        "by_phase": {
+            "new-moon": "Net mending, gear repair, and avoiding low-visibility hazards during solar glare/darkness.",
+            "waxing-crescent": "Short coastal/river runs after sighting; watch tilted evening crescents and swells.",
+            "first-quarter": "Mid-cycle gear checks and adjusting launch windows to local currents.",
+            "waxing-gibbous": "Preparing traps and staging crews ahead of spring/peak tides.",
+            "full-moon": "High-visibility night work where town tide tables permit; strong shore markers.",
+            "waning-gibbous": "Salting, smoking, and sharing catches while retiring gear in rotation.",
+            "last-quarter": "Caution on crossings; inspect hulls and lines.",
+            "waning-crescent": "Stand-down, cleaning, and pre-sighting readiness.",
+        },
+    },
+    "healers": {
+        "label": "Healers & Herbalists",
+        "focus": "Harvesting ethics, drying/potency notes, rest, and consultation pacing",
+        "by_phase": {
+            "new-moon": "Quiet listening, restraint, and compounding notes—no rushed public proclamations.",
+            "waxing-crescent": "Initiating gentle regimens and documenting fresh-cycle observations.",
+            "first-quarter": "Mid-course review with patients/households; adjust dosage or rest.",
+            "waxing-gibbous": "Refining preparations and organizing storage before peak nights.",
+            "full-moon": "Observation and gathering only where local lineage rules permit; emphasize calm care.",
+            "waning-gibbous": "Teaching apprentices, sharing remedies, and logging outcomes.",
+            "last-quarter": "Clearing stale stock, auditing boundaries, and advising caution.",
+            "waning-crescent": "Recovery, purification framing, and preparing for renewal.",
+        },
+    },
+    "others": {
+        "label": "Traders, Artisans & Elders",
+        "focus": "Market cadence, craft finishing, archival notes, and civic memory",
+        "by_phase": {
+            "new-moon": "Internal ledger work and restraint; keep town-level claims marked as unverified until sourced.",
+            "waxing-crescent": "Launching new series or announcements once the moon is sighted.",
+            "first-quarter": "Quality checkpoints and supplier alignment.",
+            "waxing-gibbous": "Batch finishing and packaging for peak demand.",
+            "full-moon": "Community gatherings, performances, and visible patronage.",
+            "waning-gibbous": "Disseminating monographs, cross-references, and oral histories.",
+            "last-quarter": "Pruning scope, retiring outdated templates, and backing up archives.",
+            "waning-crescent": "Quiet synthesis ahead of the next Ọnwa cycle.",
+        },
+    },
+}
+
+MOON_PHASE_LIST = [
+    {"slug": slug, **data}
+    for slug, data in MOON_PHASES.items()
+]

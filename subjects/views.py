@@ -309,8 +309,9 @@ def moon_phases_overview(request):
         "selected_slug": selected_slug if selected_phase else "",
         "selected_phase": selected_phase,
     }
+    
     return render(
         request,
-        "subjects/odinala/moon_phases.html",
+        "subjects/odinala/moon_phases/overview.html",
         context,
     )

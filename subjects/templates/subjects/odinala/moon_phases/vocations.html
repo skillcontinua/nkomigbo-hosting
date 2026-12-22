@@ -1,0 +1,52 @@
+<!-- C:\hosting\nkomigbo_hosting\subjects\templates\subjects\odinala\moon_phases\vocations.html -->
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Vocations — {{ overview.title }} | Ǹkọ̀ mị̀ Ìgbò{% endblock %}
+
+{% block content %}
+<main class="container py-5" style="max-width: 1120px;">
+  <nav aria-label="Breadcrumb" class="mb-3 small text-muted">
+    <a href="/">Home</a> /
+    <a href="/subjects/">Subjects</a> /
+    <a href="{% url 'subjects:moon_phases_overview' %}">{{ overview.title }}</a> /
+    <span>Vocations</span>
+  </nav>
+
+  <header class="mb-4">
+    <h1 class="display-6 fw-bold mb-1">Vocations Across Ọnwa Phases</h1>
+    <p class="text-muted mb-3">Farmers, fishermen, healers, traders, artisans, and elders under naked-eye observation.</p>
+    <div class="d-flex flex-wrap gap-2">
+      <a class="btn btn-sm btn-outline-secondary" href="{% url 'subjects:moon_phases_overview' %}">Overview</a>
+      <a class="btn btn-sm btn-outline-primary" href="{% url 'subjects:moon_phases_significance' %}">Economic, Social &amp; Spiritual</a>
+    </div>
+  </header>
+
+  {% for key, vocation in vocations.items %}
+    <section class="card mb-4">
+      <div class="card-header bg-light-subtle">
+        <h2 class="h5 mb-0">{{ vocation.label }}</h2>
+        <div class="small text-muted">{{ vocation.focus }}</div>
+      </div>
+      <div class="table-responsive">
+        <table class="table table-sm mb-0 align-middle">
+          <thead>
+            <tr>
+              <th style="width: 24%;">Phase</th>
+              <th>Guidance</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for phase in phase_list %}
+              <tr>
+                <td class="fw-semibold">{{ phase.phase_label }}</td>
+                <td>{{ vocation.by_phase|default_if_none:"" }}</td>
+              </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  {% endfor %}
+</main>
+{% endblock %}
