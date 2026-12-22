@@ -70,6 +70,9 @@ FOUR_DAY_MONOGRAPHS = {
                     "Emblem asset: static/odinala/four-day-week/orie/emblem.svg.",
                     "Planned additions: water-vessel motifs, color/diacritic notes, and side-by-side four-day emblems.",
                 ],
+                "notes": [
+                    "Visual metadata is provisional until paired with verified motif captions.",
+                ],
             },
             "sources": {
                 "title": "Primary Sources",
@@ -77,7 +80,7 @@ FOUR_DAY_MONOGRAPHS = {
                 "summary": "Mmiri bụ ndụ cosmology, orie_main.txt notes, and Ogwugwu / Amadioha variance caveats.",
                 "highlights": [
                     "Mmiri bụ ndụ thematic anchor for Órìè commentary.",
-                    "Local workspace check (2026-12) did not locate orie_main.txt; audio_static remains unattached until verified.",
+                    "orie/orie_main.txt (10,435 chars) is present in four_day_source_extracts.json alongside .odt/.docx exports; audio_static remains unattached until verified.",
                 ],
                 "notes": [
                     "Attach external archival citations (e.g., I:\\NKOMIGBO_FILES exports) once normalized into repository docs.",
@@ -125,6 +128,7 @@ FOUR_DAY_SOURCE_MANIFEST = {
             "eke/EKE_FIRE IN IGBO SPIRITUALITY.docx",
             "eke/eke_igbo_spirituality.txt",
             "eke/THE SACRED FIRE.docx",
+            "eke/EKE SHRINES, DEITIES, GODS, GODDESSES, ROLES, ETC.docx",
         ],
     },
     "orie": {
@@ -139,6 +143,7 @@ FOUR_DAY_SOURCE_MANIFEST = {
             "orie/orie_water_second_in_igbo_marketday.odt",
             "orie/ORIE, WATER IN IGBO SPIRITUALITY.docx",
             "orie/SPIRITUAL SIGNIFICANCE OF ORIE.docx",
+            "orie/ORIE, SHRINES, DEITIES, GODS, GODDESSES, ROLES, DUTIES, SIGNIFICANCES, SYMBOL, LOCALITIES ETC.docx",
         ],
     },
     "afo": {
@@ -153,6 +158,7 @@ FOUR_DAY_SOURCE_MANIFEST = {
             "afo/afo_earth_third_in_Igbo_marketday.odt",
             "afo/IGBO SPIRITUALITY IN-DEPTH WITH AFO.docx",
             "afo/SPIRITUAL SIGNIFICANCE OF AFO.docx",
+            "afo/AFO, SHRINES DEITIES GODS GODDESSES ROLES DUTIES SIGNIFICANCES SYMBOL LOCALITIES ETC.docx",
         ],
     },
     "nkwo": {
@@ -165,6 +171,7 @@ FOUR_DAY_SOURCE_MANIFEST = {
             "nkwo/NKWO _AIR IN IGBO SPIRITUALITY.docx",
             "nkwo/RITUALS FOR NKWO.docx",
             "nkwo/SPIRITUAL SIGNIFICANCE OF NKWO.docx",
+            "nkwo/NKWO, SHRINES, DEITIES, GODS, GODDESSES, ROLES DUTIES SIGNIFICANCES SYMBOL LOCALITIES ETC.docx",
         ],
     },
 }
@@ -201,3 +208,19 @@ for _day, _meta in FOUR_DAY_SOURCE_MANIFEST.items():
                     files_preview=_files_preview,
                 )
         _sec.setdefault("caveats", _caveat)
+
+_ENRICHMENT_PATH = Path(__file__).with_name("four_day_monograph_enrichment.json")
+if _ENRICHMENT_PATH.exists():
+    _enrichment = json.loads(_ENRICHMENT_PATH.read_text(encoding="utf-8"))
+    for _day, _day_cfg in _enrichment.items():
+        _day_sections = FOUR_DAY_MONOGRAPHS.get(_day, {}).get("sections", {})
+        for _topic, _sec_cfg in _day_cfg.get("sections", {}).items():
+            _target = _day_sections.get(_topic)
+            if not isinstance(_target, dict):
+                continue
+            if _sec_cfg.get("highlights") and not _target.get("highlights"):
+                _target["highlights"] = list(_sec_cfg["highlights"])
+            if _sec_cfg.get("notes") and not _target.get("notes"):
+                _target["notes"] = list(_sec_cfg["notes"])
+            if _sec_cfg.get("caveats") and not _target.get("caveats"):
+                _target["caveats"] = _sec_cfg["caveats"]

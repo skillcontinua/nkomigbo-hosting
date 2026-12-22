@@ -1,0 +1,137 @@
+{
+  "eke": {
+    "sections": {
+      "rituals": {
+        "highlights": [
+          "Active/creation and Chi complementarity anchored in EKE & CHI.docx and EKE & CREATION.docx.",
+          "Threshold and fire-oriented observances grounded in EKE & RITUALS.docx and THE SACRED FIRE.docx.",
+          "Shrine custodianship and invocation order require town-level verification before canonization."
+        ],
+        "notes": [
+          "Drafting entry for Èkè ritual sequencing; separate lineage-bound observances from pan-Igbo calendar summaries."
+        ],
+        "caveats": "Elemental synthesis (Ọkụ / fire and creation framing), shrine custodianship, and local taboos vary across Igbo towns and clans."
+      },
+      "markets": {
+        "highlights": [
+          "Mapping Ahịa Èkè market cycles against neighboring Órìè, Àfọ̀, and Ǹkwọ̀ corridors.",
+          "Tracking commodity specialization, opening cadence, and regional trade-route boundaries."
+        ],
+        "notes": [
+          "Pending cross-check against town market rosters, colonial/post-colonial gazetteers, and field notes."
+        ],
+        "caveats": "Market-day precedence and inter-town intervals are not uniform across all Igbo sub-regions."
+      },
+      "gallery": {
+        "highlights": [
+          "Emblem asset: static/odinala/four-day-week/eke/emblem.svg.",
+          "Planned additions: fire/threshold motifs, orthography notes, and side-by-side four-day emblems."
+        ],
+        "notes": [
+          "Visual metadata is provisional until paired with verified motif captions."
+        ],
+        "caveats": "Symbolic colors and graphic motifs should not be treated as pan-Igbo liturgical standards."
+      },
+      "sources": {
+        "highlights": [
+          "Grounded in EKE_FIRE IN IGBO SPIRITUALITY.docx, eke_igbo_spirituality.txt, and EKE SIGNIFICANCES.docx.",
+          "Cross-referenced with four_forces_combined.txt and EKE ORIE AFO NKWO.docx."
+        ],
+        "notes": [
+          "Archive extracts are attached below; treat long-form synthesis drafts as working manuscripts pending peer review."
+        ],
+        "caveats": "Near-duplicate exports (such as .docx vs .txt spirituality drafts) are audited for coverage rather than counted as independent witnesses."
+      }
+    }
+  },
+  "afo": {
+    "sections": {
+      "rituals": {
+        "highlights": [
+          "Earth, fertility, harvest, and ancestral moral-order framing anchored in AFO RITUALS ONLY.docx and AFO RITUALS.docx.",
+          "Distinguishing Àfọ̀ communal/agrarian rites from Èkè and Órìè threshold sequences.",
+          "Town-specific shrine protocols require field verification before canonization."
+        ],
+        "notes": [
+          "Drafting entry for Àfọ̀ ritual sequencing; separate lineage-bound observances from pan-Igbo calendar summaries."
+        ],
+        "caveats": "Ritual order, earth-shrine boundaries, and seasonal harvest observances vary across towns and clans."
+      },
+      "markets": {
+        "highlights": [
+          "Mapping Ahịa Àfọ̀ exchange cycles against neighboring Èkè, Órìè, and Ǹkwọ̀ corridors.",
+          "Recording agricultural produce flows, storage/seasonality notes, and regional access."
+        ],
+        "notes": [
+          "Pending cross-check against town market rosters and archival gazetteers."
+        ],
+        "caveats": "Market-day pairings and inter-community trade calendars vary regionally."
+      },
+      "gallery": {
+        "highlights": [
+          "Emblem asset: static/odinala/four-day-week/afo/emblem.svg.",
+          "Planned additions: earth/harvest motifs, diacritic notes, and side-by-side four-day emblems."
+        ],
+        "notes": [
+          "Visual metadata is provisional until paired with verified motif captions."
+        ],
+        "caveats": "Iconographic pairings remain working references pending archival sign-off."
+      },
+      "sources": {
+        "highlights": [
+          "Grounded in SPIRITUAL SIGNIFICANCE OF AFO.docx, IGBO SPIRITUALITY IN-DEPTH WITH AFO.docx, and afo_earth_third_in_Igbo_marketday.odt.",
+          "Cross-referenced with AFO, SHRINES DEITIES GODS GODDESSES...docx and four_forces_combined.txt."
+        ],
+        "notes": [
+          "Archive extracts are attached below; note that matching-length .odt and .docx exports require deduplication review."
+        ],
+        "caveats": "Format conversions (.odt/.docx) are preserved for provenance, not double-counted as separate sources."
+      }
+    }
+  },
+  "nkwo": {
+    "sections": {
+      "rituals": {
+        "highlights": [
+          "Breath, communication, and ancestral-realm framing anchored in NKWO _AIR IN IGBO SPIRITUALITY.docx and RITUALS FOR NKWO.docx.",
+          "Shrine, deity, and locality notes grounded in NKWO, SHRINES, DEITIES, GODS, GODDESSES...docx.",
+          "Town-specific invocation protocols require field verification before canonization."
+        ],
+        "notes": [
+          "Drafting entry for Ǹkwọ̀ ritual sequencing; separate lineage-bound observances from pan-Igbo calendar summaries."
+        ],
+        "caveats": "Air/wind symbolism, shrine custodianship, and local taboos vary across towns and clans."
+      },
+      "markets": {
+        "highlights": [
+          "Mapping Ahịa Ǹkwọ̀ market cycles against neighboring Èkè, Órìè, and Àfọ̀ corridors.",
+          "Recording circulation, craft/trade goods, and regional boundary notes."
+        ],
+        "notes": [
+          "Pending cross-check against town market rosters and archival gazetteers."
+        ],
+        "caveats": "Regional market-day rotation and cycle-closing conventions differ by locality."
+      },
+      "gallery": {
+        "highlights": [
+          "Emblem asset: static/odinala/four-day-week/nkwo/emblem.svg.",
+          "Planned additions: air/threshold motifs, orthography notes, and side-by-side four-day emblems."
+        ],
+        "notes": [
+          "Visual metadata is provisional until paired with verified motif captions."
+        ],
+        "caveats": "Visual markers are provisional pending final design and archival review."
+      },
+      "sources": {
+        "highlights": [
+          "Grounded in NKWO _AIR IN IGBO SPIRITUALITY.docx, SPIRITUAL SIGNIFICANCE OF NKWO.docx, and RITUALS FOR NKWO.docx.",
+          "Cross-referenced with four_forces_combined.txt and EKE ORIE AFO NKWO.docx."
+        ],
+        "notes": [
+          "Archive extracts are attached below; treat thematic essays as working drafts subject to locality caveats."
+        ],
+        "caveats": "Deity attributions and locality notes require field corroboration before canonization."
+      }
+    }
+  }
+}
