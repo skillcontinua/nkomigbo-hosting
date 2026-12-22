@@ -1,6 +1,6 @@
 <!-- C:\hosting\nkomigbo_hosting\subjects\templates\subjects\odinala\moon_phases\vocations.html -->
 {% extends "base.html" %}
-{% load static %}
+{% load static moon_filters %}
 
 {% block title %}Vocations — {{ overview.title }} | Ǹkọ̀ mị̀ Ìgbò{% endblock %}
 
@@ -19,6 +19,7 @@
     <div class="d-flex flex-wrap gap-2">
       <a class="btn btn-sm btn-outline-secondary" href="{% url 'subjects:moon_phases_overview' %}">Overview</a>
       <a class="btn btn-sm btn-outline-primary" href="{% url 'subjects:moon_phases_significance' %}">Economic, Social &amp; Spiritual</a>
+      <a class="btn btn-sm btn-outline-dark" href="/amuzhi/calculator/">Market-Day Calculator</a>
     </div>
   </header>
 
@@ -27,6 +28,9 @@
       <div class="card-header bg-light-subtle">
         <h2 class="h5 mb-0">{{ vocation.label }}</h2>
         <div class="small text-muted">{{ vocation.focus }}</div>
+        {% if vocation.regional_note %}
+          <div class="small text-secondary mt-1"><strong>Regional note:</strong> {{ vocation.regional_note }}</div>
+        {% endif %}
       </div>
       <div class="table-responsive">
         <table class="table table-sm mb-0 align-middle">
@@ -40,7 +44,7 @@
             {% for phase in phase_list %}
               <tr>
                 <td class="fw-semibold">{{ phase.phase_label }}</td>
-                <td>{{ vocation.by_phase|default_if_none:"" }}</td>
+                <td>{{ vocation.by_phase|get_item:phase.slug }}</td>
               </tr>
             {% endfor %}
           </tbody>
