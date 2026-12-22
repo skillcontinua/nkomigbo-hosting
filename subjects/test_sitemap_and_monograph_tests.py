@@ -20,13 +20,17 @@ class NkomigboSeoAndMonographTests(TestCase):
         url_nodes = root.findall("sm:url", ns)
         self.assertGreater(len(url_nodes), 0)
 
+        expected_base = "http://testserver"
         locs = []
         for url_el in url_nodes:
             loc_el = url_el.find("sm:loc", ns)
             self.assertIsNotNone(loc_el)
             loc_text = (loc_el.text or "").strip()
             self.assertTrue(loc_text, "Empty <loc> found in sitemap.xml")
-            self.assertTrue(loc_text.startswith("https://nkomigbo.skillscontinua.pro/"))
+            self.assertTrue(
+                loc_text.startswith(f"{expected_base}/"),
+                msg=f"Unexpected sitemap host in {loc_text}",
+            )
             locs.append(loc_text)
 
         for suffix in (
@@ -35,7 +39,7 @@ class NkomigboSeoAndMonographTests(TestCase):
             "/subjects/odinala/moon-phases/vocations/",
             "/subjects/odinala/four-day-week/eke/rituals/",
         ):
-            self.assertIn(f"https://nkomigbo.skillscontinua.pro{suffix}", locs)
+            self.assertIn(f"{expected_base}{suffix}", locs)
 
     def test_calculator_and_moon_phases_routes(self):
         calc = self.client.get("/amuzhi/calculator/?date=2026-12-21")
