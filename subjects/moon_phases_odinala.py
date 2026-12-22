@@ -237,6 +237,131 @@ MOON_VOCATIONS = {
     },
 }
 
+# Add or merge into C:\hosting\nkomigbo_hosting\subjects\moon_phases_odinala.py
+
+MOON_PHASE_NOTES_ENRICHED = {
+    "new-moon": {
+        "verification_status": "Draft - compound oral verification pending",
+        "regional_caveat": "Dark-moon naming (e.g., Ọnwa gbara ọchịchịrị / Ọjị Ọgbị motifs) varies across clans; verify town-specific idioms before publishing as pan-Igbo.",
+        "town_citations": [
+            {"scope": "Nsukka / Northern Igbo belt", "note": "Field check pending for local dark-night market restrictions."},
+            {"scope": "Onitsha / Nri-Awka corridor", "note": "Field check pending for ritual/calendar transition terminology."},
+        ],
+    },
+    "waxing-crescent": {
+        "verification_status": "Draft - compound oral verification pending",
+        "regional_caveat": "First-sighting credit differs between horizon-clear compounds and forested river valleys; log observer date and town.",
+        "town_citations": [
+            {"scope": "Owerri / Mbaitoli axis", "note": "Field check pending for early-moon agricultural framing."},
+        ],
+    },
+    "first-quarter": {
+        "verification_status": "Draft - compound oral verification pending",
+        "regional_caveat": "Half-lit evening work windows are practical cues rather than uniform statutory rules across towns.",
+        "town_citations": [
+            {"scope": "Orlu / Okigwe zone", "note": "Field check pending for lineage-specific labor schedules."},
+        ],
+    },
+    "waxing-gibbous": {
+        "verification_status": "Draft - compound oral verification pending",
+        "regional_caveat": "Labeling of pre-full nights (including Ọma / Ọmagba references) requires town-by-town attestation.",
+        "town_citations": [
+            {"scope": "Nri / Aguleri reference area", "note": "Field check pending for festival-prep cross-checks."},
+        ],
+    },
+    "full-moon": {
+        "verification_status": "Draft - 3-night visual window under review",
+        "regional_caveat": "Naked-eye 3-night fullness aligns with evening gatherings and travel; confirm local naming for peak night vs. shoulders.",
+        "town_citations": [
+            {"scope": "Central Igboland (general)", "note": "Oral evening-play and moonlight-assembly framing; attach elder/archive source IDs."},
+        ],
+    },
+    "waning-gibbous": {
+        "verification_status": "Draft - compound oral verification pending",
+        "regional_caveat": "Post-full harvest/processing notes vary by crop calendar and rainfall belt.",
+        "town_citations": [
+            {"scope": "Abakaliki / Ebonyi belt", "note": "Field check pending for yam/rice curing workflows."},
+        ],
+    },
+    "last-quarter": {
+        "verification_status": "Draft - compound oral verification pending",
+        "regional_caveat": "Late-rising half-moon favors pre-dawn logistics only where security and path conditions permit.",
+        "town_citations": [
+            {"scope": "Ngwa / Aba corridor", "note": "Field check pending for trade-route timing notes."},
+        ],
+    },
+    "waning-crescent": {
+        "verification_status": "Draft - compound oral verification pending",
+        "regional_caveat": "Treat Ọnwa asaa and late-cycle cautions as comparative notes until town elders confirm local usage.",
+        "town_citations": [
+            {"scope": "Riverine / Delta-edge Igbo", "note": "Field check pending for tidal-lag vs. lunar-age distinctions."},
+        ],
+    },
+}
+
+MOON_VOCATIONS_ENRICHED = {
+    "farmers": {
+        "label": "Farmers & Agrarian Stewards",
+        "focus": "Soil prep, clearing, planting, weeding, and post-harvest drying under naked-eye light.",
+        "regional_note": "Upland loam and floodplains shift planting windows by weeks; pair moon phase with rain onset.",
+        "by_phase": {
+            "new-moon": "Draft: Plan clearing boundaries, tool maintenance, and seed sorting indoors; avoid unlit field hazards.",
+            "waxing-crescent": "Draft: Begin light nursery/bed prep where early-evening visibility is confirmed.",
+            "first-quarter": "Draft: Ridge, mulch, and transplant hardy crops; coordinate group labor (ọrụ igwe) if customary.",
+            "waxing-gibbous": "Draft: Weed active plots and stake climbers while dusk-to-evening light supports inspection.",
+            "full-moon": "Draft: Handle late-evening transport, winnowing prep, and community harvest coordination.",
+            "waning-gibbous": "Draft: Prioritize tuber/grain curing, barn ventilation, and pest checks.",
+            "last-quarter": "Draft: Clear drainage channels and repair fencing ahead of the next cycle.",
+            "waning-crescent": "Draft: Audit storage moisture, record yields, and rest soil/equipment (verification pending).",
+        },
+    },
+    "fishermen": {
+        "label": "Fishermen & River/Coastal Crews",
+        "focus": "Night/day launch safety, gear repair, and separating lunar light from local tide tables.",
+        "regional_note": "Riverine currents and delta tides (Bonny, Opobo, Brass, Calabar, etc.) lag local bathymetry—never substitute moon phase for hydrographic charts.",
+        "by_phase": {
+            "new-moon": "Draft: Dock-side net mending and hull caulking; treat pitch-dark launches as high-risk without navigation lights.",
+            "waxing-crescent": "Draft: Short nearshore runs with clear weather windows; verify current set before crossing bars.",
+            "first-quarter": "Draft: Trap checks and gear rigging; log catch vs. water clarity for local comparison.",
+            "waxing-gibbous": "Draft: Extended evening line work only where swell and visibility remain predictable.",
+            "full-moon": "Draft: Strong night visibility for transit, but watch for altered surface/feeding behavior by species.",
+            "waning-gibbous": "Draft: Smoking, salting, and drying catch; inspect paddles, ropes, and outboard spares.",
+            "last-quarter": "Draft: Morning-shift adjustments; cross-check local tide gauges before bar crossings.",
+            "waning-crescent": "Draft: Full overhaul of nets, floats, and safety gear; document oral elders' caveats (verification pending).",
+        },
+    },
+    "healers": {
+        "label": "Healers & Herbal Practitioners",
+        "focus": "Botanical harvesting ethics, lineage attribution, and drying/compounding hygiene.",
+        "regional_note": "Mark every remedy note with lineage, town source, and verification status; keep clinical/safety disclaimers prominent.",
+        "by_phase": {
+            "new-moon": "Draft: Inventory bark, root, and resin stocks; confirm source provenance and ethical harvest limits.",
+            "waxing-crescent": "Draft: Gather leaf/shoot samples only from vetted, uncontaminated sites with proper drying racks.",
+            "first-quarter": "Draft: Prepare decoction notes, dosage logs, and patient follow-up schedules.",
+            "waxing-gibbous": "Draft: Standardize grinding, straining, and labeling to prevent mix-ups.",
+            "full-moon": "Draft: Community health education and restocking non-perishable supplies; avoid unverified claims.",
+            "waning-gibbous": "Draft: Cure roots/seeds in dry, shaded storage; audit expiration and contamination controls.",
+            "last-quarter": "Draft: Peer review of case notes and apprenticeship teaching materials.",
+            "waning-crescent": "Draft: Archive field recordings and flag contested claims as unverified (verification pending).",
+        },
+    },
+    "elders_traders": {
+        "label": "Elders, Arbitrators & Traders",
+        "focus": "Market-cycle logistics, dispute mediation, archival stewardship, and cross-town provenance.",
+        "regional_note": "Align Eke/Orie/Afo/Nkwo schedules with local market charters and transport corridors.",
+        "by_phase": {
+            "new-moon": "Draft: Close ledger cycles, reconcile credit/inventory, and schedule quiet council prep.",
+            "waxing-crescent": "Draft: Confirm supplier dispatches and verify town-specific market exemptions.",
+            "first-quarter": "Draft: Hold mediation sittings and clear pending guild/association correspondence.",
+            "waxing-gibbous": "Draft: Stage bulk goods for peak market days; verify weights, measures, and receipts.",
+            "full-moon": "Draft: Convene public assemblies, cultural briefings, and inter-village announcements.",
+            "waning-gibbous": "Draft: Settle accounts, audit transport costs, and document oral testimonies.",
+            "last-quarter": "Draft: Review upcoming festival/calendar transitions and update archive indexes.",
+            "waning-crescent": "Draft: Preserve fragile manuscripts/audio and tag unconfirmed attributions (verification pending).",
+        },
+    },
+}
+
 MOON_PHASE_LIST = [
     {"slug": slug, **data}
     for slug, data in MOON_PHASES.items()
