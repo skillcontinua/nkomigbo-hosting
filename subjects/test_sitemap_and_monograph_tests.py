@@ -1,3 +1,4 @@
+# C:\hosting\nkomigbo_hosting\subjects\test_sitemap_and_monograph_tests.py
 import xml.etree.ElementTree as ET
 from django.test import Client, TestCase
 from django.urls import reverse
@@ -57,13 +58,25 @@ class NkomigboSeoAndMonographTests(TestCase):
             "utf-8", errors="replace"
         )
         self.assertNotIn("{'new-moon':", voc_html)
-
+                
     def test_all_four_day_monograph_routes(self):
         for day, data in FOUR_DAY_MONOGRAPHS.items():
-            for topic in data.get("sections", {}):
+            for topic, section in data.get("sections", {}).items():
                 url = reverse(
                     "subjects:four_day_monograph_detail",
                     kwargs={"day": day, "topic": topic},
                 )
                 resp = self.client.get(url)
                 self.assertEqual(resp.status_code, 200, msg=f"Failed {url}")
+
+                html = resp.content.decode("utf-8", errors="replace")
+                expected_extracts = section.get("source_extracts", [])
+                if topic == "sources" and expected_extracts:
+                    self.assertIn("Verified Archive Extracts", html, msg=f"Missing extracts heading on {url}")
+                    self.assertEqual(
+                        html.count("list-group-item"),
+                        len(expected_extracts),
+                        msg=f"Extract item count mismatch on {url}",
+                    )
+                else:
+                    self.assertNotIn("Verified Archive Extracts", html, msg=f"Unexpected extracts heading on {url}")
