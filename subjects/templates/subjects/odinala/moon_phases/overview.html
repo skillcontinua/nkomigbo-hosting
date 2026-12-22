@@ -1,4 +1,4 @@
-<!-- C:\hosting\nkomigbo_hosting\subjects\templates\subjects\odinala\moon_phases.html -->
+<!-- C:\hosting\nkomigbo_hosting\subjects\templates\subjects\odinala\moon_phases\overview.html -->
 {% extends "base.html" %}
 {% load static %}
 
@@ -71,12 +71,18 @@
       <div class="card-body">
         <div class="d-flex flex-wrap justify-content-between align-items-start gap-2 mb-2">
           <h2 class="h4 mb-0">{{ selected_phase.phase_label }}</h2>
-          <span class="badge text-bg-warning text-dark">{{ selected_phase.status }}</span>
+          <div class="d-flex flex-wrap gap-1">
+            <span class="badge text-bg-warning text-dark">{{ selected_phase.status }}</span>
+            {% if selected_phase.verification_status %}
+              <span class="badge text-bg-info text-dark">{{ selected_phase.verification_status }}</span>
+            {% endif %}
+          </div>
         </div>
         <p class="small text-muted mb-2">
           <strong>Lit portion:</strong> {{ selected_phase.lit_portion }} ·
           <strong>Window:</strong> {{ selected_phase.approx_nights }} ·
           <strong>Direction:</strong> {{ selected_phase.sky_direction }}
+          {% if selected_phase.nature %} · <strong>Nature:</strong> {{ selected_phase.nature }}{% endif %}
         </p>
         {% if selected_phase.image_static %}
           <img
@@ -88,7 +94,20 @@
         <p class="mb-2"><strong>Sky cue:</strong> {{ selected_phase.sky_cue }}</p>
         <p class="mb-2"><strong>Igbo / Ọdịnala notes:</strong> {{ selected_phase.igbo_notes }}</p>
         <p class="mb-2"><strong>Global comparative:</strong> {{ selected_phase.global_comparative }}</p>
-        <p class="mb-0"><strong>Practice notes:</strong> {{ selected_phase.practice_notes }}</p>
+        <p class="mb-2"><strong>Practice notes:</strong> {{ selected_phase.practice_notes }}</p>
+        {% if selected_phase.regional_caveat %}
+          <p class="mb-2"><strong>Regional caveat:</strong> {{ selected_phase.regional_caveat }}</p>
+        {% endif %}
+        {% if selected_phase.town_citations %}
+          <div class="small text-muted mb-0">
+            <strong>Town citations:</strong>
+            <ul class="mb-0">
+              {% for cite in selected_phase.town_citations %}
+                <li>{{ cite }}</li>
+              {% endfor %}
+            </ul>
+          </div>
+        {% endif %}
       </div>
     </section>
   {% endif %}
@@ -120,11 +139,27 @@
 
             <p class="small text-muted mb-2">
               {{ phase.approx_nights }} · {{ phase.sky_direction }}
+              {% if phase.nature %} · {{ phase.nature }}{% endif %}
             </p>
             <p class="small mb-2"><strong>Sky cue:</strong> {{ phase.sky_cue }}</p>
             <p class="small mb-2"><strong>Ọdịnala notes:</strong> {{ phase.igbo_notes }}</p>
             <p class="small mb-2"><strong>Comparative:</strong> {{ phase.global_comparative }}</p>
-            <p class="small mb-0 mt-auto"><strong>Practice:</strong> {{ phase.practice_notes }}</p>
+            <p class="small mb-2 mt-auto"><strong>Practice:</strong> {{ phase.practice_notes }}</p>
+            {% if phase.verification_status %}
+              <div class="mb-2">
+                <span class="badge text-bg-info text-dark">{{ phase.verification_status }}</span>
+              </div>
+            {% endif %}
+            {% if phase.regional_caveat %}
+              <p class="small text-secondary mb-2"><strong>Regional caveat:</strong> {{ phase.regional_caveat }}</p>
+            {% endif %}
+            {% if phase.town_citations %}
+              <ul class="small text-muted mb-0">
+                {% for cite in phase.town_citations %}
+                  <li>{{ cite }}</li>
+                {% endfor %}
+              </ul>
+            {% endif %}
           </div>
         </article>
       </div>
