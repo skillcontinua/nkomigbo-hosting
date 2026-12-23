@@ -2,13 +2,12 @@
 import json
 import urllib.request
 from django.conf import settings
+from django.contrib.staticfiles import finders
 from django.http import Http404, JsonResponse
 from django.shortcuts import render, get_object_or_404, redirect
 from django.views.decorators.http import require_POST
 from django.views.generic import TemplateView
-from django.contrib.staticfiles import finders
 from .four_day_week_monographs import FOUR_DAY_MONOGRAPHS
-from subjects.four_day_week_monographs import FOUR_DAY_MONOGRAPHS
 from .models import Subject, Page, MonographOrder
 from .moon_phases_odinala import (
     MOON_PHASE_LIST,
@@ -18,8 +17,45 @@ from .moon_phases_odinala import (
     MOON_VOCATIONS,
 )
 
+
+def get_renderable_media(enrichment: dict) -> list[dict]:
+    items = []
+    for entry in (enrichment or {}).get("media") or []:
+        static_path = (entry.get("static_path") or "").lstrip("/")
+        if not static_path:
+            continue
+        if finders.find(static_path):
+            items.append({**entry, "static_path": static_path})
+    return items
+
+
 class FourDayWeekOverviewView(TemplateView):
     template_name = "subjects/odinala/four_day_week/four_day_week_overview.html"
+
+
+class FourDayElementOverviewView(TemplateView):
+    day_slug: str = ""
+
+    def get_template_names(self):
+        day = (self.day_slug or self.kwargs.get("day") or "").lower()
+        if day not in FOUR_DAY_MONOGRAPHS:
+            raise Http404(f"Unknown four-day element: {day}")
+        return [f"subjects/odinala/four_day_week/{day}/{day}_overview.html"]
+
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        day = (self.day_slug or self.kwargs.get("day") or "").lower()
+        monograph = FOUR_DAY_MONOGRAPHS.get(day)
+        if not monograph:
+            raise Http404(f"Unknown four-day element: {day}")
+        enrichment = monograph.get("enrichment") or {}
+        context.update({
+            "day": day,
+            "monograph": monograph,
+            "enrichment": enrichment,
+            "renderable_media": get_renderable_media(enrichment),
+        })
+        return context
 
 
 THEMATIC_DOMAINS = [
@@ -156,7 +192,6 @@ def subject_detail(request, subject_slug):
 def page_detail(request, subject_slug, page_slug):
     subject = get_object_or_404(Subject, slug=subject_slug)
     page = get_object_or_404(Page, slug=page_slug, subject=subject)
-    # Get next/prev
     pages = list(subject.pages.filter(is_published=True).order_by('order'))
     idx = pages.index(page) if page in pages else -1
     next_page = pages[idx + 1] if 0 <= idx < len(pages) - 1 else None
@@ -283,11 +318,14 @@ def four_day_monograph_detail(request, day, topic):
     if not section:
         raise Http404("Unknown monograph topic.")
 
+    enrichment = day_data.get("enrichment") or {}
     context = {
         "day": day,
         "topic": topic,
         "day_data": day_data,
         "section": section,
+        "enrichment": enrichment,
+        "renderable_media": get_renderable_media(enrichment),
         "topic_nav": [
             (slug, meta["title"], meta["status"])
             for slug, meta in day_data["sections"].items()
