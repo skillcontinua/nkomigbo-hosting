@@ -6,7 +6,9 @@ from django.http import Http404, JsonResponse
 from django.shortcuts import render, get_object_or_404, redirect
 from django.views.decorators.http import require_POST
 from django.views.generic import TemplateView
+from django.contrib.staticfiles import finders
 from .four_day_week_monographs import FOUR_DAY_MONOGRAPHS
+from subjects.four_day_week_monographs import FOUR_DAY_MONOGRAPHS
 from .models import Subject, Page, MonographOrder
 from .moon_phases_odinala import (
     MOON_PHASE_LIST,
@@ -15,7 +17,6 @@ from .moon_phases_odinala import (
     MOON_SIGNIFICANCE,
     MOON_VOCATIONS,
 )
-
 
 class FourDayWeekOverviewView(TemplateView):
     template_name = "subjects/odinala/four_day_week/four_day_week_overview.html"

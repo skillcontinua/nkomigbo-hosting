@@ -5,7 +5,9 @@
     "eke": {
       "slug": "eke",
       "canonical_name": "Èkè",
-      "orthography_variants": ["Eke"],
+      "orthography_variants": [
+        "Eke"
+      ],
       "elemental_role": "Ọkụ · East (opening threshold & active launch)",
       "provenance_status": "community_draft",
       "symbols": [
@@ -22,14 +24,11 @@
       ],
       "deities": [
         {
-		  "name": "Èkwensụ",
-		  "domains": ["negotiation", "warfare/conflict", "mercantile friction", "trickster"],
-		  "notes": "Male figure associated with Àfọ̀ per project direction; flag precolonial ambiguity vs. missionary-era reinterpretation.",
-		  "provenance_status": "community_draft"
-        },
-        {
           "name": "Anyanwụ / Amadịọha (regional)",
-          "domains": ["solar/cosmic light", "justice/authority"],
+          "domains": [
+            "solar/cosmic light",
+            "justice/authority"
+          ],
           "notes": "Town-dependent; verify against EKE SHRINES, DEITIES, GODS, GODDESSES, ROLES, ETC.docx.",
           "provenance_status": "archival_pending"
         }
@@ -56,7 +55,10 @@
     "orie": {
       "slug": "orie",
       "canonical_name": "Órìè",
-      "orthography_variants": ["Orie", "Oye"],
+      "orthography_variants": [
+        "Orie",
+        "Oye"
+      ],
       "elemental_role": "Mmiri · West (circulation, cleansing & mediation)",
       "provenance_status": "community_draft",
       "symbols": [
@@ -72,11 +74,46 @@
         }
       ],
       "deities": [
-        { "name": "Urashi (Ụ́ràshị̀)", "domains": ["riverine", "oath/basin guardianship"], "provenance_status": "community_draft" },
-        { "name": "Imo (Ímò Ḿmírí)", "domains": ["riverine", "fertility/justice"], "provenance_status": "community_draft" },
-        { "name": "Otammiri (Ọ̀tá Ḿmírí)", "domains": ["riverine", "Mbari/earth-water link"], "provenance_status": "community_draft" },
-        { "name": "Omambala (Ọ́máḿbálá)", "domains": ["riverine", "upper-basin settlement"], "provenance_status": "community_draft" },
-        { "name": "Idemmili / Oshimmiri (regional)", "domains": ["waters", "fertility/healing"], "provenance_status": "archival_pending" }
+        {
+          "name": "Urashi (Ụ́ràshị̀)",
+          "domains": [
+            "riverine",
+            "oath/basin guardianship"
+          ],
+          "provenance_status": "community_draft"
+        },
+        {
+          "name": "Imo (Ímò Ḿmírí)",
+          "domains": [
+            "riverine",
+            "fertility/justice"
+          ],
+          "provenance_status": "community_draft"
+        },
+        {
+          "name": "Otammiri (Ọ̀tá Ḿmírí)",
+          "domains": [
+            "riverine",
+            "Mbari/earth-water link"
+          ],
+          "provenance_status": "community_draft"
+        },
+        {
+          "name": "Omambala (Ọ́máḿbálá)",
+          "domains": [
+            "riverine",
+            "upper-basin settlement"
+          ],
+          "provenance_status": "community_draft"
+        },
+        {
+          "name": "Idemmili / Oshimmiri (regional)",
+          "domains": [
+            "waters",
+            "fertility/healing"
+          ],
+          "provenance_status": "archival_pending"
+        }
       ],
       "media": [
         {
@@ -100,7 +137,10 @@
     "afo": {
       "slug": "afo",
       "canonical_name": "Àfọ̀",
-      "orthography_variants": ["Afo", "Afọ"],
+      "orthography_variants": [
+        "Afo",
+        "Afọ"
+      ],
       "elemental_role": "Ala · North (earth, oath, sanction & harvest)",
       "provenance_status": "community_draft",
       "symbols": [
@@ -118,7 +158,23 @@
       "deities": [
         {
           "name": "Àlà (Ani)",
-          "domains": ["earth", "customary law (omenala)", "fertility", "oath/sanction"],
+          "domains": [
+            "earth",
+            "customary law (omenala)",
+            "fertility",
+            "oath/sanction"
+          ],
+          "provenance_status": "community_draft"
+        },
+        {
+          "name": "Èkwensụ",
+          "domains": [
+            "negotiation",
+            "warfare/conflict",
+            "mercantile friction",
+            "trickster"
+          ],
+          "notes": "Male figure associated with Àfọ̀ per project direction; flag precolonial ambiguity vs. missionary-era reinterpretation.",
           "provenance_status": "community_draft"
         }
       ],
@@ -144,7 +200,9 @@
     "nkwo": {
       "slug": "nkwo",
       "canonical_name": "Ǹkwọ̀",
-      "orthography_variants": ["Nkwo"],
+      "orthography_variants": [
+        "Nkwo"
+      ],
       "elemental_role": "Ikuku · South (closure, gathering & ancestral reckoning)",
       "provenance_status": "community_draft",
       "symbols": [
@@ -157,7 +215,11 @@
       "deities": [
         {
           "name": "Ndị Ichie / Ancestral & Transitional Guardians",
-          "domains": ["closure", "lineage memory", "communication"],
+          "domains": [
+            "closure",
+            "lineage memory",
+            "communication"
+          ],
           "provenance_status": "community_draft"
         }
       ],

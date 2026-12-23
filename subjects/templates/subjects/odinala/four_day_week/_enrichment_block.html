@@ -1,0 +1,41 @@
+<!-- C:\hosting\nkomigbo_hosting\subjects\templates\subjects\odinala\four_day_week\_enrichment_block.html -->
+{% load static %}
+{% if enrichment %}
+<section class="border rounded-3 p-4 mb-4 monograph-enrichment" aria-label="Symbols and Deities">
+  <h2 class="h4 fw-bold mb-3">Symbols &amp; Signifiers</h2>
+  <ul class="mb-4">
+    {% for sym in enrichment.symbols %}
+      <li class="mb-1">
+        <strong>{{ sym.name }}</strong> — {{ sym.role }}
+        {% if sym.source_ref %}<small class="text-muted">({{ sym.source_ref }})</small>{% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+
+  <h2 class="h4 fw-bold mb-3">Deities &amp; Attributions</h2>
+  <ul class="mb-4">
+    {% for deity in enrichment.deities %}
+      <li class="mb-2">
+        <strong>{{ deity.name }}</strong>
+        <span class="badge text-bg-secondary ms-1">{{ deity.provenance_status|default:"draft" }}</span>
+        {% if deity.domains %}— {{ deity.domains|join:", " }}{% endif %}
+        {% if deity.notes %}<div class="small text-muted mt-1">{{ deity.notes }}</div>{% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+
+  {% if renderable_media %}
+    <h2 class="h4 fw-bold mb-3">Visuals</h2>
+    <div class="row g-3">
+      {% for item in renderable_media %}
+        <div class="col-sm-6 col-md-4">
+          <figure class="border rounded-3 p-2 mb-0 text-center">
+            <img src="{% static item.static_path %}" alt="{{ item.alt_text }}" class="img-fluid mb-2" loading="lazy">
+            <figcaption class="small text-muted">{{ item.caption }}</figcaption>
+          </figure>
+        </div>
+      {% endfor %}
+    </div>
+  {% endif %}
+</section>
+{% endif %}
