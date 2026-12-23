@@ -6,6 +6,8 @@
 
 {% block content %}
 <main class="container py-5" style="max-width: 980px;">
+  {% include "subjects/odinala/four_day_week/_enrichment_block.html" %}
+
   <nav aria-label="Breadcrumb" class="mb-3 small text-muted">
     <a href="/">Home</a> /
     <a href="/subjects/">Subjects</a> /
@@ -139,6 +141,25 @@
       </div>
     </div>
   </section>
+
+  {% if section.source_extracts %}
+    <section class="mt-4 mb-4" aria-label="Verified Archive Extracts">
+      <h2 class="h4 fw-bold mb-3">Verified Archive Extracts</h2>
+      <div class="d-flex flex-column gap-3">
+        {% for item in section.source_extracts %}
+          <article class="border rounded-3 p-3 bg-light-subtle">
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+              <strong class="font-monospace small">{{ item.file|default:item.name }}</strong>
+              {% if item.chars %}<span class="badge text-bg-secondary">{{ item.chars }} chars</span>{% endif %}
+            </div>
+            {% if item.excerpt or item.preview %}
+              <p class="mb-0 small text-body-secondary">{{ item.excerpt|default:item.preview }}</p>
+            {% endif %}
+          </article>
+        {% endfor %}
+      </div>
+    </section>
+  {% endif %}
 
   {% include "partials/observation_form.html" %}
 

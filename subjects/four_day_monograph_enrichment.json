@@ -1,4 +1,248 @@
 {
+  "_comment": "four_day_monograph_enrichment.json — unified sections + element registry (NFC)",
+  "schema_version": "2.0-unified",
+  "elements": {
+    "eke": {
+      "slug": "eke",
+      "canonical_name": "Èkè",
+      "orthography_variants": [
+        "Eke"
+      ],
+      "elemental_role": "Ọkụ · East (opening threshold & active launch)",
+      "provenance_status": "community_draft",
+      "symbols": [
+        {
+          "name": "Tortoise (Mbe)",
+          "role": "Negotiation, wit, asymmetric contest, and market cunning",
+          "source_ref": "project_direction_draft"
+        },
+        {
+          "name": "Market Threshold & Fire Emblem",
+          "role": "Opening exchange, dawn notice, and active momentum",
+          "source_ref": "static/odinala/four-day-week/eke/emblem.svg"
+        }
+      ],
+      "deities": [
+        {
+          "name": "Anyanwụ / Amadịọha (regional)",
+          "domains": [
+            "solar/cosmic light",
+            "justice/authority"
+          ],
+          "notes": "Town-dependent; verify against EKE SHRINES, DEITIES, GODS, GODDESSES, ROLES, ETC.docx.",
+          "provenance_status": "archival_pending"
+        }
+      ],
+      "media": [
+        {
+          "asset_id": "eke-emblem",
+          "static_path": "odinala/four-day-week/eke/emblem.svg",
+          "alt_text": "Èkè market-day emblem and threshold motif",
+          "caption": "Emblem asset for Èkè (verify final motif caption).",
+          "source_ref": "static/odinala/four-day-week/eke/emblem.svg",
+          "license_status": "repo_local"
+        }
+      ],
+      "extended_sections": {
+        "market_and_social_function": "Opening Ahịa Èkè cadence, threshold announcements, and cross-corridor trade baselines.",
+        "proverbs_and_maxims": [],
+        "regional_variations": [
+          "Nsukka, Onitsha/Nri-Awka, and Owerri/Orlu comparisons pending elder attestation."
+        ],
+        "source_extract_ids": []
+      }
+    },
+    "orie": {
+      "slug": "orie",
+      "canonical_name": "Órìè",
+      "orthography_variants": [
+        "Orie",
+        "Oye"
+      ],
+      "elemental_role": "Mmiri · West (circulation, cleansing & mediation)",
+      "provenance_status": "community_draft",
+      "symbols": [
+        {
+          "name": "River Channel, Canoe & Water Vessel",
+          "role": "Circulation, trade corridors, cleansing, and mediation",
+          "source_ref": "static/odinala/four-day-week/orie/emblem.svg"
+        },
+        {
+          "name": "White Cloth & Pre-Prayer Bathing",
+          "role": "Purification, reconciliation, and sunset threshold framing",
+          "source_ref": "orie/ORIE RITUALS.docx"
+        }
+      ],
+      "deities": [
+        {
+          "name": "Urashi (Ụ́ràshị̀)",
+          "domains": [
+            "riverine",
+            "oath/basin guardianship"
+          ],
+          "provenance_status": "community_draft"
+        },
+        {
+          "name": "Imo (Ímò Ḿmírí)",
+          "domains": [
+            "riverine",
+            "fertility/justice"
+          ],
+          "provenance_status": "community_draft"
+        },
+        {
+          "name": "Otammiri (Ọ̀tá Ḿmírí)",
+          "domains": [
+            "riverine",
+            "Mbari/earth-water link"
+          ],
+          "provenance_status": "community_draft"
+        },
+        {
+          "name": "Omambala (Ọ́máḿbálá)",
+          "domains": [
+            "riverine",
+            "upper-basin settlement"
+          ],
+          "provenance_status": "community_draft"
+        },
+        {
+          "name": "Idemmili / Oshimmiri (regional)",
+          "domains": [
+            "waters",
+            "fertility/healing"
+          ],
+          "provenance_status": "archival_pending"
+        }
+      ],
+      "media": [
+        {
+          "asset_id": "orie-emblem",
+          "static_path": "odinala/four-day-week/orie/emblem.svg",
+          "alt_text": "Órìè water-vessel and circulation emblem",
+          "caption": "Emblem asset for Órìè (verify final motif caption).",
+          "source_ref": "static/odinala/four-day-week/orie/emblem.svg",
+          "license_status": "repo_local"
+        }
+      ],
+      "extended_sections": {
+        "market_and_social_function": "Mid-cycle exchange, reconciliation rites, and riverine/land access notes.",
+        "proverbs_and_maxims": [],
+        "regional_variations": [
+          "Ogwugwu and Amadịọha attributions vary across towns and require field corroboration."
+        ],
+        "source_extract_ids": []
+      }
+    },
+    "afo": {
+      "slug": "afo",
+      "canonical_name": "Àfọ̀",
+      "orthography_variants": [
+        "Afo",
+        "Afọ"
+      ],
+      "elemental_role": "Ala · North (earth, oath, sanction & harvest)",
+      "provenance_status": "community_draft",
+      "symbols": [
+        {
+          "name": "Royal Python (Eke)",
+          "role": "Sacred restraint, earth-bond, and non-harm sanction",
+          "source_ref": "project_direction_draft"
+        },
+        {
+          "name": "Earth, Kola & Ofo / Boundary Markers",
+          "role": "Agrarian stability, customary law, and communal covenants",
+          "source_ref": "static/odinala/four-day-week/afo/emblem.svg"
+        }
+      ],
+      "deities": [
+        {
+          "name": "Àlà (Ani)",
+          "domains": [
+            "earth",
+            "customary law (omenala)",
+            "fertility",
+            "oath/sanction"
+          ],
+          "provenance_status": "community_draft"
+        },
+        {
+          "name": "Èkwensụ",
+          "domains": [
+            "negotiation",
+            "warfare/conflict",
+            "mercantile friction",
+            "trickster"
+          ],
+          "notes": "Male figure associated with Àfọ̀ per project direction; flag precolonial ambiguity vs. missionary-era reinterpretation.",
+          "provenance_status": "community_draft"
+        }
+      ],
+      "media": [
+        {
+          "asset_id": "afo-emblem",
+          "static_path": "odinala/four-day-week/afo/emblem.svg",
+          "alt_text": "Àfọ̀ earth and harvest emblem",
+          "caption": "Emblem asset for Àfọ̀ (verify final motif caption).",
+          "source_ref": "static/odinala/four-day-week/afo/emblem.svg",
+          "license_status": "repo_local"
+        }
+      ],
+      "extended_sections": {
+        "market_and_social_function": "Ahịa Àfọ̀ agricultural produce flows, storage notes, and inter-community calendars.",
+        "proverbs_and_maxims": [],
+        "regional_variations": [
+          "Earth-shrine boundaries and seasonal harvest observances differ by town and clan."
+        ],
+        "source_extract_ids": []
+      }
+    },
+    "nkwo": {
+      "slug": "nkwo",
+      "canonical_name": "Ǹkwọ̀",
+      "orthography_variants": [
+        "Nkwo"
+      ],
+      "elemental_role": "Ikuku · South (closure, gathering & ancestral reckoning)",
+      "provenance_status": "community_draft",
+      "symbols": [
+        {
+          "name": "Hearth, Closing Gong & Crossroads",
+          "role": "Gathering, reckoning, breath/communication, and cycle completion",
+          "source_ref": "static/odinala/four-day-week/nkwo/emblem.svg"
+        }
+      ],
+      "deities": [
+        {
+          "name": "Ndị Ichie / Ancestral & Transitional Guardians",
+          "domains": [
+            "closure",
+            "lineage memory",
+            "communication"
+          ],
+          "provenance_status": "community_draft"
+        }
+      ],
+      "media": [
+        {
+          "asset_id": "nkwo-emblem",
+          "static_path": "odinala/four-day-week/nkwo/emblem.svg",
+          "alt_text": "Ǹkwọ̀ closure and crossroads emblem",
+          "caption": "Emblem asset for Ǹkwọ̀ (verify final motif caption).",
+          "source_ref": "static/odinala/four-day-week/nkwo/emblem.svg",
+          "license_status": "repo_local"
+        }
+      ],
+      "extended_sections": {
+        "market_and_social_function": "Closing-cycle trade, craft/boundary goods, and lineage-calendar transitions.",
+        "proverbs_and_maxims": [],
+        "regional_variations": [
+          "Town-specific invocation protocols require field verification before canonization."
+        ],
+        "source_extract_ids": []
+      }
+    }
+  },
   "eke": {
     "sections": {
       "rituals": {
@@ -41,6 +285,50 @@
           "Archive extracts are attached below; treat long-form synthesis drafts as working manuscripts pending peer review."
         ],
         "caveats": "Near-duplicate exports (such as .docx vs .txt spirituality drafts) are audited for coverage rather than counted as independent witnesses."
+      }
+    }
+  },
+  "orie": {
+    "sections": {
+      "rituals": {
+        "highlights": [
+          "Riverine and cleansing framing anchored in ORIE RITUALS.docx and ORIE, WATER IN IGBO SPIRITUALITY.docx.",
+          "Town-specific shrine custodianship and water-deity protocols require field verification."
+        ],
+        "notes": [
+          "Drafting entry for Órìè ritual sequencing; separate river-basin honors from pan-Igbo calendar summaries."
+        ],
+        "caveats": "Deity attributions (including Urashi, Imo, Otammiri, Omambala, Ogwugwu, and Amadịọha) vary across towns and clans."
+      },
+      "markets": {
+        "highlights": [
+          "Mapping Ahịa Órìè exchange cycles against neighboring Èkè, Àfọ̀, and Ǹkwọ̀ corridors.",
+          "Recording riverine/land access, goods specialization, and seasonal trade notes."
+        ],
+        "notes": [
+          "Pending cross-check against town market rosters and archival gazetteers."
+        ],
+        "caveats": "Market-day pairings and inter-community trade calendars vary regionally."
+      },
+      "gallery": {
+        "highlights": [
+          "Emblem asset: static/odinala/four-day-week/orie/emblem.svg.",
+          "Planned additions: water-vessel motifs, river-basin notes, and side-by-side four-day emblems."
+        ],
+        "notes": [
+          "Visual metadata is provisional until paired with verified motif captions."
+        ],
+        "caveats": "Iconographic pairings remain working references pending archival sign-off."
+      },
+      "sources": {
+        "highlights": [
+          "Grounded in orie/orie_main.txt, orie_water_second_in_igbo_marketday.odt, and SPIRITUAL SIGNIFICANCE OF ORIE.docx.",
+          "Cross-referenced with four_forces_combined.txt and EKE ORIE AFO NKWO.docx."
+        ],
+        "notes": [
+          "Archive extracts are attached below; audit .odt/.docx exports for coverage."
+        ],
+        "caveats": "Deity attributions and locality notes require field corroboration before canonization."
       }
     }
   },

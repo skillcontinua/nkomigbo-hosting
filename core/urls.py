@@ -7,7 +7,7 @@ from django.conf.urls.static import static
 from . import views_auth, views_sitemap
 from . import views as core_views
 from django.views.generic import TemplateView, RedirectView
-from subjects.views import FourDayWeekOverviewView
+from subjects.views import FourDayWeekOverviewView, FourDayElementOverviewView
 
 urlpatterns = [
     # Favicon and Landing
@@ -32,10 +32,10 @@ urlpatterns = [
 
     # Four-Day Week Master Overview & Individual Day Routes
     path('subjects/odinala/four-day-week/', FourDayWeekOverviewView.as_view(), name='four_day_week_overview'),
-    path('subjects/odinala/four-day-week/eke/', TemplateView.as_view(template_name="subjects/odinala/four_day_week/eke/eke_overview.html"), name='eke_overview'),
-    path('subjects/odinala/four-day-week/orie/', TemplateView.as_view(template_name="subjects/odinala/four_day_week/orie/orie_overview.html"), name='orie_overview'),
-    path('subjects/odinala/four-day-week/afo/', TemplateView.as_view(template_name="subjects/odinala/four_day_week/afo/afo_overview.html"), name='afo_overview'),
-    path('subjects/odinala/four-day-week/nkwo/', TemplateView.as_view(template_name="subjects/odinala/four_day_week/nkwo/nkwo_overview.html"), name='nkwo_overview'),
+    path('subjects/odinala/four-day-week/eke/', FourDayElementOverviewView.as_view(day_slug='eke'), name='eke_overview'),
+    path('subjects/odinala/four-day-week/orie/', FourDayElementOverviewView.as_view(day_slug='orie'), name='orie_overview'),
+    path('subjects/odinala/four-day-week/afo/', FourDayElementOverviewView.as_view(day_slug='afo'), name='afo_overview'),
+    path('subjects/odinala/four-day-week/nkwo/', FourDayElementOverviewView.as_view(day_slug='nkwo'), name='nkwo_overview'),
     path('subjects/', include(('subjects.urls', 'subjects'), namespace='subjects')),
 
     # Admin & Authentication

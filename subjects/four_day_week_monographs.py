@@ -1,6 +1,7 @@
 # C:\hosting\nkomigbo_hosting\subjects\four_day_week_monographs.py
 import json
 from pathlib import Path
+import unicodedata
 
 FOUR_DAY_MONOGRAPHS = {
     "eke": {
@@ -183,6 +184,44 @@ _SECTION_SUMMARIES = {
     "sources": "{label} archive index ({role}) maps to I:\\NKOMIGBO_FILES\\ODINALA\\four_day_week\\ files: {files_preview}.",
 }
 
+
+def _nfc(value: str) -> str:
+    return unicodedata.normalize("NFC", value) if isinstance(value, str) else value
+
+
+def load_element_enrichment(slug: str, enrichment_path: Path) -> dict:
+    key = (slug or "").lower()
+    default = {
+        "slug": key,
+        "canonical_name": _nfc(key.title()),
+        "orthography_variants": [],
+        "elemental_role": "",
+        "provenance_status": "unverified",
+        "symbols": [],
+        "deities": [],
+        "media": [],
+        "extended_sections": {
+            "market_and_social_function": "",
+            "proverbs_and_maxims": [],
+            "regional_variations": [],
+            "source_extract_ids": [],
+        },
+    }
+    if not enrichment_path.exists():
+        return default
+    payload = json.loads(enrichment_path.read_text(encoding="utf-8"))
+    raw = (payload.get("elements") or {}).get(key)
+    if not isinstance(raw, dict):
+        return default
+    merged = {**default, **raw}
+    merged["canonical_name"] = _nfc(merged["canonical_name"])
+    merged["extended_sections"] = {
+        **default["extended_sections"],
+        **(raw.get("extended_sections") or {}),
+    }
+    return merged
+
+
 _EXTRACTS_PATH = Path(__file__).with_name("four_day_source_extracts.json")
 if _EXTRACTS_PATH.exists():
     _extracts_by_day = json.loads(_EXTRACTS_PATH.read_text(encoding="utf-8"))
@@ -212,8 +251,12 @@ for _day, _meta in FOUR_DAY_SOURCE_MANIFEST.items():
 _ENRICHMENT_PATH = Path(__file__).with_name("four_day_monograph_enrichment.json")
 if _ENRICHMENT_PATH.exists():
     _enrichment = json.loads(_ENRICHMENT_PATH.read_text(encoding="utf-8"))
-    for _day, _day_cfg in _enrichment.items():
-        _day_sections = FOUR_DAY_MONOGRAPHS.get(_day, {}).get("sections", {})
+    for _day, _day_obj in FOUR_DAY_MONOGRAPHS.items():
+        _day_obj["enrichment"] = load_element_enrichment(_day, _ENRICHMENT_PATH)
+        _day_cfg = _enrichment.get(_day)
+        if not isinstance(_day_cfg, dict):
+            continue
+        _day_sections = _day_obj.get("sections", {})
         for _topic, _sec_cfg in _day_cfg.get("sections", {}).items():
             _target = _day_sections.get(_topic)
             if not isinstance(_target, dict):
