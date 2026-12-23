@@ -3,10 +3,11 @@
 {% load static %}
 
 {% block title %}{{ section.title }} — {{ day_data.day_label }} | Ǹkọ̀ mị̀ Ìgbò{% endblock %}
-{% include "subjects/odinala/four_day_week/_enrichment_block.html" %}
 
 {% block content %}
 <main class="container py-5" style="max-width: 980px;">
+  {% include "subjects/odinala/four_day_week/_enrichment_block.html" %}
+
   <nav aria-label="Breadcrumb" class="mb-3 small text-muted">
     <a href="/">Home</a> /
     <a href="/subjects/">Subjects</a> /
@@ -109,22 +110,20 @@
   {% endif %}
 
   {% if topic == "sources" and section.source_extracts %}
-    <section class="card mb-4 monograph-extracts">
-      <div class="card-body">
-        <h2 class="h5 mb-3">Verified Archive Extracts</h2>
-        <ul class="list-group list-group-flush">
-          {% for item in section.source_extracts %}
-            <li class="list-group-item px-0">
-              <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2">
-                <code class="fw-semibold">{{ item.file }}</code>
-                <span class="badge text-bg-light border text-dark">{{ item.chars }} chars</span>
-              </div>
-              {% if item.excerpt %}
-                <p class="small text-muted mt-1 mb-0">{{ item.excerpt }}</p>
-              {% endif %}
-            </li>
-          {% endfor %}
-        </ul>
+    <section class="mt-4 mb-4 monograph-extracts" aria-label="Verified Archive Extracts">
+      <h2 class="h4 fw-bold mb-3">Verified Archive Extracts</h2>
+      <div class="d-flex flex-column gap-3">
+        {% for item in section.source_extracts %}
+          <article class="border rounded-3 p-3 bg-light-subtle">
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+              <strong class="font-monospace small">{{ item.file|default:item.name }}</strong>
+              {% if item.chars %}<span class="badge text-bg-secondary">{{ item.chars }} chars</span>{% endif %}
+            </div>
+            {% if item.excerpt or item.preview %}
+              <p class="mb-0 small text-body-secondary">{{ item.excerpt|default:item.preview }}</p>
+            {% endif %}
+          </article>
+        {% endfor %}
       </div>
     </section>
   {% endif %}
