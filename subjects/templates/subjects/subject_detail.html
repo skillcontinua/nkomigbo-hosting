@@ -150,80 +150,232 @@
   </div>
 
   <div class="nk-nav-footer">
-    <strong>Quick Navigation:</strong>
-    <a href="/">Home</a> &bull;
-    <a href="/subjects/">All Subjects</a> &bull;
-    <a href="/community/">Community</a>
+    <span class="nk-quick-label">Quick Navigation</span>
+    <nav class="nk-quick-pills" aria-label="Quick Navigation">
+      <a class="nk-quick-pill" href="/">Home</a>
+      <a class="nk-quick-pill" href="/subjects/">All Subjects</a>
+      <a class="nk-quick-pill" href="/community/">Community</a>
+    </nav>
   </div>
 </div>
 
 {% if subject.slug == 'odinala' or subject.slug == 'spirituality' %}
 <section class="nk-cycles-section" aria-label="Ọdịnàlà Core Cycles">
   <style>
-    .nk-cycles-section { margin: 28px 0 20px; }
-    .nk-cycles-heading { font-size: 1.2rem; font-weight: 700; color: #06372b; margin: 0 0 14px; }
-    .nk-cycles-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+    .nk-quick-nav,
+    .nk-quick-pills {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+    .nk-quick-nav {
+      justify-content: space-between;
+      background: #f4f8f6;
+      border: 1px solid #d7e5df;
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin: 18px 0 26px;
+    }
+    .nk-quick-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #06372b;
+    }
+    .nk-quick-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: #ffffff;
+      border: 1px solid #c5d8d0;
+      color: #06372b;
+      font-size: 0.86rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background-color 0.16s ease, border-color 0.16s ease, transform 0.16s ease;
+    }
+    .nk-quick-pill:hover {
+      background: #0a4a3a;
+      border-color: #0a4a3a;
+      color: #ffffff;
+      transform: translateY(-1px);
+    }
+
+    .nk-cycles-section {
+      margin: 8px 0 28px;
+      padding: 24px;
+      border-radius: 16px;
+      background: linear-gradient(180deg, #f7faf8 0%, #ffffff 100%);
+      border: 1px solid #d3e2dc;
+    }
+    .nk-cycles-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 8px 16px;
+      margin-bottom: 18px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #e2ece8;
+    }
+    .nk-cycles-heading {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #06372b;
+      margin: 0;
+      letter-spacing: -0.01em;
+    }
+    .nk-cycles-subtitle {
+      font-size: 0.88rem;
+      color: #4b5563;
+      margin: 0;
+    }
+    .nk-cycles-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 18px;
+    }
     .nk-cycle-card {
       background: #ffffff;
       border: 1px solid #d1e0da;
       border-top: 4px solid #0a4a3a;
-      border-radius: 12px;
-      padding: 20px;
+      border-radius: 14px;
+      padding: 22px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 14px;
-      box-shadow: 0 2px 8px rgba(6, 55, 43, 0.05);
+      gap: 16px;
+      box-shadow: 0 4px 14px rgba(6, 55, 43, 0.05);
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
     }
-    .nk-cycle-kicker { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #11614c; margin-bottom: 4px; }
-    .nk-cycle-title { font-size: 1.1rem; font-weight: 700; color: #06372b; margin: 0 0 6px; }
-    .nk-cycle-copy { font-size: 0.92rem; color: #374151; margin: 0; line-height: 1.5; }
-    .nk-cycle-subs { display: flex; flex-wrap: wrap; gap: 8px 12px; font-size: 0.85rem; }
-    .nk-cycle-subs a { color: #0a4a3a; font-weight: 600; text-decoration: none; }
-    .nk-cycle-subs a:hover { text-decoration: underline; }
-    .nk-cycle-cta {
+    .nk-cycle-card--lunar {
+      border-top-color: #b45309;
+    }
+    .nk-cycle-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(6, 55, 43, 0.1);
+      border-color: #9cb9ae;
+    }
+    .nk-cycle-kicker {
       display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #0a4a3a;
+      background: #eaf4f0;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .nk-cycle-card--lunar .nk-cycle-kicker {
+      color: #92400e;
+      background: #fef3c7;
+    }
+    .nk-cycle-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #06372b;
+      margin: 0 0 8px;
+    }
+    .nk-cycle-copy {
+      font-size: 0.92rem;
+      color: #374151;
+      margin: 0;
+      line-height: 1.55;
+    }
+    .nk-cycle-subs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-top: 12px;
+      border-top: 1px solid #edf3f0;
+    }
+    .nk-cycle-chip {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #06372b;
+      background: #f4f8f6;
+      border: 1px solid #d7e5df;
+      padding: 4px 10px;
+      border-radius: 8px;
+      text-decoration: none;
+    }
+    .nk-cycle-chip:hover {
+      background: #e3efe9;
+      color: #06372b;
+    }
+    .nk-cycle-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
       align-self: flex-start;
       background: #0a4a3a;
       color: #ffffff;
-      padding: 8px 16px;
+      padding: 9px 16px;
       border-radius: 999px;
       font-size: 0.88rem;
       font-weight: 600;
       text-decoration: none;
+      transition: background-color 0.16s ease;
     }
-    .nk-cycle-cta:hover { background: #06372b; color: #ffffff; }
+    .nk-cycle-cta:hover {
+      background: #06372b;
+      color: #ffffff;
+    }
+    .nk-cycle-card--lunar .nk-cycle-cta {
+      background: #92400e;
+    }
+    .nk-cycle-card--lunar .nk-cycle-cta:hover {
+      background: #78350f;
+    }
   </style>
-  <h2 class="nk-cycles-heading">Core Cycles &amp; Calendars</h2>
+
+  <div class="nk-cycles-header">
+    <div>
+      <h2 class="nk-cycles-heading">Core Cycles &amp; Calendars</h2>
+      <p class="nk-cycles-subtitle">
+        Explore elemental market-day monographs or naked-eye lunar observation and its sub-pages.
+      </p>
+    </div>
+  </div>
+
   <div class="nk-cycles-grid">
     <article class="nk-cycle-card">
       <div>
-        <div class="nk-cycle-kicker">Four-Day Elemental Cycle</div>
+        <span class="nk-cycle-kicker">Four-Day Elemental Cycle</span>
         <h3 class="nk-cycle-title">Four-Day Week (Ìzù)</h3>
         <p class="nk-cycle-copy">
           Explore Èkè, Órìè, Àfọ̀, and Ǹkwọ̀ monographs, market corridors, rituals, and verified archive extracts.
         </p>
       </div>
-      <div class="nk-cycle-subs">
-        <a href="/subjects/odinala/four-day-week/eke/">Èkè</a>
-        <a href="/subjects/odinala/four-day-week/orie/">Órìè</a>
-        <a href="/subjects/odinala/four-day-week/afo/">Àfọ̀</a>
-        <a href="/subjects/odinala/four-day-week/nkwo/">Ǹkwọ̀</a>
+      <div>
+        <div class="nk-cycle-subs" aria-label="Market day monographs">
+          <a class="nk-cycle-chip" href="/subjects/odinala/four-day-week/eke/">Èkè</a>
+          <a class="nk-cycle-chip" href="/subjects/odinala/four-day-week/orie/">Órìè</a>
+          <a class="nk-cycle-chip" href="/subjects/odinala/four-day-week/afo/">Àfọ̀</a>
+          <a class="nk-cycle-chip" href="/subjects/odinala/four-day-week/nkwo/">Ǹkwọ̀</a>
+        </div>
       </div>
       <a class="nk-cycle-cta" href="/subjects/odinala/four-day-week/">Open Four-Day Week &rarr;</a>
     </article>
 
-    <article class="nk-cycle-card">
+    <article class="nk-cycle-card nk-cycle-card--lunar">
       <div>
-        <div class="nk-cycle-kicker">Naked-Eye Lunar Standard</div>
+        <span class="nk-cycle-kicker">Naked-Eye Lunar Standard</span>
         <h3 class="nk-cycle-title">Moon Phases &amp; Ọnwa</h3>
         <p class="nk-cycle-copy">
           Track the 8 naked-eye lunar stages alongside economic, commercial, social, and spiritual deliberations.
         </p>
       </div>
-      <div class="nk-cycle-subs">
-        <a href="/subjects/odinala/moon-phases/significance/">Significance</a>
-        <a href="/subjects/odinala/moon-phases/vocations/">Vocations</a>
+      <div>
+        <div class="nk-cycle-subs" aria-label="Moon phases sub-pages">
+          <a class="nk-cycle-chip" href="/subjects/odinala/moon-phases/significance/">Significance</a>
+          <a class="nk-cycle-chip" href="/subjects/odinala/moon-phases/vocations/">Vocations</a>
+        </div>
       </div>
       <a class="nk-cycle-cta" href="/subjects/odinala/moon-phases/">Open Moon Phases &rarr;</a>
     </article>
