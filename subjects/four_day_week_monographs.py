@@ -98,7 +98,39 @@ FOUR_DAY_MONOGRAPHS = {
             "rituals": {"title": "Ritual & Shrine Notes", "status": "Draft", "summary": "Observances and kola/libation context."},
             "markets": {"title": "Market & Trade Geography", "status": "In Progress", "summary": "Ahịa Àfọ̀ corridors."},
             "gallery": {"title": "Visual Gallery & Symbols", "status": "In Progress", "summary": "Earth/kola emblem and diacritic notes."},
-            "sources": {"title": "Primary Sources", "status": "Draft", "summary": "Archival excerpts and bibliography."},
+            "sources": {
+                "title": "Primary Sources",
+                "status": "Draft",
+                "summary": "Archival excerpts and bibliography.",
+                "source_extracts": [
+                    {
+                        "file": "ODINALA.docx",
+                        "chars": 13236,
+                        "excerpt": (
+                            "ODINALA Odinala is not a religion, it is spirituality. It doesn't prosythelise, "
+                            "doesn't look for converts, doesn't have bigotry. Informs you about do's and don'ts "
+                            "with the resulting consequences. It is more of esoterism. The 4-day-week represent "
+                            "the 4 elements of Nature. Eke is fire, Orie is water, Afo is earth, Nkwo is air. "
+                            "They also represent the 4 cardinal points East, West, North and South. The months "
+                            "follow the moon. Igbos have no other words for month and moon. Both are called onwa "
+                            "in Igbo. Igbo believe is in quarternity as opposed to trinity. The quarternity is in "
+                            "Eke, ORIE, AFO, Nkwo."
+                        ),
+                    },
+                    {
+                        "file": "FOUR FOLDS AFRICAN RELIGION.docx",
+                        "chars": 15882,
+                        "excerpt": (
+                            "FOUR FOLDS AFRICAN RELIGION How do other African traditions view quaternity Several "
+                            "African traditions give sacred importance to fourfold patterns, but there is no single "
+                            "African doctrine of quaternity. Depending on the tradition, four may organise the "
+                            "directions of the world, the stages of life, the movement of the sun, or primordial "
+                            "conditions of creation. These are meaningful parallels to Igbo fourfold cosmology, "
+                            "but they are not all versions of Eke-fire, Orie-water, Afọ-earth, and Nkwọ-air."
+                        ),
+                    },
+                ],
+            },
         },
     },
     "nkwo": {
@@ -222,13 +254,31 @@ def load_element_enrichment(slug: str, enrichment_path: Path) -> dict:
     return merged
 
 
+def _merge_source_extracts(existing: list, incoming: list) -> list:
+    merged = []
+    seen = set()
+    for entry in (existing or []) + (incoming or []):
+        if not isinstance(entry, dict):
+            continue
+        key = entry.get("file") or json.dumps(entry, sort_keys=True, ensure_ascii=False)
+        if key in seen:
+            continue
+        seen.add(key)
+        merged.append(entry)
+    return merged
+
+
 _EXTRACTS_PATH = Path(__file__).with_name("four_day_source_extracts.json")
 if _EXTRACTS_PATH.exists():
     _extracts_by_day = json.loads(_EXTRACTS_PATH.read_text(encoding="utf-8"))
     for _day, _entries in _extracts_by_day.items():
         _day_obj = FOUR_DAY_MONOGRAPHS.get(_day)
         if _day_obj and "sources" in _day_obj.get("sections", {}):
-            _day_obj["sections"]["sources"]["source_extracts"] = _entries
+            _sec = _day_obj["sections"]["sources"]
+            _sec["source_extracts"] = _merge_source_extracts(
+                _sec.get("source_extracts"),
+                _entries,
+            )
 
 for _day, _meta in FOUR_DAY_SOURCE_MANIFEST.items():
     _day_obj = FOUR_DAY_MONOGRAPHS.get(_day)
