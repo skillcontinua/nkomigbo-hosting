@@ -157,21 +157,77 @@
   </div>
 </div>
 
-<section class="border rounded-3 p-4 mb-4" aria-label="Ọdịnàlà Core Cycles">
-<div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
-<h2 class="h5 mb-0">Core Cycles &amp; Calendars</h2>
-<div class="d-flex flex-wrap gap-2">
-  <a class="btn btn-sm btn-outline-primary" href="/subjects/odinala/four-day-week/">Four-Day Week (Ìzù)</a>
-  <a class="btn btn-sm btn-outline-primary" href="/subjects/odinala/moon-phases/">Moon Phases &amp; Ọnwa</a>
-</div>
-</div>
-<p class="small text-muted mb-2">
-Explore elemental market-day monographs or naked-eye lunar observation and its sub-pages.
-</p>
-<div class="d-flex flex-wrap gap-2 small">
-<a href="/subjects/odinala/moon-phases/significance/">Significance</a>
-<span class="text-muted">·</span>
-<a href="/subjects/odinala/moon-phases/vocations/">Vocations</a>
-</div>
+{% if subject.slug == 'odinala' or subject.slug == 'spirituality' %}
+<section class="nk-cycles-section" aria-label="Ọdịnàlà Core Cycles">
+  <style>
+    .nk-cycles-section { margin: 28px 0 20px; }
+    .nk-cycles-heading { font-size: 1.2rem; font-weight: 700; color: #06372b; margin: 0 0 14px; }
+    .nk-cycles-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+    .nk-cycle-card {
+      background: #ffffff;
+      border: 1px solid #d1e0da;
+      border-top: 4px solid #0a4a3a;
+      border-radius: 12px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      box-shadow: 0 2px 8px rgba(6, 55, 43, 0.05);
+    }
+    .nk-cycle-kicker { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #11614c; margin-bottom: 4px; }
+    .nk-cycle-title { font-size: 1.1rem; font-weight: 700; color: #06372b; margin: 0 0 6px; }
+    .nk-cycle-copy { font-size: 0.92rem; color: #374151; margin: 0; line-height: 1.5; }
+    .nk-cycle-subs { display: flex; flex-wrap: wrap; gap: 8px 12px; font-size: 0.85rem; }
+    .nk-cycle-subs a { color: #0a4a3a; font-weight: 600; text-decoration: none; }
+    .nk-cycle-subs a:hover { text-decoration: underline; }
+    .nk-cycle-cta {
+      display: inline-block;
+      align-self: flex-start;
+      background: #0a4a3a;
+      color: #ffffff;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .nk-cycle-cta:hover { background: #06372b; color: #ffffff; }
+  </style>
+  <h2 class="nk-cycles-heading">Core Cycles &amp; Calendars</h2>
+  <div class="nk-cycles-grid">
+    <article class="nk-cycle-card">
+      <div>
+        <div class="nk-cycle-kicker">Four-Day Elemental Cycle</div>
+        <h3 class="nk-cycle-title">Four-Day Week (Ìzù)</h3>
+        <p class="nk-cycle-copy">
+          Explore Èkè, Órìè, Àfọ̀, and Ǹkwọ̀ monographs, market corridors, rituals, and verified archive extracts.
+        </p>
+      </div>
+      <div class="nk-cycle-subs">
+        <a href="/subjects/odinala/four-day-week/eke/">Èkè</a>
+        <a href="/subjects/odinala/four-day-week/orie/">Órìè</a>
+        <a href="/subjects/odinala/four-day-week/afo/">Àfọ̀</a>
+        <a href="/subjects/odinala/four-day-week/nkwo/">Ǹkwọ̀</a>
+      </div>
+      <a class="nk-cycle-cta" href="/subjects/odinala/four-day-week/">Open Four-Day Week &rarr;</a>
+    </article>
+
+    <article class="nk-cycle-card">
+      <div>
+        <div class="nk-cycle-kicker">Naked-Eye Lunar Standard</div>
+        <h3 class="nk-cycle-title">Moon Phases &amp; Ọnwa</h3>
+        <p class="nk-cycle-copy">
+          Track the 8 naked-eye lunar stages alongside economic, commercial, social, and spiritual deliberations.
+        </p>
+      </div>
+      <div class="nk-cycle-subs">
+        <a href="/subjects/odinala/moon-phases/significance/">Significance</a>
+        <a href="/subjects/odinala/moon-phases/vocations/">Vocations</a>
+      </div>
+      <a class="nk-cycle-cta" href="/subjects/odinala/moon-phases/">Open Moon Phases &rarr;</a>
+    </article>
+  </div>
 </section>
+{% endif %}
 {% endblock %}
