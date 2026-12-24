@@ -30,6 +30,11 @@ urlpatterns = [
         name='moon_phases_vocations',
     ),
     path(
+        'odinala/moon_phases/',
+        RedirectView.as_view(pattern_name='subjects:moon_phases_overview', permanent=True),
+        name='odinala_moon_phases_redirect',
+    ),
+    path(
         'moon_phases/',
         RedirectView.as_view(pattern_name='subjects:moon_phases_overview', permanent=True),
         name='moon_phases_redirect',
