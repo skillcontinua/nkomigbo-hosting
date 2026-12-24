@@ -11,3 +11,7 @@ venv/
 *.BACKUP*
 TRANSFER*.py
 backup_*
+
+subjects/_next_archive_manifest.json
+subjects/_manifest_*.json
+subjects/_archive_review_preview.json
