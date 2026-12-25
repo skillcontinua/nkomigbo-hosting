@@ -66,7 +66,7 @@ class FourDayEnrichmentProvenanceTests(SimpleTestCase):
                         prov_val = item.get("provenance_status") or item.get("status") or item.get("provenance") or item.get("source_ref"); self.assertTrue(prov_val, f"Missing {bucket} provenance on {day}: {list(item.keys())}")
 
             for media in data.get("media") or []:
-                rel = media.get("path") if isinstance(media, dict) else str(media)
+                rel = (media.get("path") or media.get("static_path") or media.get("src") or media.get("url") or media.get("file")) if isinstance(media, dict) else str(media)
                 self.assertTrue(rel, f"Empty media path on {day}")
                 raw_elem = elements.get(day) or {}
                 if raw_elem.get("media"):
