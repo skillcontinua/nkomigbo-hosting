@@ -34,3 +34,37 @@ class SubjectAliasRoutingTests(TestCase):
         valid_lineage = {"documented_igbo", "diaspora_contested", "unverified_claim"}
         for entry in entries:
             self.assertIn(entry.get("lineage_status"), valid_lineage)
+
+    def test_persons_hub_renders_registry_cards_and_caveats(self):
+        from unittest.mock import patch
+        from subjects.models import Subject
+
+        Subject.objects.get_or_create(slug="persons", defaults={"name": "Persons", "is_public": True})
+        fake_entries = [
+            {
+                "person_slug": "olaudah-equiano",
+                "canonical_name": "Olaudah Equiano",
+                "lifespan": "c. 1745–1797",
+                "lineage_status": "documented_igbo",
+                "lineage_label": "Documented Igbo",
+                "is_caveated": False,
+                "summary": "Documented entry.",
+                "images": [],
+            },
+            {
+                "person_slug": "bussa-barbados-1816",
+                "canonical_name": "Bussa",
+                "lifespan": "d. 1816",
+                "lineage_status": "diaspora_contested",
+                "lineage_label": "Diaspora / Contested",
+                "is_caveated": True,
+                "summary": "Contested entry.",
+                "images": [],
+            },
+        ]
+        with patch("subjects.persons_registry.load_persons_registry", return_value=fake_entries):
+            resp = self.client.get("/subjects/persons/")
+        self.assertEqual(resp.status_code, 200)
+        self.assertContains(resp, "Persons Registry (2)")
+        self.assertContains(resp, "Diaspora / Contested")
+        self.assertContains(resp, "Archive note:")
