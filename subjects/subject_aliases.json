@@ -4,7 +4,20 @@
     "language2": "lang2"
   },
   "distinct_hubs_kept": {
-    "people": "Collective identity, geography, subgroups, and fraternity",
-    "persons": "Historical biographies, statesmen, abolitionists, and thinkers"
+    "people": {
+      "role": "Collective history and identity of Ndị Igbo",
+      "archive_folders": ["IGBO_PEOPLE", "IGBO"],
+      "cadence": "periodic"
+    },
+    "persons": {
+      "role": "Individual Igbo figures from Gustavus Vassa (Olaudah Equiano) to Chimamanda and contemporaries",
+      "archive_folders": ["IGBO_PEOPLE"],
+      "cadence": "ever_expanding"
+    },
+    "history": {
+      "role": "Igbo, Ìsụàma, riverine Igbo, and politically fragmented Igbo communities across Nigerian states and abroad",
+      "archive_folders": ["IGBO_HISTORY", "BIAFRA", "POGROM", "NIGERIA"],
+      "cadence": "periodic"
+    }
   }
 }
