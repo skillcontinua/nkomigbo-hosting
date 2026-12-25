@@ -15,3 +15,5 @@ backup_*
 subjects/_next_archive_manifest.json
 subjects/_manifest_*.json
 subjects/_archive_review_preview.json
+subjects/_element_enrichment_staging.json
+subjects/_subject_automation_triage.json

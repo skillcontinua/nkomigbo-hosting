@@ -41,3 +41,34 @@ class FourDayWeekTemplateTests(TestCase):
                     self.assertIn("Verified Archive Extracts", html)
                 else:
                     self.assertNotIn("Verified Archive Extracts", html)
+
+class FourDayEnrichmentProvenanceTests(SimpleTestCase):
+    def test_element_enrichment_nfc_provenance_and_media(self):
+        import json
+        import pathlib
+        import unicodedata
+        from subjects.four_day_week_monographs import load_element_enrichment
+
+        path = pathlib.Path(__file__).resolve().parent / "four_day_monograph_enrichment.json"
+        if not path.exists():
+            self.skipTest("four_day_monograph_enrichment.json not found")
+
+        payload = json.loads(path.read_text(encoding="utf-8"))
+        elements = payload.get("elements") or {}
+        for day in ("eke", "orie", "afo", "nkwo"):
+            data = load_element_enrichment(day, path)
+            self.assertEqual(data["canonical_name"], unicodedata.normalize("NFC", data["canonical_name"]))
+            self.assertTrue(data.get("provenance_status"), f"Missing provenance_status for {day}")
+
+            for bucket in ("deities", "symbols"):
+                for item in data.get(bucket) or []:
+                    if isinstance(item, dict):
+                        self.assertTrue(item.get("provenance_status"), f"Missing {bucket} provenance on {day}")
+
+            for media in data.get("media") or []:
+                rel = media.get("path") if isinstance(media, dict) else str(media)
+                self.assertTrue(rel, f"Empty media path on {day}")
+                raw_elem = elements.get(day) or {}
+                if raw_elem.get("media"):
+                    static_candidate = pathlib.Path(__file__).resolve().parent.parent / "static" / rel.lstrip("/")
+                    self.assertTrue(static_candidate.exists(), f"Missing static media for {day}: {rel}")
