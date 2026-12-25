@@ -183,7 +183,7 @@ def subject_list(request):
 
 
 def subject_detail(request, subject_slug):
-    alias_resp = redirect_subject_alias_if_needed(request, subject_slug, url_name="subject_detail")
+    alias_resp = redirect_subject_alias_if_needed(request, subject_slug)
     if alias_resp is not None:
         return alias_resp
 
