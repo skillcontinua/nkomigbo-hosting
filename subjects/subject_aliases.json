@@ -1,0 +1,10 @@
+{
+  "aliases": {
+    "esoteric": "esoterism",
+    "language2": "lang2",
+    "persons": "people"
+  },
+  "review_required": [
+    "persons -> people (verify 5/5 page overlap before issuing 301 redirect)"
+  ]
+}
