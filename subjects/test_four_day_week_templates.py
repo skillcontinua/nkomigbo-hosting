@@ -1,5 +1,5 @@
 # C:\hosting\nkomigbo_hosting\subjects\test_four_day_week_templates.py
-from django.test import Client, TestCase
+from django.test import Client, SimpleTestCase, TestCase
 
 from subjects.four_day_week_monographs import FOUR_DAY_MONOGRAPHS
 
