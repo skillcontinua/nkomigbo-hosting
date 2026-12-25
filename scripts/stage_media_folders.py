@@ -8,7 +8,7 @@ import unicodedata
 MEDIA_ROOT = pathlib.Path(r"media\images")
 STATIC_SUBJECTS = pathlib.Path(r"static\subjects")
 MANIFEST_OUT = pathlib.Path(r"subjects\_manifests\media_folders_manifest.json")
-EXTS = {".png", ".jpg", ".jpeg", ".webp", ".svg", ".gif", ".avif"}
+EXTS = {".png", ".jpg", ".jpeg", ".jfif", ".webp", ".svg", ".gif", ".avif"}
 
 def nfc(s: str) -> str:
     return unicodedata.normalize("NFC", s).strip()
