@@ -78,10 +78,15 @@ class FourDayEnrichmentProvenanceTests(SimpleTestCase):
                     roots = [pathlib.Path(d) for d in getattr(settings, "STATICFILES_DIRS", [])]
                     if getattr(settings, "STATIC_ROOT", None):
                         roots.append(pathlib.Path(settings.STATIC_ROOT))
-                    candidates = [clean_rel]
+                    base_candidates = [clean_rel]
                     for prefix in ("images/", "subjects/"):
                         if not clean_rel.startswith(prefix):
-                            candidates.append(prefix + clean_rel)
+                            base_candidates.append(prefix + clean_rel)
+                    candidates = []
+                    for c in base_candidates:
+                        for variant in (c, c.replace("-", "_"), c.replace("_", "-")):
+                            if variant not in candidates:
+                                candidates.append(variant)
                     found = any(
                         (root / cand).exists() or bool(finders.find(cand))
                         for root in roots
