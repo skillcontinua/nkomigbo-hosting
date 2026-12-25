@@ -189,9 +189,15 @@ def subject_detail(request, subject_slug):
 
     subject = get_object_or_404(Subject, slug=subject_slug)
     pages = subject.pages.filter(is_published=True).order_by('order')
+    person_entries = []
+    if subject.slug == 'persons':
+        from subjects.persons_registry import load_persons_registry
+        person_entries = load_persons_registry()
     return render(request, 'subjects/subject_detail.html', {
         'subject': subject,
         'pages': pages,
+        'person_entries': person_entries,
+        'registry_available': bool(person_entries),
     })
 
 
