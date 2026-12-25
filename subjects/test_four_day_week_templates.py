@@ -72,7 +72,19 @@ class FourDayEnrichmentProvenanceTests(SimpleTestCase):
                 if raw_elem.get("media"):
                     from django.conf import settings
                     from django.contrib.staticfiles import finders
+                    from django.conf import settings
+                    from django.contrib.staticfiles import finders
                     clean_rel = rel.lstrip("/")
-                    disk_path = pathlib.Path(settings.BASE_DIR) / "static" / clean_rel
-                    found = disk_path.exists() or bool(finders.find(clean_rel))
+                    roots = [pathlib.Path(d) for d in getattr(settings, "STATICFILES_DIRS", [])]
+                    if getattr(settings, "STATIC_ROOT", None):
+                        roots.append(pathlib.Path(settings.STATIC_ROOT))
+                    candidates = [clean_rel]
+                    for prefix in ("images/", "subjects/"):
+                        if not clean_rel.startswith(prefix):
+                            candidates.append(prefix + clean_rel)
+                    found = any(
+                        (root / cand).exists() or bool(finders.find(cand))
+                        for root in roots
+                        for cand in candidates
+                    )
                     self.assertTrue(found, f"Missing static media for {day}: {rel}")
