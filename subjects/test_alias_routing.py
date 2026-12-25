@@ -17,6 +17,9 @@ class SubjectAliasRoutingTests(TestCase):
         self.assertEqual(r_lang["Location"], "/subjects/lang2/")
 
     def test_people_and_persons_remain_distinct_hubs(self):
+        from subjects.models import Subject
+        Subject.objects.get_or_create(slug="people", defaults={"name": "People", "is_public": True})
+        Subject.objects.get_or_create(slug="persons", defaults={"name": "Persons", "is_public": True})
         self.assertEqual(self.client.get("/subjects/people/").status_code, 200)
         self.assertEqual(self.client.get("/subjects/persons/").status_code, 200)
 
