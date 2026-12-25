@@ -9,6 +9,8 @@ from django.views.decorators.http import require_POST
 from django.views.generic import TemplateView
 from .four_day_week_monographs import FOUR_DAY_MONOGRAPHS
 from .models import Subject, Page, MonographOrder
+from subjects.alias_routing import redirect_subject_alias_if_needed
+
 from .moon_phases_odinala import (
     MOON_PHASE_LIST,
     MOON_PHASES,
@@ -181,6 +183,10 @@ def subject_list(request):
 
 
 def subject_detail(request, subject_slug):
+    alias_resp = redirect_subject_alias_if_needed(request, subject_slug, url_name="subject_detail")
+    if alias_resp is not None:
+        return alias_resp
+
     subject = get_object_or_404(Subject, slug=subject_slug)
     pages = subject.pages.filter(is_published=True).order_by('order')
     return render(request, 'subjects/subject_detail.html', {
