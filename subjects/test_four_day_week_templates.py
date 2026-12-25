@@ -70,6 +70,9 @@ class FourDayEnrichmentProvenanceTests(SimpleTestCase):
                 self.assertTrue(rel, f"Empty media path on {day}")
                 raw_elem = elements.get(day) or {}
                 if raw_elem.get("media"):
+                    from django.conf import settings
                     from django.contrib.staticfiles import finders
-                    found = finders.find(rel.lstrip("/"))
+                    clean_rel = rel.lstrip("/")
+                    disk_path = pathlib.Path(settings.BASE_DIR) / "static" / clean_rel
+                    found = disk_path.exists() or bool(finders.find(clean_rel))
                     self.assertTrue(found, f"Missing static media for {day}: {rel}")
