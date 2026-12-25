@@ -491,27 +491,5 @@
     </article>
   </div>
 </section>
-
-{% if subject.slug == 'art' and art_collections %}
-  <section class="art-collections">
-    {% for group in art_collections %}
-      <div class="art-collection">
-        <h2>{{ group.collection_title }}</h2>
-        <div class="art-grid">
-          {% for item in group.items %}
-            {% if item.exists_on_disk %}
-              <figure>
-                {% with item.static_url_path as asset_path %}
-                  <img src="{% static asset_path %}" alt="{{ group.collection_title }} asset" loading="lazy">
-                {% endwith %}
-                <figcaption>{{ item.rel }} ({{ item.provenance_status }})</figcaption>
-              </figure>
-            {% endif %}
-          {% endfor %}
-        </div>
-      </div>
-    {% endfor %}
-  </section>
-{% endif %}
 {% endif %}
 {% endblock %}
