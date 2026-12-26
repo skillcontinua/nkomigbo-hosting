@@ -1,0 +1,725 @@
+{
+  "subject_slug": "persons",
+  "mode": "append_only_registry",
+  "span": "Atlantic diaspora, resistance struggles, politics, and letters (Equiano/Bussa to Chimamanda and contemporaries)",
+  "entries": [
+    {
+      "person_slug": "olaudah-equiano",
+      "canonical_name": "Olaudah Equiano (Gustavus Vassa)",
+      "alternate_names": [
+        "Gustavus Vassa"
+      ],
+      "lifespan": "c. 1745–1797",
+      "era": "18th-century Atlantic & abolition",
+      "summary": "Draft entry: witness to 18th-century Igbo society, abolitionist writer, and autobiographer.",
+      "linked_page_slug": "olaudah-equiano-and-early-igbo-autobiography",
+      "archive_refs": [
+        {
+          "folder": "IGBO_PEOPLE",
+          "rel": "ALAUDA EQUIANO & ABOLITION - Copy.docx",
+          "sha256_12": "90b646be28d3"
+        },
+        {
+          "folder": "IGBO_PEOPLE",
+          "rel": "DAUGHTERS OF OLAUDA EQUIANO - Copy.docx",
+          "sha256_12": "9db58eb38f09"
+        },
+        {
+          "folder": "IGBO_PEOPLE",
+          "rel": "OLAUDA EQUIANO.docx",
+          "sha256_12": "136719e0a49e"
+        },
+        {
+          "folder": "IGBO_PEOPLE",
+          "rel": "WHAT HAPPENED TO OLAUDA EQUIANO.docx",
+          "sha256_12": "043539084498"
+        }
+      ],
+      "provenance_status": "seeded_draft",
+      "verified_by": "theo_seed",
+      "verified_at": "2026-12-25",
+      "strands": [
+        "abolition_diaspora",
+        "letters_arts"
+      ],
+      "lineage_status": "documented_igbo",
+      "media": [
+        {
+          "source_media_rel": "persn/vassa.jpg",
+          "sha256_12": "3a7dd292380c",
+          "provenance_status": "staged_unverified"
+        }
+      ]
+    },
+    {
+      "person_slug": "jaja-of-opobo",
+      "canonical_name": "King Jaja of Opobo",
+      "alternate_names": [
+        "Jubo Jubogha"
+      ],
+      "lifespan": "1821–1891",
+      "era": "19th-century Niger Delta sovereignty",
+      "summary": "Draft entry: merchant-king and anti-imperial strategist of Opobo.",
+      "linked_page_slug": "ja-ja-of-opobo-and-palm-oil-sovereignty",
+      "archive_refs": [
+        {
+          "folder": "IGBO_PEOPLE",
+          "rel": "JAJA & EUROPEAN TRADERS - Copy.docx",
+          "sha256_12": "9dd8c759dbe7"
+        },
+        {
+          "folder": "IGBO_PEOPLE",
+          "rel": "JAJA OF OPOBO.docx",
+          "sha256_12": "a836b8b878fe"
+        },
+        {
+          "folder": "IGBO_PEOPLE",
+          "rel": "JAJA TRIAL - Copy.docx",
+          "sha256_12": "e38a9024cb6a"
+        },
+        {
+          "folder": "IGBO_PEOPLE",
+          "rel": "JAJA VS BONNY OIL TRADE.docx",
+          "sha256_12": "c9900a622883"
+        },
+        {
+          "folder": "IGBO_PEOPLE",
+          "rel": "JAJA VS OKO JUMBO.docx",
+          "sha256_12": "74d960d46e57"
+        },
+        {
+          "folder": "IGBO_PEOPLE",
+          "rel": "JAJA’S KIDNAP.docx",
+          "sha256_12": "31bc6da876d6"
+        },
+        {
+          "folder": "IGBO_PEOPLE",
+          "rel": "JOHNSTON & JAJA.docx",
+          "sha256_12": "847381eec58a"
+        },
+        {
+          "folder": "IGBO_PEOPLE",
+          "rel": "JOHNSTON MEMOIR ON JAJA.docx",
+          "sha256_12": "cd25ace60e53"
+        }
+      ],
+      "provenance_status": "seeded_draft",
+      "verified_by": "theo_seed",
+      "verified_at": "2026-12-25",
+      "strands": [
+        "resistance_struggles",
+        "politics_statecraft"
+      ],
+      "lineage_status": "documented_igbo",
+      "media": [
+        {
+          "source_media_rel": "persn/jaja.jpg",
+          "sha256_12": "f2dbd78a3f2a",
+          "provenance_status": "staged_unverified"
+        },
+        {
+          "source_media_rel": "persn/jaja_juju.jpg",
+          "sha256_12": "722a83d060ce",
+          "provenance_status": "staged_unverified"
+        },
+        {
+          "source_media_rel": "persn/jaja_regalia.jpg",
+          "sha256_12": "722a83d060ce",
+          "provenance_status": "staged_unverified"
+        }
+      ]
+    },
+    {
+      "person_slug": "nnamdi-azikiwe",
+      "canonical_name": "Nnamdi Azikiwe",
+      "alternate_names": [
+        "Zik of Africa"
+      ],
+      "lifespan": "1904–1996",
+      "era": "Independence & First Republic statesman",
+      "summary": "Draft entry: nationalist journalist, statesman, and independence vanguard figure.",
+      "linked_page_slug": "azikiwe-mbonu-ojike-and-eyo-ita",
+      "archive_refs": [],
+      "provenance_status": "seeded_draft",
+      "verified_by": "theo_seed",
+      "verified_at": "2026-12-25",
+      "strands": [
+        "politics_statecraft",
+        "resistance_struggles"
+      ],
+      "lineage_status": "documented_igbo",
+      "media": []
+    },
+    {
+      "person_slug": "chinua-achebe",
+      "canonical_name": "Chinua Achebe",
+      "alternate_names": [
+        "Albert Chinụalụmọgụ Achebe"
+      ],
+      "lifespan": "1930–2013",
+      "era": "Modern literary renaissance",
+      "summary": "Draft entry: novelist, critic, and essayist central to modern African literature.",
+      "linked_page_slug": "chinua-achebe-and-igbo-literary-renaissance",
+      "archive_refs": [],
+      "provenance_status": "seeded_draft",
+      "verified_by": "theo_seed",
+      "verified_at": "2026-12-25",
+      "strands": [
+        "letters_arts"
+      ],
+      "lineage_status": "documented_igbo",
+      "media": []
+    },
+    {
+      "person_slug": "chimamanda-ngozi-adichie",
+      "canonical_name": "Chimamanda Ngozi Adichie",
+      "alternate_names": [
+        "Chimamanda Adichie"
+      ],
+      "lifespan": "1977–present",
+      "era": "Contemporary global letters",
+      "summary": "Draft entry: contemporary Igbo novelist and essayist; placeholder for ongoing biographical expansion.",
+      "linked_page_slug": null,
+      "archive_refs": [],
+      "provenance_status": "seeded_draft",
+      "verified_by": "theo_seed",
+      "verified_at": "2026-12-25",
+      "strands": [
+        "letters_arts"
+      ],
+      "lineage_status": "documented_igbo",
+      "media": []
+    },
+    {
+      "person_slug": "bussa-barbados-1816",
+      "canonical_name": "Bussa (1816 Barbados Rebellion)",
+      "alternate_names": [
+        "Bussa of Barbados"
+      ],
+      "lifespan": "d. 1816",
+      "era": "Atlantic emancipation & anti-slavery uprising",
+      "strands": [
+        "abolition_diaspora",
+        "resistance_struggles"
+      ],
+      "lineage_status": "diaspora_contested",
+      "summary": "Draft diaspora entry: leader of the 1816 Barbados revolt; Igbo/West African origin claims require source-level caveat.",
+      "linked_page_slug": null,
+      "archive_refs": [],
+      "provenance_status": "seeded_draft",
+      "verified_by": "theo_seed",
+      "verified_at": "2026-12-25",
+      "media": [
+        {
+          "source_media_rel": "persn/bussa.png",
+          "sha256_12": "373d3ccaf72c",
+          "provenance_status": "staged_unverified"
+        },
+        {
+          "source_media_rel": "symb/bussa_map.png",
+          "sha256_12": "c545981eed25",
+          "provenance_status": "staged_unverified"
+        }
+      ]
+    },
+    {
+      "person_slug": "td-jakes",
+      "canonical_name": "T. D. Jakes",
+      "alternate_names": [
+        "Thomas Dexter Jakes",
+        "JT Jakes"
+      ],
+      "lifespan": "b. 1957",
+      "era": "Contemporary diaspora faith & media",
+      "strands": [
+        "faith_public_figures"
+      ],
+      "lineage_status": "unverified_claim",
+      "summary": "Draft diaspora entry: U.S. pastor and media figure; any Igbo ancestry framing is unverified in archive and needs citation.",
+      "linked_page_slug": null,
+      "archive_refs": [],
+      "provenance_status": "seeded_draft",
+      "verified_by": "theo_seed",
+      "verified_at": "2026-12-25",
+      "media": [
+        {
+          "source_media_rel": "persn/jakes.jpg",
+          "sha256_12": "06f84843b647",
+          "provenance_status": "staged_unverified"
+        },
+        {
+          "source_media_rel": "persn/jakes2.jpg",
+          "sha256_12": "12577d1618b8",
+          "provenance_status": "staged_unverified"
+        }
+      ]
+    },
+    {
+      "person_slug": "edward-james-roye-liberia",
+      "canonical_name": "Edward James Roye",
+      "alternate_names": [
+        "5th President of Liberia"
+      ],
+      "lifespan": "1815–1872",
+      "era": "19th-century Liberian statecraft & diaspora",
+      "strands": [
+        "politics_statecraft",
+        "abolition_diaspora"
+      ],
+      "lineage_status": "diaspora_contested",
+      "summary": "Draft diaspora entry: 5th President of Liberia; Igbo ancestry framing requires archival citation in manuscript review.",
+      "linked_page_slug": null,
+      "archive_refs": [],
+      "provenance_status": "seeded_draft",
+      "verified_by": "theo_seed",
+      "verified_at": "2026-12-25",
+      "media": [
+        {
+          "source_media_rel": "persn/ed_roye.jpg",
+          "sha256_12": "69d4caa163db",
+          "provenance_status": "staged_unverified"
+        }
+      ]
+    },
+    {
+      "person_slug": "james-africanus-horton-sierra-leone",
+      "canonical_name": "James Africanus Beale Horton",
+      "alternate_names": [
+        "Africanus Horton"
+      ],
+      "lifespan": "1835–1883",
+      "era": "19th-century Krio medicine, thought & pan-Africanism",
+      "strands": [
+        "abolition_diaspora",
+        "politics_statecraft",
+        "letters_arts"
+      ],
+      "lineage_status": "diaspora_contested",
+      "summary": "Draft diaspora entry: Sierra Leonean physician, officer, and writer of Igbo/Krio heritage; verify exact lineage notes.",
+      "linked_page_slug": null,
+      "archive_refs": [],
+      "provenance_status": "seeded_draft",
+      "verified_by": "theo_seed",
+      "verified_at": "2026-12-25",
+      "media": [
+        {
+          "source_media_rel": "persn/horton.jpg",
+          "sha256_12": "b620a50527ee",
+          "provenance_status": "staged_unverified"
+        },
+        {
+          "source_media_rel": "persn/horton1.png",
+          "sha256_12": "685e80e9981d",
+          "provenance_status": "staged_unverified"
+        }
+      ]
+    },
+    {
+      "person_slug": "simon-taylor-sierra-leone-note",
+      "canonical_name": "Simon Taylor (Sierra Leone Archive Note)",
+      "alternate_names": [],
+      "lifespan": "",
+      "era": "Sierra Leone / diaspora note",
+      "strands": [
+        "abolition_diaspora"
+      ],
+      "lineage_status": "unverified_claim",
+      "summary": "Draft placeholder from reviewer note; attach source document and verify biographical identity before promotion.",
+      "linked_page_slug": null,
+      "archive_refs": [],
+      "provenance_status": "seeded_draft",
+      "verified_by": "theo_seed",
+      "verified_at": "2026-12-25",
+      "media": []
+    },
+    {
+      "person_slug": "ali-bongo-gabon-claim-note",
+      "canonical_name": "Ali Bongo Ondimba (Biafra Adoption Claim Note)",
+      "alternate_names": [
+        "Ali Bongo"
+      ],
+      "lifespan": "b. 1959",
+      "era": "Contemporary Central African politics",
+      "strands": [
+        "politics_statecraft"
+      ],
+      "lineage_status": "unverified_claim",
+      "summary": "Draft placeholder: Biafra-war adoption / Igbo origin claims are unverified in archive; keep strictly quarantined pending sources.",
+      "linked_page_slug": null,
+      "archive_refs": [],
+      "provenance_status": "seeded_draft",
+      "verified_by": "theo_seed",
+      "verified_at": "2026-12-25",
+      "media": []
+    },
+    {
+      "person_slug": "william-drew-robeson-i",
+      "canonical_name": "William Drew Robeson I",
+      "alternate_names": [
+        "Rev. William Drew Robeson"
+      ],
+      "lifespan": "1844–1918",
+      "era": "Civil War era, ministry & abolitionist lineage",
+      "strands": [
+        "abolition_diaspora",
+        "faith_public_figures"
+      ],
+      "lineage_status": "documented_igbo",
+      "summary": "Born enslaved in North Carolina of Igbo descent; escaped via the Underground Railroad, served the Union Army, earned Lincoln University degrees, and pastored in New Jersey.",
+      "linked_page_slug": null,
+      "archive_refs": [],
+      "provenance_status": "seeded_draft",
+      "verified_by": "theo_seed",
+      "verified_at": "2026-12-25",
+      "media": [
+        {
+          "source_media_rel": "persn/w_robeson.jpg",
+          "sha256_12": "4f39a5952710",
+          "provenance_status": "staged_unverified"
+        }
+      ]
+    },
+    {
+      "person_slug": "maria-louisa-bustill-robeson",
+      "canonical_name": "Maria Louisa Bustill Robeson",
+      "alternate_names": [
+        "Maria Louisa Bustill"
+      ],
+      "lifespan": "1853–1904",
+      "era": "Free Black Philadelphia, Quaker education & abolition",
+      "strands": [
+        "abolition_diaspora",
+        "faith_public_figures"
+      ],
+      "lineage_status": "diaspora_contested",
+      "summary": "Philadelphia Quaker educator and descendant of free Black abolitionists (Bustill family); mother of Paul Robeson.",
+      "linked_page_slug": null,
+      "archive_refs": [],
+      "provenance_status": "seeded_draft",
+      "verified_by": "theo_seed",
+      "verified_at": "2026-12-25",
+      "media": [
+        {
+          "source_media_rel": "persn/louisa_robeson.jpg",
+          "sha256_12": "0dba77ae40c9",
+          "provenance_status": "staged_unverified"
+        }
+      ]
+    },
+    {
+      "person_slug": "paul-robeson",
+      "canonical_name": "Paul Leroy Bustill Robeson",
+      "alternate_names": [
+        "Paul Robeson"
+      ],
+      "lifespan": "1898–1976",
+      "era": "20th-century arts, athletics & anti-colonial activism",
+      "strands": [
+        "letters_arts",
+        "abolition_diaspora",
+        "resistance_struggles"
+      ],
+      "lineage_status": "documented_igbo",
+      "summary": "All-American athlete, bass-baritone actor/singer, and anti-colonial activist who honored his father's Igbo roots and his mother's Bustill heritage.",
+      "linked_page_slug": null,
+      "archive_refs": [],
+      "provenance_status": "seeded_draft",
+      "verified_by": "theo_seed",
+      "verified_at": "2026-12-25",
+      "media": [
+        {
+          "source_media_rel": "persn/activist_robeson.jpg",
+          "sha256_12": "542b42fd7e55",
+          "provenance_status": "staged_unverified"
+        },
+        {
+          "source_media_rel": "persn/celebrity_robeson.jpg",
+          "sha256_12": "2ba642ddaff0",
+          "provenance_status": "staged_unverified"
+        },
+        {
+          "source_media_rel": "persn/robeson_school_pix.jpg",
+          "sha256_12": "9165e7f5fa83",
+          "provenance_status": "staged_unverified"
+        },
+        {
+          "source_media_rel": "persn/robeson_somavil_congrigatn.jpg",
+          "sha256_12": "d9b9a95281f4",
+          "provenance_status": "staged_unverified"
+        },
+        {
+          "source_media_rel": "persn/singer_robeson.jpg",
+          "sha256_12": "c9fc95e196d3",
+          "provenance_status": "staged_unverified"
+        },
+        {
+          "source_media_rel": "persn/plrbsn.jpg",
+          "provenance_status": "staged_unverified",
+          "sha256_12": "dae77aa8b803"
+        }
+      ]
+    },
+    {
+      "person_slug": "oko-jumbo",
+      "canonical_name": "Chief Oko Jumbo",
+      "alternate_names": [
+        "Oko Jumbo of Bonny"
+      ],
+      "lifespan": "c. 1835–1891",
+      "era": "19th-century Bonny & Niger Delta trade",
+      "strands": [
+        "politics_statecraft",
+        "resistance_struggles"
+      ],
+      "lineage_status": "documented_igbo",
+      "summary": "Influential Bonny house head and statesman in Niger Delta commerce and politics.",
+      "linked_page_slug": null,
+      "archive_refs": [],
+      "media": [
+        {
+          "source_media_rel": "persn/ok_jumbo.jpg",
+          "provenance_status": "staged_unverified",
+          "sha256_12": "7810075a239f"
+        }
+      ],
+      "provenance_status": "seeded_draft",
+      "verified_by": "theo_seed",
+      "verified_at": "2026-12-25"
+    },
+    {
+      "person_slug": "louis-ojukwu",
+      "canonical_name": "Sir Louis Odumegwu Ojukwu",
+      "alternate_names": [
+        "Louis Ojukwu"
+      ],
+      "lifespan": "1909–1966",
+      "era": "Colonial & First Republic business/civic leadership",
+      "strands": [
+        "politics_statecraft",
+        "faith_public_figures"
+      ],
+      "lineage_status": "documented_igbo",
+      "summary": "Nnewi-born industrialist, philanthropist, and early Nigerian civic leader; father of Emeka Ojukwu.",
+      "linked_page_slug": null,
+      "archive_refs": [],
+      "media": [
+        {
+          "source_media_rel": "persn/LouisOjukwu.jpg",
+          "provenance_status": "staged_unverified",
+          "sha256_12": "4120b81fed2c"
+        },
+        {
+          "source_media_rel": "persn/louisOjukwu1.jpg",
+          "provenance_status": "staged_unverified",
+          "sha256_12": "02b2b61f2129"
+        }
+      ],
+      "provenance_status": "seeded_draft",
+      "verified_by": "theo_seed",
+      "verified_at": "2026-12-25"
+    },
+    {
+      "person_slug": "chukwuemeka-odumegwu-ojukwu",
+      "canonical_name": "Chukwuemeka Odumegwu Ojukwu",
+      "alternate_names": [
+        "Emeka Ojukwu",
+        "Ikemba"
+      ],
+      "lifespan": "1933–2011",
+      "era": "Biafra & post-independence Nigerian history",
+      "strands": [
+        "politics_statecraft",
+        "resistance_struggles"
+      ],
+      "lineage_status": "documented_igbo",
+      "summary": "Military officer and statesman associated with the Republic of Biafra and later Nigerian politics.",
+      "linked_page_slug": null,
+      "archive_refs": [],
+      "media": [
+        {
+          "source_media_rel": "persn/ojukwu.jpg",
+          "provenance_status": "staged_unverified",
+          "sha256_12": "c6366ed6845b"
+        }
+      ],
+      "provenance_status": "seeded_draft",
+      "verified_by": "theo_seed",
+      "verified_at": "2026-12-25"
+    },
+    {
+      "person_slug": "aime-cesaire",
+      "canonical_name": "Aimé Césaire",
+      "alternate_names": [
+        "Aime Cesaire"
+      ],
+      "lifespan": "1913–2008",
+      "era": "Négritude, anticolonial thought & Martinique politics",
+      "strands": [
+        "letters_arts",
+        "resistance_struggles",
+        "abolition_diaspora"
+      ],
+      "lineage_status": "diaspora_contested",
+      "summary": "Martinican poet, playwright, and politician; Igbo-origin attribution in archive notes requires source verification.",
+      "linked_page_slug": null,
+      "archive_refs": [],
+      "media": [
+        {
+          "source_media_rel": "persn/Aime_Cesaire.jpg",
+          "provenance_status": "staged_unverified",
+          "sha256_12": "d7e95b460048"
+        }
+      ],
+      "provenance_status": "seeded_draft",
+      "verified_by": "theo_seed",
+      "verified_at": "2026-12-25"
+    },
+    {
+      "person_slug": "blair-underwood",
+      "canonical_name": "Blair Underwood",
+      "alternate_names": [],
+      "lifespan": "b. 1964",
+      "era": "Contemporary diaspora screen & stage",
+      "strands": [
+        "letters_arts"
+      ],
+      "lineage_status": "diaspora_contested",
+      "summary": "American actor; diaspora Igbo-ancestry framing requires citation before promotion.",
+      "linked_page_slug": null,
+      "archive_refs": [],
+      "media": [
+        {
+          "source_media_rel": "persn/Blair_Underwood.jpg",
+          "provenance_status": "staged_unverified",
+          "sha256_12": "fec9f5fc2000"
+        },
+        {
+          "source_media_rel": "persn/blrundrwd.jpg",
+          "provenance_status": "staged_unverified",
+          "sha256_12": "bc3a56975c94"
+        },
+        {
+          "source_media_rel": "persn/blrundrwd_awrd.jpg",
+          "provenance_status": "staged_unverified",
+          "sha256_12": "dfbc1909633b"
+        }
+      ],
+      "provenance_status": "seeded_draft",
+      "verified_by": "theo_seed",
+      "verified_at": "2026-12-25"
+    },
+    {
+      "person_slug": "forest-whitaker",
+      "canonical_name": "Forest Whitaker",
+      "alternate_names": [],
+      "lifespan": "b. 1961",
+      "era": "Contemporary diaspora cinema & advocacy",
+      "strands": [
+        "letters_arts"
+      ],
+      "lineage_status": "diaspora_contested",
+      "summary": "American actor and filmmaker; diaspora Igbo-ancestry framing requires citation before promotion.",
+      "linked_page_slug": null,
+      "archive_refs": [],
+      "media": [
+        {
+          "source_media_rel": "persn/Forest_Whitaker_2014.jpg",
+          "provenance_status": "staged_unverified",
+          "sha256_12": "c0005c6bd6af"
+        }
+      ],
+      "provenance_status": "seeded_draft",
+      "verified_by": "theo_seed",
+      "verified_at": "2026-12-25"
+    },
+    {
+      "person_slug": "edward-wilmot-blyden",
+      "canonical_name": "Edward Wilmot Blyden",
+      "alternate_names": [
+        "Edward Blyden"
+      ],
+      "lifespan": "1832–1912",
+      "era": "19th-century pan-Africanism, Liberia & Sierra Leone",
+      "strands": [
+        "politics_statecraft",
+        "letters_arts",
+        "abolition_diaspora"
+      ],
+      "lineage_status": "diaspora_contested",
+      "summary": "Educator, diplomat, and pan-Africanist writer; kept separate from Edward James Roye and pending lineage citation.",
+      "linked_page_slug": null,
+      "archive_refs": [],
+      "media": [
+        {
+          "source_media_rel": "persn/blyden.jpg",
+          "provenance_status": "staged_unverified",
+          "sha256_12": "edcc366618b6"
+        },
+        {
+          "source_media_rel": "persn/Edward_Wilmot_Blyden_(c._1900).jpg",
+          "sha256_12": "8e1a5f61e0f2",
+          "provenance_status": "staged_unverified"
+        }
+      ],
+      "provenance_status": "seeded_draft",
+      "verified_by": "theo_seed",
+      "verified_at": "2026-12-25"
+    },
+    {
+      "person_slug": "james-brown-fugitive-note",
+      "canonical_name": "James Brown (Fugitive / Diaspora Note)",
+      "alternate_names": [
+        "James Brown"
+      ],
+      "lifespan": "",
+      "era": "Antebellum / diaspora archive note",
+      "strands": [
+        "abolition_diaspora",
+        "resistance_struggles"
+      ],
+      "lineage_status": "diaspora_contested",
+      "summary": "Draft note from reviewer ledger referencing a fugitive/diaspora figure; attach primary source before promotion.",
+      "linked_page_slug": null,
+      "archive_refs": [],
+      "media": [
+        {
+          "source_media_rel": "persn/j_brown.jpg",
+          "provenance_status": "staged_unverified",
+          "sha256_12": "130cb79a1e12"
+        }
+      ],
+      "provenance_status": "seeded_draft",
+      "verified_by": "theo_seed",
+      "verified_at": "2026-12-25"
+    },
+    {
+      "person_slug": "ikechukwu-mark-note",
+      "canonical_name": "Ichi Mark Archive Entry",
+      "alternate_names": [
+        "ichi_mark"
+      ],
+      "lifespan": "",
+      "era": "Igbo title / societies media note",
+      "strands": [
+        "faith_public_figures"
+      ],
+      "lineage_status": "unverified_claim",
+      "summary": "Staged from persn/ichi_mark.jpg; confirm whether this belongs in persons or heritage/societies before publishing.",
+      "linked_page_slug": null,
+      "archive_refs": [],
+      "media": [
+        {
+          "source_media_rel": "persn/ichi_mark.jpg",
+          "provenance_status": "staged_unverified",
+          "sha256_12": "03d8a2f30b95"
+        }
+      ],
+      "provenance_status": "seeded_draft",
+      "verified_by": "theo_seed",
+      "verified_at": "2026-12-25"
+    }
+  ],
+  "entry_count": 23,
+  "last_seeded_at": "2026-12-25",
+  "media_convention": "static/subjects/persons/<person_slug>/<filename>"
+}

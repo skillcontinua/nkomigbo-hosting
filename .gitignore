@@ -18,4 +18,5 @@ subjects/_archive_review_preview.json
 subjects/_element_enrichment_staging.json
 subjects/_subject_automation_triage.json
 subjects/_archive_harvest_*.json
-subjects/_manifests/
+subjects/_manifests/*
+!subjects/_manifests/persons_registry.json
