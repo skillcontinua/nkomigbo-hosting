@@ -11,7 +11,7 @@
       ],
       "lifespan": "c. 1745–1797",
       "era": "18th-century Atlantic & abolition",
-      "summary": "Draft entry: witness to 18th-century Igbo society, abolitionist writer, and autobiographer.",
+      "summary": "Eighteenth-century Igbo writer, abolitionist, and autobiographer whose narrative documented West African society and transatlantic slavery.",
       "linked_page_slug": "olaudah-equiano-and-early-igbo-autobiography",
       "archive_refs": [
         {
@@ -59,7 +59,7 @@
       ],
       "lifespan": "1821–1891",
       "era": "19th-century Niger Delta sovereignty",
-      "summary": "Draft entry: merchant-king and anti-imperial strategist of Opobo.",
+      "summary": "Nineteenth-century merchant-king and strategist who built Opobo into a sovereign palm-oil power in the Eastern Niger Delta.",
       "linked_page_slug": "ja-ja-of-opobo-and-palm-oil-sovereignty",
       "archive_refs": [
         {
@@ -137,9 +137,30 @@
       ],
       "lifespan": "1904–1996",
       "era": "Independence & First Republic statesman",
-      "summary": "Draft entry: nationalist journalist, statesman, and independence vanguard figure.",
+      "summary": "Nationalist journalist, statesman, and independence-era leader who helped shape Nigerian constitutional politics and Pan-African press.",
       "linked_page_slug": "azikiwe-mbonu-ojike-and-eyo-ita",
-      "archive_refs": [],
+      "archive_refs": [
+        {
+          "folder": "NIGERIA\\EAST",
+          "rel": "NNAMDI AZIKIWE.docx",
+          "sha256_12": "ed66dad0f0ab"
+        },
+        {
+          "folder": "NIGERIA\\EAST",
+          "rel": "AZIKIWE, EYO ITA, MBONU OJIKE.docx",
+          "sha256_12": "1772ec88c310"
+        },
+        {
+          "folder": "NIGERIA\\EAST",
+          "rel": "AZIKIWE, HERBERT MACAULAY.docx",
+          "sha256_12": "87975a75ecf9"
+        },
+        {
+          "folder": "NIGERIA\\EAST",
+          "rel": "ACB FINDINGS ON AZIKIWE.docx",
+          "sha256_12": "d4016fc359fd"
+        }
+      ],
       "provenance_status": "seeded_draft",
       "verified_by": "theo_seed",
       "verified_at": "2026-12-25",
@@ -148,7 +169,23 @@
         "resistance_struggles"
       ],
       "lineage_status": "documented_igbo",
-      "media": []
+      "media": [
+        {
+          "source_media_rel": "FOTO/persn/zik.jpg",
+          "sha256_12": "477b66453d60",
+          "provenance_status": "staged_unverified"
+        },
+        {
+          "source_media_rel": "FOTO/persn/zik1.jpg",
+          "sha256_12": "b0a4d71be96b",
+          "provenance_status": "staged_unverified"
+        },
+        {
+          "source_media_rel": "FOTO/persn/zik2.jpg",
+          "sha256_12": "2da1746dcfa7",
+          "provenance_status": "staged_unverified"
+        }
+      ]
     },
     {
       "person_slug": "chinua-achebe",
@@ -158,7 +195,7 @@
       ],
       "lifespan": "1930–2013",
       "era": "Modern literary renaissance",
-      "summary": "Draft entry: novelist, critic, and essayist central to modern African literature.",
+      "summary": "Novelist, critic, and essayist whose works anchored modern African literature and Igbo historical memory.",
       "linked_page_slug": "chinua-achebe-and-igbo-literary-renaissance",
       "archive_refs": [],
       "provenance_status": "seeded_draft",
@@ -168,7 +205,23 @@
         "letters_arts"
       ],
       "lineage_status": "documented_igbo",
-      "media": []
+      "media": [
+        {
+          "source_media_rel": "FOTO/persn/chinua_achebe.jpg",
+          "sha256_12": "ffa917567168",
+          "provenance_status": "staged_unverified"
+        },
+        {
+          "source_media_rel": "FOTO/persn/chinua_achebe1.jpg",
+          "sha256_12": "b30137b355a6",
+          "provenance_status": "staged_unverified"
+        },
+        {
+          "source_media_rel": "FOTO/persn/chinua_achebe3.jpg",
+          "sha256_12": "4ef1497f2aa9",
+          "provenance_status": "staged_unverified"
+        }
+      ]
     },
     {
       "person_slug": "chimamanda-ngozi-adichie",
@@ -178,7 +231,7 @@
       ],
       "lifespan": "1977–present",
       "era": "Contemporary global letters",
-      "summary": "Draft entry: contemporary Igbo novelist and essayist; placeholder for ongoing biographical expansion.",
+      "summary": "Contemporary Igbo novelist and essayist; additional biographical notes and archival citations are scheduled for expansion.",
       "linked_page_slug": null,
       "archive_refs": [],
       "provenance_status": "seeded_draft",
@@ -188,7 +241,28 @@
         "letters_arts"
       ],
       "lineage_status": "documented_igbo",
-      "media": []
+      "media": [
+        {
+          "source_media_rel": "FOTO/persn/ngozi_adichie.jpg",
+          "sha256_12": "2ca0b37e1f55",
+          "provenance_status": "staged_unverified"
+        },
+        {
+          "source_media_rel": "FOTO/persn/ngozi_adichie1.jpg",
+          "sha256_12": "4a1c41fab9a4",
+          "provenance_status": "staged_unverified"
+        },
+        {
+          "source_media_rel": "FOTO/persn/ngozi_adichie2.jpg",
+          "sha256_12": "616f8d263505",
+          "provenance_status": "staged_unverified"
+        },
+        {
+          "source_media_rel": "FOTO/persn/amanda_adiche.jpg",
+          "sha256_12": "6587694e78a0",
+          "provenance_status": "staged_unverified"
+        }
+      ]
     },
     {
       "person_slug": "bussa-barbados-1816",
@@ -203,9 +277,15 @@
         "resistance_struggles"
       ],
       "lineage_status": "diaspora_contested",
-      "summary": "Draft diaspora entry: leader of the 1816 Barbados revolt; Igbo/West African origin claims require source-level caveat.",
+      "summary": "Leader of the 1816 Barbados slave rebellion; Igbo and broader West African origin claims remain contested pending external corroboration.",
       "linked_page_slug": null,
-      "archive_refs": [],
+      "archive_refs": [
+        {
+          "folder": "SLAVBERY",
+          "rel": "BUSSA OF BARBADOS.docx",
+          "sha256_12": "04b2eba84a0f"
+        }
+      ],
       "provenance_status": "seeded_draft",
       "verified_by": "theo_seed",
       "verified_at": "2026-12-25",
@@ -235,7 +315,7 @@
         "faith_public_figures"
       ],
       "lineage_status": "unverified_claim",
-      "summary": "Draft diaspora entry: U.S. pastor and media figure; any Igbo ancestry framing is unverified in archive and needs citation.",
+      "summary": "American pastor and media figure; Igbo ancestry framing is unverified in the archive and requires primary citation.",
       "linked_page_slug": null,
       "archive_refs": [],
       "provenance_status": "seeded_draft",
@@ -267,7 +347,7 @@
         "abolition_diaspora"
       ],
       "lineage_status": "diaspora_contested",
-      "summary": "Draft diaspora entry: 5th President of Liberia; Igbo ancestry framing requires archival citation in manuscript review.",
+      "summary": "Fifth President of Liberia; Igbo ancestry framing remains contested pending archival verification in manuscript review.",
       "linked_page_slug": null,
       "archive_refs": [],
       "provenance_status": "seeded_draft",
@@ -295,7 +375,7 @@
         "letters_arts"
       ],
       "lineage_status": "diaspora_contested",
-      "summary": "Draft diaspora entry: Sierra Leonean physician, officer, and writer of Igbo/Krio heritage; verify exact lineage notes.",
+      "summary": "Sierra Leonean physician, British Army officer, and writer connected to Igbo/Krio heritage; lineage notes require verification.",
       "linked_page_slug": null,
       "archive_refs": [],
       "provenance_status": "seeded_draft",
@@ -324,7 +404,7 @@
         "abolition_diaspora"
       ],
       "lineage_status": "unverified_claim",
-      "summary": "Draft placeholder from reviewer note; attach source document and verify biographical identity before promotion.",
+      "summary": "Archival ledger note from Sierra Leone records; unverified claim quarantined pending primary source documentation.",
       "linked_page_slug": null,
       "archive_refs": [],
       "provenance_status": "seeded_draft",
@@ -344,13 +424,29 @@
         "politics_statecraft"
       ],
       "lineage_status": "unverified_claim",
-      "summary": "Draft placeholder: Biafra-war adoption / Igbo origin claims are unverified in archive; keep strictly quarantined pending sources.",
+      "summary": "Gabonese political figure; Biafra-war adoption and Igbo origin claims are unverified in the archive and remain quarantined.",
       "linked_page_slug": null,
       "archive_refs": [],
       "provenance_status": "seeded_draft",
       "verified_by": "theo_seed",
       "verified_at": "2026-12-25",
-      "media": []
+      "media": [
+        {
+          "source_media_rel": "FOTO/persn/ali_bongo.jpg",
+          "sha256_12": "8dada405b860",
+          "provenance_status": "staged_unverified"
+        },
+        {
+          "source_media_rel": "FOTO/persn/ali_bongo1.jpg",
+          "sha256_12": "7a4364c51d82",
+          "provenance_status": "staged_unverified"
+        },
+        {
+          "source_media_rel": "FOTO/persn/ali_bongo2.jpg",
+          "sha256_12": "9bb4d3794a37",
+          "provenance_status": "staged_unverified"
+        }
+      ]
     },
     {
       "person_slug": "william-drew-robeson-i",
@@ -456,6 +552,16 @@
           "source_media_rel": "persn/plrbsn.jpg",
           "provenance_status": "staged_unverified",
           "sha256_12": "dae77aa8b803"
+        },
+        {
+          "source_media_rel": "FOTO/persn/d_robeson.jpg",
+          "sha256_12": "60785daa431d",
+          "provenance_status": "staged_unverified"
+        },
+        {
+          "source_media_rel": "FOTO/persn/p_robeson.jpg",
+          "sha256_12": "a2eefc0eed6f",
+          "provenance_status": "staged_unverified"
         }
       ]
     },
@@ -678,7 +784,7 @@
         "resistance_struggles"
       ],
       "lineage_status": "diaspora_contested",
-      "summary": "Draft note from reviewer ledger referencing a fugitive/diaspora figure; attach primary source before promotion.",
+      "summary": "Reviewer-ledger note referencing a fugitive/diaspora figure; contested attribution awaiting primary source records.",
       "linked_page_slug": null,
       "archive_refs": [],
       "media": [
@@ -704,7 +810,7 @@
         "faith_public_figures"
       ],
       "lineage_status": "unverified_claim",
-      "summary": "Staged from persn/ichi_mark.jpg; confirm whether this belongs in persons or heritage/societies before publishing.",
+      "summary": "Archive note linked to persn/ichi_mark.jpg; unverified attribution awaiting classification between persons and heritage societies.",
       "linked_page_slug": null,
       "archive_refs": [],
       "media": [
@@ -717,9 +823,242 @@
       "provenance_status": "seeded_draft",
       "verified_by": "theo_seed",
       "verified_at": "2026-12-25"
+    },
+    {
+      "person_slug": "akanu-ibiam",
+      "canonical_name": "Sir Francis Akanu Ibiam",
+      "alternate_names": [
+        "Akanu Ibiam"
+      ],
+      "lifespan": "1906–1995",
+      "era": "20th century",
+      "strands": [
+        "statesmanship",
+        "medicine",
+        "ecumenism"
+      ],
+      "lineage_status": "documented_igbo",
+      "summary": "Medical missionary, Unwana traditional ruler, and Governor of the Eastern Region known for humanitarian advocacy.",
+      "provenance_status": "staged_media_from_persn",
+      "archive_refs": [],
+      "media": [
+        {
+          "source_media_rel": "FOTO/persn/a_ibiam.jpg",
+          "sha256_12": "81ef4d8bfbc2",
+          "provenance_status": "staged_unverified"
+        },
+        {
+          "source_media_rel": "FOTO/persn/a_ibiam1.jpg",
+          "sha256_12": "cd3d5ab63211",
+          "provenance_status": "staged_unverified"
+        }
+      ]
+    },
+    {
+      "person_slug": "eyo-ita",
+      "canonical_name": "Eyo Ita",
+      "alternate_names": [
+        "Professor Eyo Ita"
+      ],
+      "lifespan": "1903–1972",
+      "era": "20th century",
+      "strands": [
+        "education",
+        "statesmanship",
+        "independence"
+      ],
+      "lineage_status": "documented_igbo",
+      "summary": "Educator and Eastern Region political leader active in nationalist coalitions and post-war educational institution building.",
+      "provenance_status": "staged_media_from_persn",
+      "archive_refs": [
+        {
+          "folder": "NIGERIA\\EAST",
+          "rel": "EYO ITA.docx",
+          "sha256_12": "17fa8cf9462e"
+        },
+        {
+          "folder": "NIGERIA\\EAST",
+          "rel": "AZIKIWE, EYO ITA, MBONU OJIKE.docx",
+          "sha256_12": "1772ec88c310"
+        }
+      ],
+      "media": [
+        {
+          "source_media_rel": "FOTO/persn/eyo_ita.jpg",
+          "sha256_12": "a75980e2e70e",
+          "provenance_status": "staged_unverified"
+        },
+        {
+          "source_media_rel": "FOTO/persn/eyo_ita1.jpg",
+          "sha256_12": "61f4a6031566",
+          "provenance_status": "staged_unverified"
+        },
+        {
+          "source_media_rel": "FOTO/persn/eyo_ita2.jpg",
+          "sha256_12": "7c1361fe931d",
+          "provenance_status": "staged_unverified"
+        }
+      ]
+    },
+    {
+      "person_slug": "kingsley-mbadiwe",
+      "canonical_name": "K. O. Mbadiwe",
+      "alternate_names": [
+        "Kingsley Ozuomba Mbadiwe"
+      ],
+      "lifespan": "1915–1990",
+      "era": "20th century",
+      "strands": [
+        "statesmanship",
+        "diplomacy",
+        "pan-africanism"
+      ],
+      "lineage_status": "documented_igbo",
+      "summary": "Arondizuogu-born nationalist orator, federal minister, and diplomatic envoy during Nigeria's independence era.",
+      "provenance_status": "staged_media_from_persn",
+      "archive_refs": [],
+      "media": [
+        {
+          "source_media_rel": "FOTO/persn/mbadiwe.jpg",
+          "sha256_12": "0622cd95d5b8",
+          "provenance_status": "staged_unverified"
+        }
+      ]
+    },
+    {
+      "person_slug": "mbonu-ojike",
+      "canonical_name": "Mbonu Ojike",
+      "alternate_names": [
+        "Kingsley Mbonu Ojike"
+      ],
+      "lifespan": "1914–1956",
+      "era": "20th century",
+      "strands": [
+        "journalism",
+        "cultural-revival",
+        "independence"
+      ],
+      "lineage_status": "documented_igbo",
+      "summary": "Journalist, author, and deputy mayor of Lagos remembered for cultural self-reliance and anti-colonial advocacy.",
+      "provenance_status": "staged_media_from_persn",
+      "archive_refs": [
+        {
+          "folder": "NIGERIA\\EAST",
+          "rel": "MBONU OJIKE.docx",
+          "sha256_12": "75eaa1d6e739"
+        },
+        {
+          "folder": "NIGERIA\\EAST",
+          "rel": "MBONU OJIKE DEATH.docx",
+          "sha256_12": "f52055e2e302"
+        },
+        {
+          "folder": "NIGERIA\\EAST",
+          "rel": "AZIKIWE, EYO ITA, MBONU OJIKE.docx",
+          "sha256_12": "1772ec88c310"
+        }
+      ],
+      "media": [
+        {
+          "source_media_rel": "FOTO/persn/mbonu.jpg",
+          "sha256_12": "5d2bb4b3997a",
+          "provenance_status": "staged_unverified"
+        },
+        {
+          "source_media_rel": "FOTO/persn/mbonu1.jpg",
+          "sha256_12": "c93b6c3319c8",
+          "provenance_status": "staged_unverified"
+        }
+      ]
+    },
+    {
+      "person_slug": "michael-okpara",
+      "canonical_name": "Michael Okpara",
+      "alternate_names": [
+        "Michael Iheonukara Okpara"
+      ],
+      "lifespan": "1920–1984",
+      "era": "20th century",
+      "strands": [
+        "statesmanship",
+        "development",
+        "medicine"
+      ],
+      "lineage_status": "documented_igbo",
+      "summary": "Physician and Premier of the Eastern Region who championed agricultural cooperatives, farm settlements, and industrial planning.",
+      "provenance_status": "staged_media_from_persn",
+      "archive_refs": [],
+      "media": [
+        {
+          "source_media_rel": "FOTO/persn/mi_okpara.jpg",
+          "sha256_12": "3cc360c951bd",
+          "provenance_status": "staged_unverified"
+        },
+        {
+          "source_media_rel": "FOTO/persn/mi_okpara1.jpg",
+          "sha256_12": "98223be97726",
+          "provenance_status": "staged_unverified"
+        },
+        {
+          "source_media_rel": "FOTO/persn/mi_okpara2.jpg",
+          "sha256_12": "eb9a4fb9c0bc",
+          "provenance_status": "staged_unverified"
+        }
+      ]
+    },
+    {
+      "person_slug": "festus-okotie-eboh",
+      "canonical_name": "Festus Okotie-Eboh",
+      "alternate_names": [
+        "Chief Festus Sam Okotie-Eboh"
+      ],
+      "lifespan": "1912–1966",
+      "era": "20th century",
+      "strands": [
+        "finance",
+        "statesmanship",
+        "commerce"
+      ],
+      "lineage_status": "documented_igbo",
+      "summary": "Niger Delta entrepreneur and Nigeria's first federal Minister of Finance; archival dossiers include regional political disputes.",
+      "provenance_status": "staged_media_from_persn",
+      "archive_refs": [
+        {
+          "folder": "NIGERIA\\MID WEST",
+          "rel": "FRANCIS OKOTIE EBOH.docx",
+          "sha256_12": "f14eac9c0562"
+        },
+        {
+          "folder": "NIGERIA\\MID WEST",
+          "rel": "OKOTIE EBOH ACCUSATION.docx",
+          "sha256_12": "e83328cfc443"
+        }
+      ],
+      "media": [
+        {
+          "source_media_rel": "FOTO/persn/okotie_eboh.jpg",
+          "sha256_12": "fc369d6e11a7",
+          "provenance_status": "staged_unverified"
+        },
+        {
+          "source_media_rel": "FOTO/persn/okotie_eboh1.jpg",
+          "sha256_12": "945207ccedcc",
+          "provenance_status": "staged_unverified"
+        },
+        {
+          "source_media_rel": "FOTO/persn/okotie_eboh2.jpg",
+          "sha256_12": "395cdf17f222",
+          "provenance_status": "staged_unverified"
+        },
+        {
+          "source_media_rel": "FOTO/persn/okotie_eboh3.jpg",
+          "sha256_12": "6ccdb3acb607",
+          "provenance_status": "staged_unverified"
+        }
+      ]
     }
   ],
-  "entry_count": 23,
+  "entry_count": 29,
   "last_seeded_at": "2026-12-25",
   "media_convention": "static/subjects/persons/<person_slug>/<filename>"
 }
