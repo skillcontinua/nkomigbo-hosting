@@ -1005,96 +1005,9 @@
           "provenance_status": "staged_unverified"
         }
       ]
-    },
-    {
-      "person_slug": "festus-okotie-eboh",
-      "canonical_name": "Festus Okotie-Eboh",
-      "alternate_names": [
-        "Chief Festus Sam Okotie-Eboh"
-      ],
-      "lifespan": "1912–1966",
-      "era": "20th century",
-      "strands": [
-        "finance",
-        "statesmanship",
-        "commerce"
-      ],
-      "lineage_status": "documented_igbo",
-      "summary": "Niger Delta entrepreneur and Nigeria's first federal Minister of Finance; archival dossiers include regional political disputes.",
-      "provenance_status": "seeded_draft",
-      "archive_refs": [
-        {
-          "folder": "NIGERIA\\MID WEST",
-          "rel": "FRANCIS OKOTIE EBOH.docx",
-          "sha256_12": "f14eac9c0562"
-        },
-        {
-          "folder": "NIGERIA\\MID WEST",
-          "rel": "OKOTIE EBOH ACCUSATION.docx",
-          "sha256_12": "e83328cfc443"
-        }
-      ],
-      "media": [
-        {
-          "source_media_rel": "FOTO/persn/okotie_eboh.jpg",
-          "sha256_12": "fc369d6e11a7",
-          "provenance_status": "staged_unverified"
-        },
-        {
-          "source_media_rel": "FOTO/persn/okotie_eboh1.jpg",
-          "sha256_12": "945207ccedcc",
-          "provenance_status": "staged_unverified"
-        },
-        {
-          "source_media_rel": "FOTO/persn/okotie_eboh2.jpg",
-          "sha256_12": "395cdf17f222",
-          "provenance_status": "staged_unverified"
-        },
-        {
-          "source_media_rel": "FOTO/persn/okotie_eboh3.jpg",
-          "sha256_12": "6ccdb3acb607",
-          "provenance_status": "staged_unverified"
-        }
-      ]
-    },
-    {
-      "person_slug": "herbert-macaulay",
-      "canonical_name": "Herbert Macaulay",
-      "alternate_names": [
-        "Olayinka Herbert Samuel Heelas Badmus Macaulay"
-      ],
-      "lifespan": "1864–1946",
-      "era": "late 19th to mid 20th century",
-      "strands": [
-        "nationalism",
-        "journalism",
-        "engineering"
-      ],
-      "lineage_status": "documented_igbo",
-      "summary": "Surveyor, civil engineer, journalist, and Nigerian nationalist leader who co-founded the NCNC alongside Nnamdi Azikiwe; archival dossiers pair him with Eastern Nigeria political records.",
-      "provenance_status": "seeded_draft",
-      "archive_refs": [
-        {
-          "folder": "NIGERIA\\EAST",
-          "rel": "AZIKIWE, HERBERT MACAULAY.docx",
-          "sha256_12": "87975a75ecf9"
-        }
-      ],
-      "media": [
-        {
-          "source_media_rel": "FOTO/persn/herbert_macaulay.jpg",
-          "sha256_12": "1bdc3212b9dc",
-          "provenance_status": "staged_unverified"
-        },
-        {
-          "source_media_rel": "FOTO/persn/macaulay.jpg",
-          "sha256_12": "7c8cbae401a8",
-          "provenance_status": "staged_unverified"
-        }
-      ]
     }
   ],
-  "entry_count": 30,
+  "entry_count": 28,
   "last_seeded_at": "2026-12-25",
   "media_convention": "static/subjects/persons/<person_slug>/<filename>"
 }
