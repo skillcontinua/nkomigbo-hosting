@@ -1056,9 +1056,45 @@
           "provenance_status": "staged_unverified"
         }
       ]
+    },
+    {
+      "person_slug": "herbert-macaulay",
+      "canonical_name": "Herbert Macaulay",
+      "alternate_names": [
+        "Olayinka Herbert Samuel Heelas Badmus Macaulay"
+      ],
+      "lifespan": "1864–1946",
+      "era": "late 19th to mid 20th century",
+      "strands": [
+        "nationalism",
+        "journalism",
+        "engineering"
+      ],
+      "lineage_status": "documented_igbo",
+      "summary": "Surveyor, civil engineer, journalist, and Nigerian nationalist leader who co-founded the NCNC alongside Nnamdi Azikiwe; archival dossiers pair him with Eastern Nigeria political records.",
+      "provenance_status": "seeded_draft",
+      "archive_refs": [
+        {
+          "folder": "NIGERIA\\EAST",
+          "rel": "AZIKIWE, HERBERT MACAULAY.docx",
+          "sha256_12": "87975a75ecf9"
+        }
+      ],
+      "media": [
+        {
+          "source_media_rel": "FOTO/persn/herbert_macaulay.jpg",
+          "sha256_12": "1bdc3212b9dc",
+          "provenance_status": "staged_unverified"
+        },
+        {
+          "source_media_rel": "FOTO/persn/macaulay.jpg",
+          "sha256_12": "7c8cbae401a8",
+          "provenance_status": "staged_unverified"
+        }
+      ]
     }
   ],
-  "entry_count": 29,
+  "entry_count": 30,
   "last_seeded_at": "2026-12-25",
   "media_convention": "static/subjects/persons/<person_slug>/<filename>"
 }
