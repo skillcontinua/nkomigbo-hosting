@@ -1,9 +1,13 @@
+# C:\hosting\nkomigbo_hosting\subjects\models.py
 """
 subjects/models.py - Main hub for 20 subjects, 137 pages
 PHP MySQL -> Python PostgreSQL - UPDATE NO OVERWRITE
 Keeps amuzhi_calendar untouched!
 """
+import uuid
+from datetime import date
 from django.db import models
+
 
 class Subject(models.Model):
     SUBJECT_CHOICES = [
@@ -42,6 +46,7 @@ class Subject(models.Model):
     def __str__(self):
         return f"{self.name} ({self.page_count} pages)"
 
+
 class Page(models.Model):
     subject = models.ForeignKey(Subject, on_delete=models.CASCADE, related_name='pages')
     slug = models.SlugField(unique=True, help_text="e.g., history-s01")
@@ -56,11 +61,16 @@ class Page(models.Model):
 
     class Meta:
         ordering = ['subject', 'order']
+        constraints = [
+            models.UniqueConstraint(
+                fields=["subject", "order"],
+                name="uniq_subject_page_order",
+            ),
+        ]
 
     def __str__(self):
         return f"{self.subject.slug} - {self.slug} - {self.title[:50]}"
-import uuid
-from datetime import date
+
 
 class MonographOrder(models.Model):
     order_id = models.CharField(max_length=32, unique=True, db_index=True)
