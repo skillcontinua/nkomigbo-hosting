@@ -14,10 +14,10 @@ from django.db.models import Q  # noqa: E402
 from subjects.models import Page, Subject  # noqa: E402
 
 REASSIGNMENTS = {
-    "persons":   [(133, 5)],
-    "odinala":   [(120, 9)],
-    "religion":  [(220, 11), (221, 12), (222, 13), (223, 14)],
-    "tradition": [(228, 8)],
+    "persons":   [(133, 4)],
+    "odinala":   [(120, 8)],
+    "religion":  [(220, 6), (221, 7), (222, 8), (223, 9)],
+    "tradition": [(228, 6)],
     "belief":    [(209, 5)],
     "esoterism": [(225, 7), (226, 8)],
     "pogrom":    [(135, 5)],
