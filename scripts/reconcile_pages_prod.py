@@ -18,6 +18,9 @@ REASSIGNMENTS = {
     "odinala":   [(120, 9)],
     "religion":  [(220, 11), (221, 12), (222, 13), (223, 14)],
     "tradition": [(228, 8)],
+    "belief":    [(209, 5)],
+    "esoterism": [(225, 7), (226, 8)],
+    "pogrom":    [(135, 5)],
 }
 
 REMAP = {
