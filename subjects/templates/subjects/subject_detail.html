@@ -232,11 +232,9 @@
           {% if person.lifespan %}<span class="lifespan">{{ person.lifespan }}</span>{% endif %}
           <span class="lineage-badge lineage-{{ person.lineage_status }}">{{ person.lineage_label }}</span>
         </header>
-        {% if person.images %}
+        {% if person.primary_image %}
         <div class="person-media">
-          {% for img in person.images %}
-          <img src="{% static img.static_path %}" alt="{{ person.canonical_name }} &mdash; {{ img.filename }}" loading="lazy">
-          {% endfor %}
+          <img src="{% static person.primary_image.static_path %}" alt="{{ person.canonical_name }} &mdash; {{ person.primary_image.filename }}" loading="lazy">
         </div>
         {% endif %}
         {% if person.summary %}<p>{{ person.summary }}</p>{% endif %}

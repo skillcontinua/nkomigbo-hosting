@@ -66,7 +66,9 @@ def load_persons_registry() -> list[dict]:
             "summary": item.get("summary") or "",
             "provenance_status": item.get("provenance_status") or "seeded_draft",
             "archive_refs": list(item.get("archive_refs") or []),
-            "images": images,
+            "primary_image": images[0] if images else None,
+            "gallery_images": images,
+            "images": images[:1],
         })
 
     return entries
