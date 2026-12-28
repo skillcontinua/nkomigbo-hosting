@@ -9,6 +9,7 @@ from django.views.decorators.http import require_POST
 from django.views.generic import TemplateView
 from .four_day_week_monographs import FOUR_DAY_MONOGRAPHS
 from .models import Subject, Page, MonographOrder
+from .sacred_objects_registry import SACRED_OBJECT_SPECS, resolve_sacred_object
 from subjects.alias_routing import redirect_subject_alias_if_needed
 
 from .moon_phases_odinala import (
@@ -29,6 +30,29 @@ def get_renderable_media(enrichment: dict) -> list[dict]:
         if finders.find(static_path):
             items.append({**entry, "static_path": static_path})
     return items
+
+
+def sacred_objects_hub(request):
+    return render(
+        request,
+        "subjects/odinala/sacred_objects/index.html",
+        {
+            "sacred_objects": SACRED_OBJECT_SPECS,
+            "overview": {"title": "Sacred Objects — Ọdịnala Monographs"},
+        },
+    )
+
+
+def sacred_object_detail(request, slug: str):
+    spec = resolve_sacred_object(slug)
+    if spec is None:
+        raise Http404(f"Unknown sacred object: {slug}")
+    context = {
+        "sacred_object": spec,
+        "sacred_objects": SACRED_OBJECT_SPECS,
+        "overview": {"title": spec.title},
+    }
+    return render(request, spec.template_name, context)
 
 
 class FourDayWeekOverviewView(TemplateView):

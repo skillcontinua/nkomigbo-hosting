@@ -1,0 +1,47 @@
+<!-- C:\hosting\nkomigbo_hosting\subjects\templates\subjects\odinala\sacred_objects\ofo.html -->
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}{{ overview.title|default:"Ọfọ: Staff of Truth and Ancestral Authority" }} — Ọdịnala | Ǹkọ̀ mị̀ Ìgbò{% endblock %}
+
+{% block content %}
+<main class="container py-4">
+  <article class="nkomigbo-monograph" data-subject="odinala" data-topic="ofo">
+    <header class="monograph-header">
+      <p class="eyebrow">Ọdịnala • Sacred Objects &amp; Jurisprudence</p>
+      <h1>{{ overview.title|default:"Ọfọ: The Staff of Truth, Justice, and Lineage Continuity" }}</h1>
+      <p class="subtitle">Detarium senegalense Twig, Moral Accountability, and Invocation in Igbo Governance</p>
+      <figure class="monograph-hero">
+        <img src="{% static 'subjects/trad/oji2.jpg' %}" alt="Igbo ceremonial context pending dedicated Ọfọ staff photograph" loading="lazy" />
+        <figcaption>Stage a dedicated <code>subjects/sacred_objects/ofo/ofo_staff.jpg</code> asset when ready.</figcaption>
+      </figure>
+    </header>
+
+    <section>
+      <h2>1. Form and Lineage</h2>
+      <p>
+        <strong>Ọfọ</strong> is a sacred wooden staff or segment—traditionally cut from the <em>Detarium senegalense</em> tree—that
+        anchors moral authority across families, lineages (<em>ụmụnnà</em>), title societies, and shrines. Rather than a private
+        charm for harm, Ọfọ is bound to <strong>eziokwu</strong> (truth) and communal rectitude.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Functions in Law, Prayer, and Covenant</h2>
+      <ul>
+        <li><strong>Oath &amp; Vindication:</strong> Struck or invoked during disputes so falsehoods are exposed before <em>Àlà</em> and ancestors.</li>
+        <li><strong>Lineage Succession:</strong> Passed down through recognized elders or title holders to preserve continuity of office.</li>
+        <li><strong>Opening Assemblies:</strong> Paired with <em>Ọjị Igbo</em> and <em>Nzụ</em> when petitioning for rain, harvest, or peace.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. Boundaries and Regional Variation</h2>
+      <p>
+        Rules governing who may hold, consecrate, or inherit an Ọfọ—and whether women hold lineage or title-specific forms—vary
+        across Igboland and should be documented with local elder attribution.
+      </p>
+    </section>
+  </article>
+</main>
+{% endblock %}

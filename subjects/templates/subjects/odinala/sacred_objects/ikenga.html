@@ -1,0 +1,38 @@
+<!-- C:\hosting\nkomigbo_hosting\subjects\templates\subjects\odinala\sacred_objects\ikenga.html -->
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}{{ overview.title|default:"Ikenga: Force of Achievement and Right-Hand Resolve" }} — Ọdịnala | Ǹkọ̀ mị̀ Ìgbò{% endblock %}
+
+{% block content %}
+<main class="container py-4">
+  <article class="nkomigbo-monograph" data-subject="odinala" data-topic="ikenga">
+    <header class="monograph-header">
+      <p class="eyebrow">Ọdịnala • Sacred Objects &amp; Agency</p>
+      <h1>{{ overview.title|default:"Ikenga: Personal Agency, Courage, and Earned Accomplishment" }}</h1>
+      <p class="subtitle">Sculptural Symbolism, Chi Alignment, and Accountability in Igbo Thought</p>
+      <figure class="monograph-hero">
+        <img src="{% static 'subjects/art/kolanut_bowl.JPG' %}" alt="Igbo ceremonial art context pending dedicated Ikenga sculpture photo" loading="lazy" />
+        <figcaption>Stage a dedicated <code>subjects/sacred_objects/ikenga/ikenga_sculpture.jpg</code> asset when ready.</figcaption>
+      </figure>
+    </header>
+
+    <section>
+      <h2>1. Meaning of Ikenga</h2>
+      <p>
+        <strong>Ikenga</strong> embodies disciplined human agency—the right hand&rsquo;s capacity to farm, trade, craft, defend,
+        and build standing. Carved forms range from minimalist geometric blocks to horned seated figures, reflecting regional
+        artistic schools.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Reciprocity and Failure</h2>
+      <p>
+        Crucially, Ikenga is conditional on results and character. In Igbo philosophy, prolonged failure or dishonor can lead a
+        person to question, retire, or replace an Ikenga—underscoring personal responsibility rather than fatalism.
+      </p>
+    </section>
+  </article>
+</main>
+{% endblock %}

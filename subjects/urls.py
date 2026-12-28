@@ -10,6 +10,16 @@ urlpatterns = [
     path('monographs/verify-payment/', views.monograph_verify_payment_view, name='monograph_verify_payment'),
     path('monographs/<str:order_id>/', views.monograph_reader_view, name='monograph_reader'),
     path(
+        'odinala/sacred-objects/',
+        views.sacred_objects_hub,
+        name='odinala_sacred_objects_hub',
+    ),
+    path(
+        'odinala/sacred-objects/<slug:slug>/',
+        views.sacred_object_detail,
+        name='odinala_sacred_object_detail',
+    ),
+    path(
         'odinala/four-day-week/<slug:day>/monographs/<slug:topic>/',
         views.four_day_monograph_detail,
         name='four_day_monograph_detail',
@@ -30,7 +40,7 @@ urlpatterns = [
         name='moon_phases_vocations',
     ),
     path(
-        'odinala/moon_phases/',
+        'odinala/moon-phases/',
         RedirectView.as_view(pattern_name='subjects:moon_phases_overview', permanent=True),
         name='odinala_moon_phases_redirect',
     ),

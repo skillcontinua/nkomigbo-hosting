@@ -1,0 +1,37 @@
+<!-- C:\hosting\nkomigbo_hosting\subjects\templates\subjects\odinala\sacred_objects\nchara.html -->
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}{{ overview.title|default:"Nchara: Sacred Rattle of Rhythm and Invocation" }} — Ọdịnala | Ǹkọ̀ mị̀ Ìgbò{% endblock %}
+
+{% block content %}
+<main class="container py-4">
+  <article class="nkomigbo-monograph" data-subject="odinala" data-topic="nchara">
+    <header class="monograph-header">
+      <p class="eyebrow">Ọdịnala • Sacred Objects &amp; Ritual Sound</p>
+      <h1>{{ overview.title|default:"Nchara: Rhythm, Attunement, and Ceremonial Presence" }}</h1>
+      <p class="subtitle">Percussive Invocation, Masquerade &amp; Shrine Acoustics, and Communal Memory</p>
+      <figure class="monograph-hero">
+        <img src="{% static 'subjects/trad/oji.jpg' %}" alt="Igbo ceremonial context pending dedicated Nchara rattle photograph" loading="lazy" />
+        <figcaption>Stage a dedicated <code>subjects/sacred_objects/nchara/nchara_rattle.jpg</code> asset when ready.</figcaption>
+      </figure>
+    </header>
+
+    <section>
+      <h2>1. Role of Sacred Sound</h2>
+      <p>
+        <strong>Nchara</strong> (basketry or gourd/metal rattles used in ritual and performance contexts) regulates pace,
+        focuses attention, and marks transitions between ordinary speech, invocation, dance, and masquerade appearances.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Archiving Notes</h2>
+      <p>
+        Pair each archived Nchara entry with its exact community name, construction materials, performer/gender restrictions,
+        and audio/visual provenance before publishing to production.
+      </p>
+    </section>
+  </article>
+</main>
+{% endblock %}

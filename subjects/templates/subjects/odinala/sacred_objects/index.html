@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}{{ overview.title|default:"Sacred Objects" }} — Ọdịnala | Ǹkọ̀ mị̀ Ìgbò{% endblock %}
+
+{% block content %}
+<main class="container py-4">
+  <header class="mb-4">
+    <p class="eyebrow">Ọdịnala • Sacred Objects Monograph Series</p>
+    <h1>{{ overview.title|default:"Sacred Objects — Ọdịnala Monographs" }}</h1>
+    <p class="subtitle">Dedicated reference pages for ceremonial materials, pigments, staffs, and ancestral lore.</p>
+  </header>
+
+  <div class="row g-3">
+    {% for spec in sacred_objects %}
+      <div class="col-md-6 col-lg-4">
+        <article class="card h-100 p-3">
+          <h2>{{ spec.title }}</h2>
+          <p class="text-muted small">Slug: <code>{{ spec.slug }}</code></p>
+          <a class="mt-auto" href="{% url 'subjects:odinala_sacred_object_detail' slug=spec.slug %}">
+            Read monograph
+          </a>
+        </article>
+      </div>
+    {% endfor %}
+  </div>
+</main>
+{% endblock %}

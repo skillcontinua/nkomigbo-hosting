@@ -1,0 +1,99 @@
+<!-- C:\hosting\nkomigbo_hosting\subjects\templates\subjects\odinala\sacred_objects\nzu.html -->
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}{{ overview.title|default:"Nzụ: The Sacred White Clay" }} — Ọdịnala | Ǹkọ̀ mị̀ Ìgbò{% endblock %}
+
+{% block content %}
+<main class="container py-4">
+  <article class="nkomigbo-monograph" data-subject="odinala" data-topic="nzu">
+    <header class="monograph-header">
+      <p class="eyebrow">Ọdịnala • Sacred Elements &amp; Ritual Objects</p>
+      <h1>{{ overview.title|default:"Nzụ: The Sacred White Clay of Igbo Cosmology, Peace, and Covenant" }}</h1>
+      <p class="subtitle">Kaolin Earth, Moral Transparency (Obi Ọcha), Hospitality, and Ancestral Witness</p>
+      <figure class="monograph-hero">
+        <img src="{% static 'subjects/trad/oji.jpg' %}" alt="Traditional Igbo ceremonial presentation context with Ọjị and ritual elements" loading="lazy" />
+        <figcaption>Ceremonial context note: stage a dedicated <code>subjects/sacred_objects/nzu/nzu_cones.jpg</code> asset when ready.</figcaption>
+      </figure>
+    </header>
+
+    <section>
+      <h2>1. Material Nature and Provenance</h2>
+      <p>
+        <strong>Nzụ</strong> is a naturally occurring white or cream-toned kaolin clay harvested from specific earth deposits across Igboland,
+        sun-dried, and shaped into smooth cones, discs, compressed cakes, or rounded tablets. Unlike manufactured chalk, Nzụ carries
+        the geological memory of the soil from which it is dug—linking the living assembly directly to <strong>Àlà</strong> (the Earth
+        deity and custodian of moral law, <em>Omenala</em>).
+      </p>
+      <p>
+        In regional trade and household altars, Nzụ appears in varying densities and shades of off-white depending on mineral
+        composition and preparation. Its softness allows it to mark skin, thresholds, or ground cleanly without permanent harm.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Core Spiritual and Cultural Meanings</h2>
+      <div class="table-responsive">
+        <table class="monograph-table">
+          <thead>
+            <tr>
+              <th>Dimension</th>
+              <th>Igbo Concept</th>
+              <th>Ritual &amp; Social Meaning</th>
+              <th>Visual Slot</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Clean Intent</strong></td>
+              <td><em>Obi ọcha</em> (white/clear heart)</td>
+              <td>Signals absence of malice, witchcraft, or hidden hostility before dialogue begins.</td>
+              <td><code>static/subjects/sacred_objects/nzu/nzu_mark_hand.jpg</code></td>
+            </tr>
+            <tr>
+              <td><strong>Peace &amp; Truce</strong></td>
+              <td><em>Udo</em></td>
+              <td>Establishes a non-violent space; accepting Nzụ reciprocates peaceful intent.</td>
+              <td><code>static/subjects/sacred_objects/nzu/nzu_okwa.jpg</code></td>
+            </tr>
+            <tr>
+              <td><strong>Consecration</strong></td>
+              <td><em>Ịdọ nzu</em> / marking</td>
+              <td>Defines sacred boundaries on shrines, doorways, <em>ọfọ</em> staffs, or ritual floors.</td>
+              <td><code>static/subjects/sacred_objects/nzu/nzu_altar.jpg</code></td>
+            </tr>
+            <tr>
+              <td><strong>Life &amp; Birth</strong></td>
+              <td><em>Ọmụmụ</em> / celebration</td>
+              <td>Worn on face, neck, or shoulders to announce safe delivery, titles, or victory.</td>
+              <td><code>static/subjects/sacred_objects/nzu/nzu_celebration.jpg</code></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>3. Protocol in the Ọkwá Ọjị and Assemblies</h2>
+      <p>
+        When Nzụ is presented inside the <strong>Ọkwá Ọjị</strong> (kolanut bowl) alongside <strong>Ọjị Igbo</strong> and <strong>Ose Ọjị</strong>,
+        it precedes or accompanies invocation. Depending on lineage and town custom, elders or guests may:
+      </p>
+      <ul>
+        <li>Draw a short stroke on the wrist, forearm, ankle, or brow as a visible sign of goodwill.</li>
+        <li>Touch the clay to the ground or threshold to acknowledge the ancestors and <em>Àlà</em>.</li>
+        <li>Taste a tiny crumb only where local custom permits (many communities treat Nzụ strictly as a marking/ritual medium rather than food).</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Ethics, Taboos, and Regional Variation</h2>
+      <p>
+        Because Nzụ embodies <em>obi ọcha</em>, presenting it during unresolved blood feuds or deliberate deceit is regarded as an
+        affront to the ancestors. Exact gestures, gender roles in serving, and whether Nzụ is rubbed on palms or drawn in lines
+        vary markedly across Anioma, Nsukka, Orlu, Owerri, and Abakaliki traditions.
+      </p>
+    </section>
+  </article>
+</main>
+{% endblock %}

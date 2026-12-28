@@ -1,0 +1,75 @@
+<!-- C:\hosting\nkomigbo_hosting\subjects\templates\subjects\odinala\sacred_objects\uhie.html -->
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}{{ overview.title|default:"Ụhịẹ: Camwood Pigment in Igbo Art & Ritual" }} — Ọdịnala | Ǹkọ̀ mị̀ Ìgbò{% endblock %}
+
+{% block content %}
+<main class="container py-4">
+  <article class="nkomigbo-monograph" data-subject="odinala" data-topic="uhie">
+    <header class="monograph-header">
+      <p class="eyebrow">Ọdịnala • Sacred Objects &amp; Pigments</p>
+      <h1>{{ overview.title|default:"Ụhịẹ: Camwood Pigment in Igbo Cosmology, Adornment, and Rites" }}</h1>
+      <p class="subtitle">Baphia nitida / Pterocarpus Heartwood, Warmth, Lineage Honor, and Ceremonial Marking</p>
+      <figure class="monograph-hero">
+        <img src="{% static 'subjects/art/kolanut_bowl.JPG' %}" alt="Ceremonial Igbo context pending dedicated Ụhịẹ pigment photograph" loading="lazy" />
+        <figcaption>Stage a dedicated <code>subjects/sacred_objects/uhie/uhie_cake.jpg</code> asset when ready.</figcaption>
+      </figure>
+    </header>
+
+    <section>
+      <h2>1. Material Nature and Preparation</h2>
+      <p>
+        <strong>Ụhịẹ</strong> (often called camwood or <em>ufie</em> in regional orthographies) is a deep crimson-to-terracotta
+        pigment rasped from dense heartwood, blended with palm oil or water, and pressed into cakes, cones, or pastes.
+        Alongside <strong>Nzụ</strong> (white kaolin) and <strong>Úlì</strong> (indigo/dark body-art dye), it anchors the
+        chromatic grammar of Igbo ceremonial expression.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Spiritual, Social, and Aesthetic Functions</h2>
+      <div class="table-responsive">
+        <table class="monograph-table">
+          <thead>
+            <tr>
+              <th>Context</th>
+              <th>Symbolic Register</th>
+              <th>Ceremonial Use</th>
+              <th>Visual Slot</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Title &amp; Elder Rites</strong></td>
+              <td>Vitality &amp; standing</td>
+              <td>Applied during <em>ọzọ</em>, lineage convocations, and ancestral commemorations.</td>
+              <td><code>subjects/sacred_objects/uhie/uhie_title.jpg</code></td>
+            </tr>
+            <tr>
+              <td><strong>Marriage &amp; Coming-of-Age</strong></td>
+              <td>Radiance &amp; renewal</td>
+              <td>Paired with <em>ụrị</em> / <em>ụlì</em> patterns on skin and regalia to mark transitions.</td>
+              <td><code>subjects/sacred_objects/uhie/uhie_adornment.jpg</code></td>
+            </tr>
+            <tr>
+              <td><strong>Shrine &amp; Object Care</strong></td>
+              <td>Preservation &amp; warmth</td>
+              <td>Rubbed onto sculptures, staffs, or thresholds according to local custom.</td>
+              <td><code>subjects/sacred_objects/uhie/uhie_shrine.jpg</code></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>3. Regional Nuances and Provenance</h2>
+      <p>
+        Wood species, binder oils, and gender rules for grinding or applying Ụhịẹ differ across towns and guilds. Record
+        community attribution and photograph real cakes/pastes before publishing.
+      </p>
+    </section>
+  </article>
+</main>
+{% endblock %}

@@ -1,0 +1,61 @@
+<!-- C:\hosting\nkomigbo_hosting\subjects\templates\subjects\odinala\sacred_objects\uri.html -->
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}{{ overview.title|default:"Ùrì: Igbo Body Art & Medicinal Pigment" }} — Ọdịnala | Ǹkọ̀ mị̀ Ìgbò{% endblock %}
+
+{% block content %}
+<main class="container py-4">
+  <article class="nkomigbo-monograph" data-subject="odinala" data-topic="uri">
+    <header class="monograph-header">
+      <p class="eyebrow">Ọdịnala • Sacred Objects &amp; Body Adornment</p>
+      <h1>{{ overview.title|default:"Ùrì: Indigo Adornment, Ceremonial Marking, and Sparing Medicinal Use" }}</h1>
+      <p class="subtitle">Lineage Grammar, Rites of Passage, and Botanical Caution in Igbo Practice</p>
+      <figure class="monograph-hero">
+        <img src="{% static 'subjects/trad/oji.jpg' %}" alt="Ceremonial Igbo context pending dedicated Ùrì pigment photograph" loading="lazy" />
+        <figcaption>Stage a dedicated <code>subjects/sacred_objects/uri/uri_pigment.jpg</code> asset when ready.</figcaption>
+      </figure>
+    </header>
+
+    <section>
+      <h2>1. Adornment, Identity, and Aesthetics</h2>
+      <p>
+        <strong>Ùrì</strong> (often written alongside <em>ụlì</em> in regional orthographies) is a traditional dark/indigo
+        body-art pigment used to trace geometric, botanical, and symbolic motifs on skin during festivals, title rites,
+        marriages, and coming-of-age observances. Paired with <strong>Nzụ</strong> and <strong>Ụhịẹ</strong>, it forms part
+        of a visual vocabulary rather than mere decoration.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Sparing Medicinal &amp; Ritual Contexts</h2>
+      <div class="table-responsive">
+        <table class="monograph-table">
+          <thead>
+            <tr>
+              <th>Domain</th>
+              <th>Role</th>
+              <th>Documentation &amp; Safety Note</th>
+              <th>Visual Slot</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Ceremonial Marking</strong></td>
+              <td>Rites &amp; display</td>
+              <td>Record town, artist guild, and motif names before publishing.</td>
+              <td><code>subjects/sacred_objects/uri/uri_motifs.jpg</code></td>
+            </tr>
+            <tr>
+              <td><strong>Medicinal Use</strong></td>
+              <td>Sparing / external</td>
+              <td>Treat herbal/pigment remedies as ethnographic records, not clinical dosing guides; verify patch/skin safety.</td>
+              <td><code>subjects/sacred_objects/uri/uri_preparation.jpg</code></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </article>
+</main>
+{% endblock %}

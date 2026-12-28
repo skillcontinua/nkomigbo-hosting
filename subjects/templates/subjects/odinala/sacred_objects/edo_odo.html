@@ -1,0 +1,39 @@
+<!-- C:\hosting\nkomigbo_hosting\subjects\templates\subjects\odinala\sacred_objects\odo_edo.html -->
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}{{ overview.title|default:"Èdò / Ọ̀dọ̀: Sacred Earth, Thresholds & Protective Markers" }} — Ọdịnala | Ǹkọ̀ mị̀ Ìgbò{% endblock %}
+
+{% block content %}
+<main class="container py-4">
+  <article class="nkomigbo-monograph" data-subject="odinala" data-topic="edo-odo">
+    <header class="monograph-header">
+      <p class="eyebrow">Ọdịnala • Sacred Objects &amp; Boundary Lore</p>
+      <h1>{{ overview.title|default:"Èdò / Ọ̀dọ̀: Ritual Markers, Thresholds, and Dialectal Nuance" }}</h1>
+      <p class="subtitle">Archiving Regional Terms Carefully Without Conflating Distinct Igbo Traditions</p>
+      <figure class="monograph-hero">
+        <img src="{% static 'subjects/trad/oji2.jpg' %}" alt="Ceremonial Igbo context pending dedicated Èdò / Ọ̀dọ̀ photograph" loading="lazy" />
+        <figcaption>Stage a dedicated <code>subjects/sacred_objects/edo_odo/edo_odo_marker.jpg</code> asset when ready.</figcaption>
+      </figure>
+    </header>
+
+    <section>
+      <h2>1. Disambiguation and Scope Note</h2>
+      <p>
+        In Igbo archives, <strong>Èdò</strong> and <strong>Ọ̀dọ̀</strong> can refer to distinct ritual objects, earth/boundary
+        markers, deities, or mortar/pestle terms depending on dialect and town—and <em>Edo</em> also names a neighboring
+        Edoid nation and historical kingdom. Keep dialectal glosses explicit so learners never conflate homonyms.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Documentation Checklist for This Entry</h2>
+      <ul>
+        <li><strong>Exact Tone &amp; Orthography:</strong> Record the community's preferred diacritics and plural forms.</li>
+        <li><strong>Material &amp; Site:</strong> Note whether the referent is a boundary stone, shrine mound, wooden implement, or title emblem.</li>
+        <li><strong>Custodianship &amp; Access:</strong> Flag any restricted rites, gender rules, or photography prohibitions prior to upload.</li>
+      </ul>
+    </section>
+  </article>
+</main>
+{% endblock %}

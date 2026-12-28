@@ -1,0 +1,90 @@
+<!-- C:\hosting\nkomigbo_hosting\subjects\templates\subjects\odinala\sacred_objects\ose_oji.html -->
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}{{ overview.title|default:"Ose Ọjị (Alligator Pepper)" }} — Ọdịnala | Ǹkọ̀ mị̀ Ìgbò{% endblock %}
+
+{% block content %}
+<main class="container py-4">
+  <article class="nkomigbo-monograph" data-subject="odinala" data-topic="ose-oji">
+    <header class="monograph-header">
+      <p class="eyebrow">Ọdịnala • Sacred Elements &amp; Ritual Objects</p>
+      <h1>{{ overview.title|default:"Ose Ọjị (Alligator Pepper): Vitality, Truthful Speech, and Sacred Awakening" }}</h1>
+      <p class="subtitle">Aframomum melegueta in Igbo Hospitality, Invocation, Covenant, and Herbal Lore</p>
+      <figure class="monograph-hero">
+        <img src="{% static 'subjects/trad/oji2.jpg' %}" alt="Traditional Igbo ceremonial kolanut presentation context" loading="lazy" />
+        <figcaption>Ceremonial context note: stage a dedicated <code>subjects/sacred_objects/ose_oji/ose_oji_pod.jpg</code> asset when ready.</figcaption>
+      </figure>
+    </header>
+
+    <section>
+      <h2>1. Botanical Identity and Structure</h2>
+      <p>
+        <strong>Ose Ọjị</strong>—alligator pepper (<em>Aframomum melegueta</em>, a member of the ginger family, Zingiberaceae)—is
+        recognized by its leathery, reddish-brown ribbed pod enclosing a dense cluster of small, aromatic, fiery seeds.
+        In Igbo ceremonial hospitality, it travels beside <strong>Ọjị Igbo</strong> and <strong>Nzụ</strong> inside the <em>Ọkwá Ọjị</em>.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Spiritual and Symbolic Functions</h2>
+      <div class="table-responsive">
+        <table class="monograph-table">
+          <thead>
+            <tr>
+              <th>Attribute</th>
+              <th>Symbolic Register</th>
+              <th>Ceremonial Role</th>
+              <th>Visual Slot</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Clustered Seeds</strong></td>
+              <td>Multiplicity &amp; lineage</td>
+              <td>Represents descendants, overlapping blessings, and strength in numbers.</td>
+              <td><code>static/subjects/sacred_objects/ose_oji/ose_seeds.jpg</code></td>
+            </tr>
+            <tr>
+              <td><strong>Pungent Heat</strong></td>
+              <td>Awakening &amp; clarity</td>
+              <td>Symbolizes sharpness of mind, courage in speech, and dispelling lethargy.</td>
+              <td><code>static/subjects/sacred_objects/ose_oji/ose_pod_open.jpg</code></td>
+            </tr>
+            <tr>
+              <td><strong>Unmasking Bite</strong></td>
+              <td>Accountability</td>
+              <td>Reinforces sincerity during oaths, reconciliations, and public arbitration.</td>
+              <td><code>static/subjects/sacred_objects/ose_oji/ose_oath.jpg</code></td>
+            </tr>
+            <tr>
+              <td><strong>Triad Balance</strong></td>
+              <td>Complementarity</td>
+              <td>Balances <strong>Nzụ</strong> (cooling peace/earth) and <strong>Ọjị</strong> (communion/life) with active vitality.</td>
+              <td><code>static/subjects/sacred_objects/ose_oji/okwa_triad.jpg</code></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>3. How Ose Ọjị Is Shared and Eaten</h2>
+      <p>
+        During <em>ịwạ ọjị</em> (breaking kolanut), the host or elder opens a pod and distributes individual seeds alongside
+        lobes of Ọjị Igbo. Chewing the seeds releases camphoraceous warmth and peppery heat that clears the palate and anchors
+        attention during elder proverbs (<em>ilu</em>).
+      </p>
+    </section>
+
+    <section>
+      <h2>4. Household, Healing, and Regional Notes</h2>
+      <p>
+        Beyond the <em>Ọkwá Ọjị</em>, households and traditional practitioners use alligator pepper in warming infusions,
+        postpartum/seasonal blends, and protective threshold prayers. As with all Ọdịnala elements, exact sharing order and
+        prohibitions depend on local community custom.
+      </p>
+    </section>
+  </article>
+</main>
+{% endblock %}
