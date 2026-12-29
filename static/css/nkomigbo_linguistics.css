@@ -71,3 +71,65 @@
   border: 1px solid #cbd5e1; border-radius: 6px; padding: 0.12rem 0.4rem; white-space: nowrap;
 }
 .h-pair-num { font-weight: 800; color: #06372b; text-align: center; vertical-align: middle !important; }
+
+
+.h-research-note {
+  margin: 1.5rem 0 0;
+  padding: 1.25rem 1.5rem;
+  border: 1px solid #d4a017;
+  border-left: 5px solid #0a4a3a;
+  border-radius: 14px;
+  background: #fffbeb;
+}
+.h-research-note h3 {
+  margin: 0 0 0.45rem;
+  color: #06372b;
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+.h-research-note p {
+  margin: 0 0 1rem;
+  color: #334155;
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+.h-research-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 0.75rem;
+  align-items: end;
+}
+.h-research-form label {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #06372b;
+  margin-bottom: 0.25rem;
+}
+.h-research-form input {
+  width: 100%;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #ffffff;
+  font-size: 0.9rem;
+}
+.h-research-actions {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+.h-btn-copy {
+  background: #0a4a3a;
+  color: #ffffff;
+  border: none;
+  border-radius: 999px;
+  padding: 0.55rem 1.15rem;
+  font-size: 0.86rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.h-btn-copy:hover { background: #06372b; color: #fde047; }
+.h-research-status { font-size: 0.84rem; color: #065f46; font-weight: 600; }

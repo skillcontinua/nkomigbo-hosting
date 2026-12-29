@@ -107,8 +107,8 @@
   <tr class="h-row-h"><td><span class="h-badge h-badge--h">+H / Shift</span></td><td><strong>CHỤỌ</strong></td><td><span class="h-ipa">/tʃʊɔ/</span></td><td>sacrifice</td><td><em>Chụọ aja nye Chi.</em></td></tr>
 </tbody>
 <tbody class="h-pair-group">
-  <tr class="h-row-base"><td rowspan="2" class="h-pair-num">25</td><td><span class="h-badge h-badge--base">Base</span></td><td><strong>OZI / AHỊA / OHỊA</strong></td><td><span class="h-ipa">/ozi/, /aɦĩa/, /oɦĩa/</span></td><td>message/errand; market; bush (Mbano, Nkwerre & adjoining areas)</td><td><em>Ahịa / ohịa (ATR dots follow harmony)</em></td><td rowspan="2">Dialect fricative / trigraph shift</td></tr>
-  <tr class="h-row-h"><td><span class="h-badge h-badge--h">+H / Shift</span></td><td><strong>OZHI / AZHỊA / OZHỊA</strong></td><td><span class="h-ipa">/oʒi/, /aʒĩa/, /oʒĩa/</span></td><td>digraph-to-trigraph shift (Enugu & Ebonyi fricative notes)</td><td><em>Verify vowel-harmony dots per lect.</em></td></tr>
+  <tr class="h-row-base"><td rowspan="2" class="h-pair-num">25</td><td><span class="h-badge h-badge--base">Base</span></td><td><strong>OZI / AHỊA / ỌHỊA</strong></td><td><span class="h-ipa">/ozi/, /aɦĩa/, /ɔɦĩa/</span></td><td>message/errand; market; bush (Mbano, Nkwerre &amp; adjoining areas)</td><td><em>Vowel-harmony-aligned dotted forms</em></td><td rowspan="2">Dialectal shift (see note below)</td></tr>
+  <tr class="h-row-h"><td><span class="h-badge h-badge--h">+H / Shift</span></td><td><strong>OZHI / AZHỊA / ỌZHỊA</strong></td><td><span class="h-ipa">/oʒi/, /aʒĩa/, /ɔʒĩa/</span></td><td>message/errand; market; bush (Mbano, Nkwerre &amp; adjoining areas)</td><td><em>Fricative shift in regional speech</em></td></tr>
 </tbody>
 <tbody class="h-pair-group">
   <tr class="h-row-base"><td rowspan="2" class="h-pair-num">26</td><td><span class="h-badge h-badge--base">Base</span></td><td><strong>AKWA</strong></td><td><span class="h-ipa">/akwa/</span></td><td>cloth; bed</td><td><em>Àkwà ọkụkụ / àkwà</em></td><td rowspan="2">Prosodic / H-glottal contrast</td></tr>
@@ -121,3 +121,38 @@
     </table>
   </div>
 </section>
+
+<section class="h-research-note" aria-label="Ongoing Dialect Research and Phoneme Submission">
+  <h3>Ongoing Dialectal Phoneme Research (Unfinished Verification)</h3>
+  <p>Dialect fricative / trigraph shift &mdash; digraph-to-trigraph shift (Enugu &amp; Ebonyi fricative notes). Verify vowel-harmony dots per letter before locking final orthography tables. This note sits outside the 27-pair proof columns because field verification is still in progress.</p>
+  <form class="h-research-form" onsubmit="event.preventDefault(); nkCopyPhonemeNote(this);">
+    <label for="nk-dialect-area">Dialect / Town / LGA</label>
+    <input id="nk-dialect-area" name="dialect_area" type="text" placeholder="e.g., Mbano, Nkwerre, Nsukka, Abakaliki" required />
+    <label for="nk-missing-sound">Proposed Missing Phoneme / Orthographic Form</label>
+    <input id="nk-missing-sound" name="missing_sound" type="text" placeholder="e.g., zh / gh / kp-h / vowel dot note" required />
+    <label for="nk-sample-word">Example Word, Gloss &amp; Vowel-Harmony Note</label>
+    <input id="nk-sample-word" name="sample_word" type="text" placeholder="e.g., word + meaning + ATR note" />
+    <div class="h-research-actions">
+      <button type="submit" class="h-btn-copy">Copy Submission for Archive Review</button>
+      <span class="h-research-status" role="status" aria-live="polite"></span>
+    </div>
+  </form>
+</section>
+<script>
+function nkCopyPhonemeNote(form) {
+  const area = form.dialect_area.value.trim();
+  const sound = form.missing_sound.value.trim();
+  const sample = form.sample_word.value.trim();
+  const summary = `Nkomigbo Phoneme Lead | Area: ${area} | Form: ${sound} | Note: ${sample}`;
+  const status = form.querySelector(".h-research-status");
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(summary).then(() => {
+      status.textContent = "Copied to clipboard for editorial/archival log.";
+    }).catch(() => {
+      status.textContent = summary;
+    });
+  } else {
+    status.textContent = summary;
+  }
+}
+</script>
