@@ -1,3 +1,4 @@
+# C:\hosting\nkomigbo_hosting\core\settings.py
 import dj_database_url
 import os
 from pathlib import Path
@@ -54,7 +55,18 @@ STATICFILES_DIRS = [BASE_DIR / 'static']
 MEDIA_URL = '/media/'
 MEDIA_ROOT = BASE_DIR / 'media'
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
-CSRF_TRUSTED_ORIGINS = ['https://mkomigbo24user.pythonanywhere.com','https://mkomigbo.com','https://nkomigbo.com']
+CSRF_TRUSTED_ORIGINS = [
+    'https://mkomigbo24user.pythonanywhere.com',
+    'https://mkomigbo.com',
+    'https://nkomigbo.com',
+    'https://nkomigbo.skillscontinua.pro',
+    'https://nkomigbo-hosting.onrender.com',
+    *[
+        origin.strip()
+        for origin in os.environ.get('CSRF_TRUSTED_ORIGINS', '').split(',')
+        if origin.strip()
+    ],
+]
 CSRF_COOKIE_SECURE = False
 SESSION_COOKIE_SECURE = False
 SITE_ID = 1
