@@ -27,7 +27,7 @@ REMAP = {
     "/static/images/subjects/odinala/eke-deity-amadioha-lightning.jpg": "/static/subjects/gods/amadi1.jpg",
     "/static/images/subjects/odinala/eke-symbol-sacred-python.jpg": "/static/subjects/gods/python_royal.jpg",
     "/static/images/subjects/odinala/eke-deity-ikenga.jpg": "/static/subjects/ikenga/ik_0.jpg",
-    "/static/images/subjects/odinala/oji-3-lobes-ikenga.jpg": "/static/subjects/ikenga/ik_1.jpg",
+    "/static/images/subjects/odinala/lobe3.jpg": "/static/subjects/ikenga/ik_1.jpg",
     "/static/images/subjects/odinala/eke-deity-agwu-nsi.jpg": "/static/subjects/ikenga/ik_2.jpg",
     "/static/images/subjects/odinala/eke-deity-nne-agwu.jpg": "/static/subjects/ikenga/ik_3.jpg",
     "/static/images/subjects/odinala/eke-deity-anyinu-sun.jpg": "/static/subjects/gods/amadi2.jpg",
@@ -36,14 +36,14 @@ REMAP = {
     "/static/images/subjects/odinala/market-day-orie-water.jpg": "/static/subjects/gods/royal_python.jpg",
     "/static/images/subjects/odinala/market-day-afo-earth.jpg": "/static/subjects/ikenga/ik_6.jpg",
     "/static/images/subjects/odinala/market-day-nkwo-air.jpg": "/static/subjects/gods/python_royal4.jpg",
-    "/static/images/subjects/odinala/cola-acuminata-vs-cola-nitida.jpg": "/static/subjects/ikenga/ik_7.jpg",
-    "/static/images/subjects/odinala/oji-1-lobe-mmuo.jpg": "/static/subjects/gods/ekwensu.png",
-    "/static/images/subjects/odinala/oji-2-lobes-gworo.jpg": "/static/subjects/ikenga/ik_8.jpg",
-    "/static/images/subjects/odinala/oji-4-lobes-udo-na-ngozi.jpg": "/static/subjects/ikenga/ik_9.jfif",
-    "/static/images/subjects/odinala/oji-5-lobes-omumu.jpg": "/static/subjects/ikenga/ik_10.jpg",
-    "/static/images/subjects/odinala/oji-6-lobes-ndi-ichie.jpg": "/static/subjects/ikenga/ik_0.jpg",
-    "/static/images/subjects/odinala/oji-7-lobes-asaa.jpg": "/static/subjects/ikenga/ik_1.jpg",
-    "/static/images/subjects/odinala/oji-8-lobes-asato.jpg": "/static/subjects/ikenga/ik_2.jpg",
+    "/static/images/subjects/odinala/oji_lobes_mil.jpg": "/static/subjects/ikenga/ik_7.jpg",
+    "/static/images/subjects/odinala/lobe1.jpg": "/static/subjects/gods/ekwensu.png",
+    "/static/images/subjects/odinala/lobe2.jpg": "/static/subjects/ikenga/ik_8.jpg",
+    "/static/images/subjects/odinala/lobe4.jpg": "/static/subjects/ikenga/ik_9.jfif",
+    "/static/images/subjects/odinala/lobe5.jpg": "/static/subjects/ikenga/ik_10.jpg",
+    "/static/images/subjects/odinala/lobe6.jpg": "/static/subjects/ikenga/ik_0.jpg",
+    "/static/images/subjects/odinala/lobe7.jpg": "/static/subjects/ikenga/ik_1.jpg",
+    "/static/images/subjects/odinala/lobe8.jpg": "/static/subjects/ikenga/ik_2.jpg",
 }
 
 def main():
@@ -98,3 +98,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
