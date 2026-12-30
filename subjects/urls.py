@@ -46,6 +46,15 @@ urlpatterns = [
     ),
     path('', views.subject_list, name='list'),  # /subjects/ - 21 subjects, 121 pages
     path(
+        'odinala/oji-igbo-kolanut-ritual-lobes-and-okwa-oji/',
+        RedirectView.as_view(
+            pattern_name='subjects:page',
+            permanent=True,
+        ),
+        {'subject_slug': 'odinala', 'page_slug': 'kola-nut-lobes-1-to-9-complete-igbo-exposition'},
+        name='odinala_oji_legacy_redirect',
+    ),
+    path(
         '<slug:subject_slug>/',
         views.subject_detail,
         name='detail',
