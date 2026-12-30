@@ -74,7 +74,7 @@ PAGES = [{'slug': 'four-market-days-and-four-elements-of-nature',
              '\n'
              '        <figure style="margin:22px 0;text-align:center">\n'
              '          <img '
-             'src="/static/images/subjects/odinala/oji_lobes_mil.jpg" '
+             'src="/static/images/subjects/odinala/oji_main.jpg" '
              'alt="Comparison of multi-lobed Cola acuminata (Oji Igbo) and two-lobed Cola nitida '
              '(Gworo)" style="max-width:100%;height:auto;border-radius:12px;border:1px solid '
              '#cbd5e1;box-shadow:0 4px 12px rgba(15,23,42,0.06)">\n'
@@ -360,7 +360,7 @@ PAGES = [{'slug': 'four-market-days-and-four-elements-of-nature',
              '\n'
              '        <figure style="margin:22px 0;text-align:center">\n'
              '          <img '
-             'src="/static/images/subjects/odinala/oji_lobes_mil.jpg" '
+             'src="/static/images/subjects/odinala/oji_main.jpg" '
              'alt="Comparison of multi-lobed Cola acuminata (Oji Igbo) and two-lobed Cola nitida '
              '(Gworo)" style="max-width:100%;height:auto;border-radius:12px;border:1px solid '
              '#cbd5e1;box-shadow:0 4px 12px rgba(15,23,42,0.06)">\n'
@@ -732,4 +732,5 @@ PAGES = [{'slug': 'four-market-days-and-four-elements-of-nature',
         </blockquote>""",
     },    
 ]
+
 
