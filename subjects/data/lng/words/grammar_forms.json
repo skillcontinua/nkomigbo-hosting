@@ -319,114 +319,39 @@
       "rows": [
         [
           "",
-          "Bilabial",
-          "Labio-dental",
-          "Dental/Alveolar",
-          "Post-alveolar",
-          "Palatal",
-          "Velar",
-          "Labial– velar",
-          "Glottal"
+          "Bilabial | Labio-dental | Dental/Alveolar | Post-alveolar | Palatal | Velar | Labial– velar | Glottal"
         ],
         [
           "Plosive",
-          "voiceless",
-          "p",
-          "",
-          "t",
-          "",
-          "",
-          "k",
-          "kʷ",
-          "k͡p",
-          ""
+          "voiceless | p |  | t |  |  | k | kʷ | k͡p | "
         ],
         [
           "voiced",
-          "b~m",
-          "",
-          "d",
-          "",
-          "",
-          "ɡ~ŋ",
-          "ɡʷ~ŋʷ",
-          "ɡ͡b",
-          ""
+          "b~m |  | d |  |  | ɡ~ŋ | ɡʷ~ŋʷ | ɡ͡b | "
         ],
         [
           "Affricate",
-          "voiceless",
-          "",
-          "",
-          "",
-          "tʃ",
-          "",
-          "",
-          "",
-          "",
-          ""
+          "voiceless |  |  |  | tʃ |  |  |  |  | "
         ],
         [
           "voiced",
-          "",
-          "",
-          "",
-          "dʒ",
-          "",
-          "",
-          "",
-          "",
-          ""
+          " |  |  | dʒ |  |  |  |  | "
         ],
         [
           "Fricative",
-          "voiceless",
-          "",
-          "f",
-          "s",
-          "ʃ",
-          "",
-          "",
-          "",
-          "",
-          ""
+          "voiceless |  | f | s | ʃ |  |  |  |  | "
         ],
         [
           "voiced",
-          "",
-          "",
-          "z",
-          "",
-          "",
-          "ɣ",
-          "",
-          "",
-          "ɦ~ɦ̃"
+          " |  | z |  |  | ɣ |  |  | ɦ~ɦ̃"
         ],
         [
           "Approxi- mant",
-          "central",
-          "",
-          "",
-          "",
-          "",
-          "j~ɲ",
-          "",
-          "",
-          "w",
-          ""
+          "central |  |  |  |  | j~ɲ |  |  | w | "
         ],
         [
           "lateral",
-          "",
-          "",
-          "",
-          "l~n",
-          "",
-          "",
-          "",
-          "",
-          ""
+          " |  |  | l~n |  |  |  |  | "
         ]
       ]
     },
@@ -442,155 +367,85 @@
           "",
           "Labial",
           "Alveolar",
-          "Alveolo-palatal",
-          "Velar",
-          "Labial–velar",
-          "Glottal"
+          "Alveolo-palatal | Velar | Labial–velar | Glottal"
         ],
         [
           "Plosive",
           "voiceless",
           "p",
-          "pʲ",
-          "t",
-          "tɕ",
-          "k",
-          "kʷ",
-          "ƙ͜ƥ",
-          ""
+          "pʲ | t | tɕ | k | kʷ | ƙ͜ƥ | "
         ],
         [
           "aspirated",
           "pʰ",
           "pʲʰ",
-          "tʰ",
-          "tɕʰ",
-          "kʰ",
-          "kʷʰ",
-          ""
+          "tʰ | tɕʰ | kʰ | kʷʰ | "
         ],
         [
           "voiced",
           "b",
           "bʲ",
-          "d",
-          "dʑ",
-          "ɡ",
-          "ɡʷ",
-          "ɠ͜ɓ",
-          ""
+          "d | dʑ | ɡ | ɡʷ | ɠ͜ɓ | "
         ],
         [
           "voiced aspirated",
           "bʱ",
           "bʲʱ",
-          "dʱ",
-          "dʑʱ",
-          "ɡʱ",
-          "",
-          ""
+          "dʱ | dʑʱ | ɡʱ |  | "
         ],
         [
           "Fricative",
           "voiceless",
           "f",
-          "",
-          "s",
-          "",
-          "",
-          "",
-          "",
-          ""
+          " | s |  |  |  |  | "
         ],
         [
           "voiceless nasalized",
           "f̃",
           "",
-          "s̃",
-          "",
-          "",
-          "",
-          "",
-          ""
+          "s̃ |  |  |  |  | "
         ],
         [
           "voiced",
           "v",
           "",
-          "z",
-          "",
-          "ɣ",
-          "ɣʷ",
-          "",
-          ""
+          "z |  | ɣ | ɣʷ |  | "
         ],
         [
           "voiced nasalized",
           "ṽ",
           "",
-          "z̃",
-          "",
-          "",
-          "",
-          "",
-          ""
+          "z̃ |  |  |  |  | "
         ],
         [
           "Trill",
           "plain",
           "",
-          "",
-          "r",
-          "",
-          "",
-          "",
-          "",
-          ""
+          " | r |  |  |  |  | "
         ],
         [
           "nasalized",
           "",
           "",
-          "r̃",
-          "",
-          "",
-          "",
-          "",
-          ""
+          "r̃ |  |  |  |  | "
         ],
         [
           "Approximant",
           "voiceless",
           "",
-          "",
-          "",
-          "j̊",
-          "",
-          "w̥",
-          "",
-          "h"
+          " |  | j̊ |  | w̥ |  | h"
         ],
         [
           "voiceless nasalized",
           "",
           "",
-          "",
-          "j̊̃",
-          "",
-          "w̥̃",
-          "",
-          "h̃"
+          " | j̊̃ |  | w̥̃ |  | h̃"
         ],
         [
           "voiced",
           "",
           "",
-          "l",
-          "j",
-          "",
-          "w",
-          "",
-          ""
+          "l | j |  | w |  | "
         ]
       ]
     },

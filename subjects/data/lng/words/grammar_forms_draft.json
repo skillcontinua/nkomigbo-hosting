@@ -235,97 +235,31 @@
       "rows": [
         [
           "",
-          "Bilabial",
-          "Labio-dental",
-          "Dental/Alveolar",
-          "Post-alveolar",
-          "Palatal",
-          "Velar",
-          "Labial-velar",
-          "Glottal"
+          "Bilabial | Labio-dental | Dental/Alveolar | Post-alveolar | Palatal | Velar | Labial-velar | Glottal"
         ],
         [
           "Nasal",
-          "m",
-          "",
-          "n",
-          "",
-          "ɲ",
-          "ŋ",
-          "ŋʷ",
-          "",
-          ""
+          "m |  | n |  | ɲ | ŋ | ŋʷ |  | "
         ],
         [
           "Plosive",
-          "p",
-          "b",
-          "",
-          "t",
-          "d",
-          "",
-          "",
-          "k",
-          "ɡ",
-          "kʷ",
-          "ɡʷ",
-          "k͡p",
-          "ɡ͡b",
-          ""
+          "p | b |  | t | d |  |  | k | ɡ | kʷ | ɡʷ | k͡p | ɡ͡b | "
         ],
         [
           "Affricate",
-          "",
-          "",
-          "",
-          "tʃ",
-          "dʒ",
-          "",
-          "",
-          "",
-          "",
-          ""
+          " |  |  | tʃ | dʒ |  |  |  |  | "
         ],
         [
           "Fricative",
-          "",
-          "f",
-          "",
-          "s",
-          "z",
-          "ʃ",
-          "",
-          "",
-          "",
-          "ɣ",
-          "",
-          "",
-          "ɦ"
+          " | f |  | s | z | ʃ |  |  |  | ɣ |  |  | ɦ"
         ],
         [
           "Approximant",
-          "central",
-          "",
-          "",
-          "",
-          "ɹ",
-          "j",
-          "",
-          "",
-          "w",
-          ""
+          "central |  |  |  | ɹ | j |  |  | w | "
         ],
         [
           "lateral",
-          "",
-          "",
-          "",
-          "l",
-          "",
-          "",
-          "",
-          "",
-          ""
+          " |  |  | l |  |  |  |  | "
         ]
       ]
     },
