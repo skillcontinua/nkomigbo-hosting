@@ -569,7 +569,7 @@
     <div class="nk-tracks-showcase-top">
       <div>
         <h2 class="nk-tracks-title" id="nk-tracks-heading">Everyday Usage Tracks</h2>
-        <p class="nk-tracks-sub">Start with a track card below—<strong>Word</strong> covers grammar, alphabet, consonants, vowels, and orthography details.</p>
+        <p class="nk-tracks-sub">Choose a track card below. Chapters stay tucked away until you open a track or <strong>All Chapters</strong>.</p>
       </div>
     </div>
 
@@ -581,30 +581,32 @@
             <span class="nk-hub-count" data-track-count="word">Chapters</span>
           </div>
           <h3>Word</h3>
-          <p>Grammar, alphabet, consonants, vowels (<span lang="ig">nkwekọrịta ụdaume</span>), tonal rules, and living usage details.</p>
+          <p><strong>Sequence:</strong> Alphabet &rarr; Vowels &amp; vowel types &rarr; Consonants, types &amp; groupings &rarr; Vowel harmony (<span lang="ig">nkwekọrịta ụdaume</span>) &rarr; Parts of speech &amp; Igbo grammar proper.</p>
           <div class="nk-hub-topics" aria-label="Word track topics">
-            <a class="nk-hub-chip" href="/subjects/lang2/igbo-vowel-harmony-nkwekorita-udaume/">Vowels &amp; Harmony</a>
-            <a class="nk-hub-chip" href="/subjects/lang2/tonal-grammar-and-semantic-precision/">Tone &amp; Grammar</a>
-            <a class="nk-hub-chip" href="/subjects/language1/h-effect-aspiration-and-minimal-pairs/">Consonants &amp; H-Effect</a>
+            <a class="nk-hub-chip" href="/subjects/lang2/igbo-vowel-harmony-nkwekorita-udaume/">Alphabet, Vowels &amp; Harmony</a>
+            <a class="nk-hub-chip" href="/subjects/language1/h-effect-aspiration-and-minimal-pairs/">Consonants &amp; Groupings</a>
+            <a class="nk-hub-chip" href="/subjects/lang2/tonal-grammar-and-semantic-precision/">Parts of Speech &amp; Grammar</a>
           </div>
         </div>
-        <button type="button" class="nk-hub-btn" data-track-jump="word">Enter Word &rarr;</button>
+        <button type="button" class="nk-hub-btn" data-track-jump="word">Open Word &rarr;</button>
       </article>
+
       <article class="nk-hub-card">
         <div>
           <div class="nk-hub-meta">
             <span class="nk-card-badge" style="margin-bottom:0;">Track &middot; Number</span>
-            <span class="nk-hub-count" data-track-count="number">Chapters</span>
+            <span class="nk-hub-count" data-track-count="number">Cross-linked</span>
           </div>
           <h3>Number</h3>
-          <p>Vigecimal counting, numerals, market tallying, and <span lang="ig">Ịgụ Afọ</span> calendar reckoning.</p>
+          <p>Dedicated counting track (scoped separately): vigesimal numerals, market tallies, and <span lang="ig">Ịgụ Afọ</span> calendar reckoning.</p>
           <div class="nk-hub-topics" aria-label="Number track topics">
             <a class="nk-hub-chip" href="/subjects/language1/onu-ogugu-igbo-counting-and-vigecimal-mathematics/">Ọnụ Ọgụgụ (Base-20)</a>
             <a class="nk-hub-chip" href="/amuzhi/">Ịgụ Afọ / Amuzhi</a>
           </div>
         </div>
-        <button type="button" class="nk-hub-btn" data-track-jump="number">Enter Number &rarr;</button>
+        <button type="button" class="nk-hub-btn" data-track-jump="number">Open Number &rarr;</button>
       </article>
+
       <article class="nk-hub-card">
         <div>
           <div class="nk-hub-meta">
@@ -612,13 +614,14 @@
             <span class="nk-hub-count" data-track-count="reference">Chapters</span>
           </div>
           <h3>Reference</h3>
-          <p>Dictionaries, dialect continuum, glossaries, and cross-referenced indexes.</p>
+          <p>Dictionaries &amp; <span lang="ig">Ọ̀bà Ọ̀kwụ̀</span> archive files, dialect continuum, glossaries, and monograph indexes.</p>
           <div class="nk-hub-topics" aria-label="Reference track topics">
+            <a class="nk-hub-chip" href="/subjects/lang2/oba-okwu-and-utoasusu-igbo/">Ọ̀bà Ọ̀kwụ̀ Lexicon</a>
             <a class="nk-hub-chip" href="/subjects/lang2/dialect-continuum-and-standard-igbo-evolution/">Dialect Continuum</a>
             <a class="nk-hub-chip" href="/subjects/monographs/?subject=lang2">PDF Monograph</a>
           </div>
         </div>
-        <button type="button" class="nk-hub-btn" data-track-jump="reference">Enter Reference &rarr;</button>
+        <button type="button" class="nk-hub-btn" data-track-jump="reference">Open Reference &rarr;</button>
       </article>
     </div>
 
@@ -629,7 +632,7 @@
       <button type="button" class="nk-track-pill" data-filter="number" aria-pressed="false">Number</button>
       <button type="button" class="nk-track-pill" data-filter="reference" aria-pressed="false">Reference</button>
       <button type="button" class="nk-track-pill" data-filter="all" aria-pressed="false">All Chapters</button>
-      <span id="nk-track-status" class="nk-track-status" aria-live="polite">Showing {{ pages|length }} of {{ pages|length }} chapters (All tracks)</span>
+      <span id="nk-track-status" class="nk-track-status" aria-live="polite">Showing {{ pages|length }} of {{ pages|length }} chapters (Tracks Hub)</span>
     </div>
   </section>
   {% endif %}
@@ -734,6 +737,10 @@
     countEls.forEach(function (el) {
       const key = el.getAttribute('data-track-count');
       const n = trackCounts[key] || 0;
+      if (key === 'number' && n === 0) {
+        el.textContent = 'Cross-linked';
+        return;
+      }
       el.textContent = n + (n === 1 ? ' chapter' : ' chapters');
     });
 
