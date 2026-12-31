@@ -161,7 +161,11 @@
       {% include "subjects/_h_effect_pairs.html" %}
     {% endif %}
 
-    {% if lng_manifest %}
+    {% if lng_manifests %}
+      {% for m in lng_manifests %}
+        {% include "subjects/_lng_manifest_tables.html" with manifest=m %}
+      {% endfor %}
+    {% elif lng_manifest %}
       {% include "subjects/_lng_manifest_tables.html" with manifest=lng_manifest %}
     {% endif %}
 

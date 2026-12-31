@@ -24,12 +24,15 @@ from .moon_phases_odinala import (
 LNG_DATA_ROOT = Path(settings.BASE_DIR) / "subjects" / "data" / "lng"
 
 LNG_PAGE_MANIFESTS = {
-    "igbo-alphabet-and-orthography-foundations": ("words", "alphabet_orthography"),
-    "igbo-vowels-and-vowel-classes": ("words", "vowel_classes"),
-    "igbo-consonants-types-and-groupings": ("words", "consonant_inventory"),
-    "igbo-vowel-harmony-nkwekorita-udaume": ("words", "vowel_word_forms"),
-    "tonal-grammar-and-semantic-precision": ("words", "grammar_forms"),
-    "onu-ogugu-igbo-counting-and-vigecimal-mathematics": ("numbers", "vigesimal_base20_counting"),
+    "igbo-alphabet-and-orthography-foundations": [("words", "alphabet_orthography")],
+    "igbo-vowels-and-vowel-classes": [("words", "vowel_classes")],
+    "igbo-consonants-types-and-groupings": [("words", "consonant_inventory")],
+    "igbo-vowel-harmony-nkwekorita-udaume": [("words", "vowel_word_forms")],
+    "tonal-grammar-and-semantic-precision": [("words", "grammar_forms")],
+    "onu-ogugu-igbo-counting-and-vigecimal-mathematics": [
+        ("numbers", "vigesimal_base20_counting"),
+        ("numbers", "decimal_base10_counting"),
+    ],
 }
 
 
@@ -41,6 +44,16 @@ def load_lng_manifest(bucket: str, topic_key: str) -> dict | None:
     if not path.is_file():
         return None
     return json.loads(path.read_text(encoding="utf-8"))
+
+
+def load_lng_manifests(page_slug: str) -> list[dict]:
+    refs = LNG_PAGE_MANIFESTS.get(page_slug) or []
+    loaded = []
+    for bucket, topic_key in refs:
+        manifest = load_lng_manifest(bucket, topic_key)
+        if manifest is not None:
+            loaded.append(manifest)
+    return loaded
 
 
 def get_renderable_media(enrichment: dict) -> list[dict]:
@@ -270,17 +283,15 @@ def page_detail(request, subject_slug, page_slug):
     next_page = pages[idx + 1] if 0 <= idx < len(pages) - 1 else None
     prev_page = pages[idx - 1] if idx > 0 else None
 
-    lng_manifest = None
-    manifest_ref = LNG_PAGE_MANIFESTS.get(page.slug)
-    if manifest_ref:
-        lng_manifest = load_lng_manifest(*manifest_ref)
+    lng_manifests = load_lng_manifests(page.slug)
 
     return render(request, 'subjects/page_detail.html', {
         'subject': subject,
         'page': page,
         'next_page': next_page,
         'prev_page': prev_page,
-        'lng_manifest': lng_manifest,
+        'lng_manifests': lng_manifests,
+        'lng_manifest': lng_manifests[0] if lng_manifests else None,
     })
 
 
