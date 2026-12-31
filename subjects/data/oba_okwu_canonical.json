@@ -3,7 +3,7 @@
     "input_entries": 23043,
     "canonical_entries": 10935,
     "with_gloss": 5189,
-    "variants_flagged": 433
+    "variants_flagged": 431
   },
   "entries": [
     {
@@ -908,10 +908,8 @@
         "txt_lexicon_variant",
         "grammar_dictionary"
       ],
-      "variant_glosses": [
-        "Contentment, Satiety,    Satisfaction"
-      ],
-      "needs_review": true
+      "variant_glosses": [],
+      "needs_review": false
     },
     {
       "key": "afookuko",
@@ -14156,7 +14154,7 @@
         "txt_lexicon_variant"
       ],
       "variant_glosses": [
-        "Thirteenth  Igbo alphabet"
+        "Thirteenth Igbo alphabet"
       ],
       "needs_review": true
     },
@@ -45375,7 +45373,7 @@
         "grammar_dictionary"
       ],
       "variant_glosses": [
-        "`\t\t Guessing wrogly"
+        "` Guessing wrogly"
       ],
       "needs_review": true
     },
@@ -73292,10 +73290,8 @@
         "txt_lexicon_variant",
         "grammar_dictionary"
       ],
-      "variant_glosses": [
-        "So, Therefore,  Thus"
-      ],
-      "needs_review": true
+      "variant_glosses": [],
+      "needs_review": false
     },
     {
       "key": "yana",
