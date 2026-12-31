@@ -129,6 +129,44 @@
     color: #fde047;
   }
   .nk-hub-btn:hover { background: #06372b; color: #fde047; }
+  .nk-hub-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  .nk-hub-count {
+    font-size: 0.76rem;
+    font-weight: 800;
+    color: #06372b;
+    background: #eaf4f0;
+    border: 1px solid #c5d8d0;
+    padding: 2px 9px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .nk-hub-topics {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 12px;
+  }
+  .nk-hub-chip {
+    font-size: 0.76rem;
+    font-weight: 600;
+    color: #06372b;
+    background: #f4f8f6;
+    border: 1px solid #d7e5df;
+    padding: 3px 9px;
+    border-radius: 8px;
+    text-decoration: none;
+  }
+  .nk-hub-chip:hover {
+    background: #0a4a3a;
+    border-color: #0a4a3a;
+    color: #fde047;
+  }
 
   .nk-tracks-bar {
     display: flex;
@@ -538,25 +576,47 @@
     <div class="nk-hub-grid" aria-label="Contemporary Igbo Tracks">
       <article class="nk-hub-card nk-hub-card--primary">
         <div>
-          <span class="nk-card-badge">Core Track &middot; Word</span>
+          <div class="nk-hub-meta">
+            <span class="nk-card-badge" style="margin-bottom:0;">Core Track &middot; Word</span>
+            <span class="nk-hub-count" data-track-count="word">Chapters</span>
+          </div>
           <h3>Word</h3>
           <p>Grammar, alphabet, consonants, vowels (<span lang="ig">nkwekọrịta ụdaume</span>), tonal rules, and living usage details.</p>
+          <div class="nk-hub-topics" aria-label="Word track topics">
+            <a class="nk-hub-chip" href="/subjects/lang2/igbo-vowel-harmony-nkwekorita-udaume/">Vowels &amp; Harmony</a>
+            <a class="nk-hub-chip" href="/subjects/lang2/tonal-grammar-and-semantic-precision/">Tone &amp; Grammar</a>
+            <a class="nk-hub-chip" href="/subjects/language1/h-effect-aspiration-and-minimal-pairs/">Consonants &amp; H-Effect</a>
+          </div>
         </div>
         <button type="button" class="nk-hub-btn" data-track-jump="word">Enter Word &rarr;</button>
       </article>
       <article class="nk-hub-card">
         <div>
-          <span class="nk-card-badge">Track &middot; Number</span>
+          <div class="nk-hub-meta">
+            <span class="nk-card-badge" style="margin-bottom:0;">Track &middot; Number</span>
+            <span class="nk-hub-count" data-track-count="number">Chapters</span>
+          </div>
           <h3>Number</h3>
           <p>Vigecimal counting, numerals, market tallying, and <span lang="ig">Ịgụ Afọ</span> calendar reckoning.</p>
+          <div class="nk-hub-topics" aria-label="Number track topics">
+            <a class="nk-hub-chip" href="/subjects/language1/onu-ogugu-igbo-counting-and-vigecimal-mathematics/">Ọnụ Ọgụgụ (Base-20)</a>
+            <a class="nk-hub-chip" href="/amuzhi/">Ịgụ Afọ / Amuzhi</a>
+          </div>
         </div>
         <button type="button" class="nk-hub-btn" data-track-jump="number">Enter Number &rarr;</button>
       </article>
       <article class="nk-hub-card">
         <div>
-          <span class="nk-card-badge">Track &middot; Reference</span>
+          <div class="nk-hub-meta">
+            <span class="nk-card-badge" style="margin-bottom:0;">Track &middot; Reference</span>
+            <span class="nk-hub-count" data-track-count="reference">Chapters</span>
+          </div>
           <h3>Reference</h3>
           <p>Dictionaries, dialect continuum, glossaries, and cross-referenced indexes.</p>
+          <div class="nk-hub-topics" aria-label="Reference track topics">
+            <a class="nk-hub-chip" href="/subjects/lang2/dialect-continuum-and-standard-igbo-evolution/">Dialect Continuum</a>
+            <a class="nk-hub-chip" href="/subjects/monographs/?subject=lang2">PDF Monograph</a>
+          </div>
         </div>
         <button type="button" class="nk-hub-btn" data-track-jump="reference">Enter Reference &rarr;</button>
       </article>
@@ -665,6 +725,18 @@
     const filterButtons = Array.from(bar.querySelectorAll('[data-filter]'));
     const jumpButtons = Array.from(document.querySelectorAll('[data-track-jump]'));
     const cards = Array.from(grid.querySelectorAll('.nk-card'));
+    const countEls = Array.from(document.querySelectorAll('[data-track-count]'));
+    const trackCounts = { word: 0, number: 0, reference: 0 };
+    cards.forEach(function (card) {
+      const t = card.getAttribute('data-track') || 'reference';
+      trackCounts[t] = (trackCounts[t] || 0) + 1;
+    });
+    countEls.forEach(function (el) {
+      const key = el.getAttribute('data-track-count');
+      const n = trackCounts[key] || 0;
+      el.textContent = n + (n === 1 ? ' chapter' : ' chapters');
+    });
+
     const validModes = new Set(['hub', 'word', 'number', 'reference', 'all']);
 
     function applyMode(mode, updateHash, scrollToChapters) {
