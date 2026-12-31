@@ -42,6 +42,94 @@
   .nk-amuzhi-strip a { color: #fde047; font-weight: 700; text-decoration: none; }
   .nk-amuzhi-strip a:hover { text-decoration: underline; }
 
+  /* Primary Everyday Usage Tracks Showcase (lang2) */
+  .nk-tracks-showcase {
+    background: linear-gradient(180deg, #f4f9f6 0%, #ffffff 100%);
+    border: 2px solid #d4a017;
+    border-radius: 20px;
+    padding: 24px 26px 26px;
+    margin: 0 0 26px;
+    box-shadow: 0 12px 28px rgba(6, 55, 43, 0.09);
+  }
+  .nk-tracks-showcase-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px 16px;
+    margin-bottom: 18px;
+  }
+  .nk-tracks-title {
+    margin: 0;
+    color: #06372b;
+    font-size: 1.35rem;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+  }
+  .nk-tracks-sub {
+    margin: 4px 0 0;
+    color: #475569;
+    font-size: 0.92rem;
+  }
+
+  .nk-hub-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
+    gap: 18px;
+    margin: 0 0 18px;
+  }
+  .nk-hub-card {
+    background: #ffffff;
+    border: 1.5px solid #c5d8d0;
+    border-top: 5px solid #0a4a3a;
+    border-radius: 16px;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+    box-shadow: 0 6px 18px rgba(6, 55, 43, 0.06);
+    transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+  }
+  .nk-hub-card--primary {
+    border-color: #d4a017;
+    border-top: 5px solid #d4a017;
+    background: linear-gradient(180deg, #fffdf5 0%, #ffffff 100%);
+  }
+  .nk-hub-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 28px rgba(6, 55, 43, 0.12);
+  }
+  .nk-hub-card h3 {
+    margin: 0 0 8px;
+    color: #06372b;
+    font-size: 1.24rem;
+    font-weight: 800;
+  }
+  .nk-hub-card p {
+    margin: 0;
+    color: #334155;
+    font-size: 0.92rem;
+    line-height: 1.55;
+  }
+  .nk-hub-btn {
+    align-self: flex-start;
+    background: #0a4a3a;
+    color: #ffffff;
+    border: none;
+    border-radius: 999px;
+    padding: 10px 18px;
+    font-size: 0.88rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.15s ease, color 0.15s ease;
+  }
+  .nk-hub-card--primary .nk-hub-btn {
+    background: #06372b;
+    color: #fde047;
+  }
+  .nk-hub-btn:hover { background: #06372b; color: #fde047; }
+
   .nk-tracks-bar {
     display: flex;
     flex-wrap: wrap;
@@ -49,11 +137,11 @@
     gap: 10px 12px;
     background: #f4f8f6;
     border: 1px solid #d1e0da;
-    border-left: 4px solid #d4a017;
+    border-left: 4px solid #0a4a3a;
     border-radius: 14px;
-    padding: 14px 18px;
-    margin: 0 0 24px;
-    font-size: 0.9rem;
+    padding: 12px 16px;
+    margin: 0;
+    font-size: 0.88rem;
     color: #06372b;
   }
   .nk-track-pill {
@@ -74,13 +162,24 @@
     color: #fde047;
   }
   .nk-track-status {
-    color: #475569;
-    font-size: 0.84rem;
-    font-weight: 600;
+    color: #334155;
+    font-size: 0.85rem;
+    font-weight: 700;
     margin-left: auto;
   }
 
-  .nk-section-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; border-bottom: 1.5px solid #e2e8f0; padding-bottom: 10px; }
+  .nk-section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 18px;
+    border-bottom: 1.5px solid #e2e8f0;
+    padding-bottom: 10px;
+    scroll-margin-top: 24px;
+  }
+  .nk-section-head--muted h2 { color: #334155; font-size: 1.15rem; }
   .nk-section-head h2 { color: #0a4a3a; font-size: 1.4rem; font-weight: 800; margin: 0; }
   .nk-section-head p { color: #64748b; font-size: 0.9rem; margin: 0; }
 
@@ -390,6 +489,13 @@
   .nk-cycle-card--lunar .nk-cycle-cta:hover {
     background: #78350f;
   }
+
+  @media (max-width: 640px) {
+    .nk-subject-shell { padding: 0 14px 36px; }
+    .nk-hero { padding: 26px 20px; border-radius: 16px; }
+    .nk-tracks-showcase { padding: 18px 16px; border-radius: 16px; }
+    .nk-track-status { margin-left: 0; width: 100%; }
+  }
 </style>
 
 <div class="nk-subject-shell">
@@ -421,22 +527,59 @@
     <a class="nk-read-btn" href="/subjects/language1/h-effect-aspiration-and-minimal-pairs/">Open H-Effect Pairs &rarr;</a>
   </div>
   {% elif subject.slug == 'lang2' %}
-  <div class="nk-tracks-bar" id="nk-track-filters" role="group" aria-label="Filter Contemporary Igbo chapters by track">
-    <strong>Everyday Usage Tracks:</strong>
-    <button type="button" class="nk-track-pill is-active" data-filter="all" aria-pressed="true">All</button>
-    <button type="button" class="nk-track-pill" data-filter="word" aria-pressed="false">Word &middot; Orthography &amp; Grammar</button>
-    <button type="button" class="nk-track-pill" data-filter="number" aria-pressed="false">Number &middot; Counting &amp; <span lang="ig">Ịgụ Afọ</span></button>
-    <button type="button" class="nk-track-pill" data-filter="reference" aria-pressed="false">Reference &middot; Dictionary &amp; Glossaries</button>
-    <span id="nk-track-status" class="nk-track-status" aria-live="polite"></span>
-  </div>
+  <section class="nk-tracks-showcase" aria-labelledby="nk-tracks-heading">
+    <div class="nk-tracks-showcase-top">
+      <div>
+        <h2 class="nk-tracks-title" id="nk-tracks-heading">Everyday Usage Tracks</h2>
+        <p class="nk-tracks-sub">Start with a track card below—<strong>Word</strong> covers grammar, alphabet, consonants, vowels, and orthography details.</p>
+      </div>
+    </div>
+
+    <div class="nk-hub-grid" aria-label="Contemporary Igbo Tracks">
+      <article class="nk-hub-card nk-hub-card--primary">
+        <div>
+          <span class="nk-card-badge">Core Track &middot; Word</span>
+          <h3>Word</h3>
+          <p>Grammar, alphabet, consonants, vowels (<span lang="ig">nkwekọrịta ụdaume</span>), tonal rules, and living usage details.</p>
+        </div>
+        <button type="button" class="nk-hub-btn" data-track-jump="word">Enter Word &rarr;</button>
+      </article>
+      <article class="nk-hub-card">
+        <div>
+          <span class="nk-card-badge">Track &middot; Number</span>
+          <h3>Number</h3>
+          <p>Vigecimal counting, numerals, market tallying, and <span lang="ig">Ịgụ Afọ</span> calendar reckoning.</p>
+        </div>
+        <button type="button" class="nk-hub-btn" data-track-jump="number">Enter Number &rarr;</button>
+      </article>
+      <article class="nk-hub-card">
+        <div>
+          <span class="nk-card-badge">Track &middot; Reference</span>
+          <h3>Reference</h3>
+          <p>Dictionaries, dialect continuum, glossaries, and cross-referenced indexes.</p>
+        </div>
+        <button type="button" class="nk-hub-btn" data-track-jump="reference">Enter Reference &rarr;</button>
+      </article>
+    </div>
+
+    <div class="nk-tracks-bar" id="nk-track-filters" role="group" aria-label="Filter Contemporary Igbo chapters by track">
+      <strong>View:</strong>
+      <button type="button" class="nk-track-pill is-active" data-filter="hub" aria-pressed="true">Tracks Hub</button>
+      <button type="button" class="nk-track-pill" data-filter="word" aria-pressed="false">Word</button>
+      <button type="button" class="nk-track-pill" data-filter="number" aria-pressed="false">Number</button>
+      <button type="button" class="nk-track-pill" data-filter="reference" aria-pressed="false">Reference</button>
+      <button type="button" class="nk-track-pill" data-filter="all" aria-pressed="false">All Chapters</button>
+      <span id="nk-track-status" class="nk-track-status" aria-live="polite">Showing {{ pages|length }} of {{ pages|length }} chapters (All tracks)</span>
+    </div>
+  </section>
   {% endif %}
 
-  <div class="nk-section-head">
+  <div class="nk-section-head{% if subject.slug == 'lang2' %} nk-section-head--muted{% endif %}" id="nk-chapters-heading"{% if subject.slug == 'lang2' %} hidden{% endif %}>
     <h2>Reference Chapters</h2>
     <p>Explore the structured monographs and primary expositions in {{ subject.name }}.</p>
   </div>
 
-  <div class="nk-grid" id="nk-chapters-grid">
+  <div class="nk-grid" id="nk-chapters-grid"{% if subject.slug == 'lang2' %} hidden{% endif %}>
     {% for page in pages %}
     <article class="nk-card"{% if page.track_key %} data-track="{{ page.track_key }}"{% endif %}>
       <div>
@@ -455,7 +598,7 @@
     </div>
     {% endfor %}
     <div id="nk-filter-empty" class="nk-filter-empty" hidden>
-      No chapters match this track yet. <button type="button" class="nk-track-pill" data-filter="all" aria-pressed="false" style="margin-left:6px;">Show All</button>
+      No chapters match this track yet. <button type="button" class="nk-track-pill" id="nk-reset-filter" style="margin-left:6px;">Show All Chapters</button>
     </div>
   </div>
 
@@ -513,54 +656,79 @@
   (function () {
     const bar = document.getElementById('nk-track-filters');
     const grid = document.getElementById('nk-chapters-grid');
+    const heading = document.getElementById('nk-chapters-heading');
     const statusEl = document.getElementById('nk-track-status');
     const emptyEl = document.getElementById('nk-filter-empty');
+    const resetBtn = document.getElementById('nk-reset-filter');
     if (!bar || !grid) return;
 
-    const buttons = Array.from(document.querySelectorAll('[data-filter]'));
+    const filterButtons = Array.from(bar.querySelectorAll('[data-filter]'));
+    const jumpButtons = Array.from(document.querySelectorAll('[data-track-jump]'));
     const cards = Array.from(grid.querySelectorAll('.nk-card'));
-    const validFilters = new Set(buttons.map(function (b) { return b.getAttribute('data-filter'); }));
+    const validModes = new Set(['hub', 'word', 'number', 'reference', 'all']);
 
-    function applyFilter(filter, updateHash) {
-      const activeFilter = validFilters.has(filter) ? filter : 'all';
+    function applyMode(mode, updateHash, scrollToChapters) {
+      const activeMode = validModes.has(mode) ? mode : 'hub';
+      const isHub = activeMode === 'hub';
       let visibleCount = 0;
 
-      buttons.forEach(function (btn) {
-        const isMatch = btn.getAttribute('data-filter') === activeFilter;
+      filterButtons.forEach(function (btn) {
+        const isMatch = btn.getAttribute('data-filter') === activeMode;
         btn.classList.toggle('is-active', isMatch);
         btn.setAttribute('aria-pressed', isMatch ? 'true' : 'false');
       });
 
-      cards.forEach(function (card) {
-        const track = card.getAttribute('data-track') || 'reference';
-        const show = activeFilter === 'all' || track === activeFilter;
-        card.style.display = show ? '' : 'none';
-        if (show) visibleCount += 1;
-      });
+      if (heading) heading.hidden = isHub;
+      grid.hidden = isHub;
 
-      if (emptyEl) {
-        emptyEl.hidden = visibleCount > 0;
+      if (!isHub) {
+        cards.forEach(function (card) {
+          const track = card.getAttribute('data-track') || 'reference';
+          const show = activeMode === 'all' || track === activeMode;
+          card.style.display = show ? '' : 'none';
+          if (show) visibleCount += 1;
+        });
+        if (emptyEl) emptyEl.hidden = visibleCount > 0;
+      } else if (emptyEl) {
+        emptyEl.hidden = true;
       }
 
       if (statusEl) {
-        const label = activeFilter === 'all' ? 'All tracks' : activeFilter;
-        statusEl.textContent = 'Showing ' + visibleCount + ' of ' + cards.length + ' chapters (' + label + ')';
+        statusEl.textContent = isHub
+          ? 'Showing ' + cards.length + ' of ' + cards.length + ' chapters (All tracks · Hub)'
+          : 'Showing ' + visibleCount + ' of ' + cards.length + ' chapters (' + activeMode + ')';
       }
 
       if (updateHash && window.history && window.history.replaceState) {
-        const nextHash = activeFilter === 'all' ? '' : '#track=' + activeFilter;
+        const nextHash = isHub ? '' : '#track=' + activeMode;
         window.history.replaceState(null, '', window.location.pathname + window.location.search + nextHash);
+      }
+
+      if (scrollToChapters && !isHub && heading) {
+        heading.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
     }
 
-    buttons.forEach(function (btn) {
+    filterButtons.forEach(function (btn) {
       btn.addEventListener('click', function () {
-        applyFilter(btn.getAttribute('data-filter'), true);
+        applyMode(btn.getAttribute('data-filter'), true, false);
       });
     });
 
+    jumpButtons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        applyMode(btn.getAttribute('data-track-jump'), true, true);
+      });
+    });
+
+    if (resetBtn) {
+      resetBtn.addEventListener('click', function () {
+        applyMode('all', true, false);
+      });
+    }
+
     const hashMatch = (window.location.hash || '').match(/^#track=([a-z0-9_-]+)$/i);
-    applyFilter(hashMatch ? hashMatch[1].toLowerCase() : 'all', false);
+    applyMode(hashMatch ? hashMatch[1].toLowerCase() : 'hub', false, false);
   })();
 </script>
 {% endif %}
