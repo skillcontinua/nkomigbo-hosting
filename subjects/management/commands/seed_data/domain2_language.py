@@ -32,6 +32,42 @@ LANGUAGE_PAGES = {
     ],
     "lang2": [
         {
+            "slug": "igbo-alphabet-and-orthography-foundations",
+            "title": "Mkpụrụ Edemede: Igbo Alphabet Inventory and Orthography Foundations",
+            "subtitle": "Standard Onwụ 36-letter inventory, 43-letter thesis extensions, digraphs, and diacritic discipline",
+            "track": "word",
+            "order": 1,
+            "sources": "Onwụ Orthography Committee (1961); Emenanjo, E. N. (1978).",
+            "content": """<h2>1. Inventory Scope</h2>
+        <p>Standard Igbo writing builds on the <b>Onwụ</b> orthography while archival research in Nkomigbo tracks extended grapheme sets (including 43-letter thesis conventions) for historical and dialectal fidelity.</p>
+        <h2>2. Digraphs and Sub-Dots</h2>
+        <p>Co-articulated labial-velars (<b>gb, kp, kw, gw</b>), palatalized/nasal units (<b>ny, nw, ch, sh</b>), and sub-dotted vowels (<b>ị, ọ, ụ</b>) must stay intact during normalization and search.</p>""",
+        },
+        {
+            "slug": "igbo-vowels-and-vowel-classes",
+            "title": "Ụdaume: Vowel Classes, ATR Polarity, and Syllabic Nasals",
+            "subtitle": "Eight-vowel division, articulatory types, and syllabic nasal behavior in word roots",
+            "track": "word",
+            "order": 2,
+            "sources": "Williamson, K. (1972); Emenanjo, E. N. (1978).",
+            "content": """<h2>1. Core Vowel Classes</h2>
+        <p>Igbo distinguishes <b>+ATR</b> (<em>i, e, o, u</em>) and <b>-ATR</b> (<em>ị, a, ọ, ụ</em>) vowel sets that govern affix selection across verbs and nominals.</p>
+        <h2>2. Syllabic Nasals</h2>
+        <p>Nasals (<b>m, n, ṅ</b>) can carry tone as independent syllabic units in pronouns, prefixes, and reduplicated forms.</p>""",
+        },
+        {
+            "slug": "igbo-consonants-types-and-groupings",
+            "title": "Mgbochiume: Consonant Types, Aspiration, and Word Groupings",
+            "subtitle": "Plosives, fricatives, affricates, labial-velars, H-effect contrasts, and allowable clusters",
+            "track": "word",
+            "order": 3,
+            "sources": "Green, M. M. &amp; Igwe, G. E. (1963); Nkomigbo H-Effect Archive.",
+            "content": """<h2>1. Functional Consonant Types</h2>
+        <p>Consonants group by place and manner—stops, fricatives, affricates, sonorants, and doubly articulated labial-velars—shaping both lexical roots and morphophonemic alternations.</p>
+        <h2>2. Groupings and Contrasts</h2>
+        <p>Track consonant groupings alongside minimal-pair contrasts (including aspiration / H-effect notes) before applying harmony and clause syntax.</p>""",
+        },
+        {
             "slug": "igbo-vowel-harmony-nkwekorita-udaume",
             "title": "Nkwekọrịta Ụdaume: The Eight-Vowel Harmony System in Living Speech",
             "subtitle": "Light (ATR-) vs. Heavy (ATR+) vowel sets governing affixes and verb conjugation",
