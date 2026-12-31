@@ -59,6 +59,14 @@
     border-radius: 999px;
     font-size: 0.82rem;
     font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+  }
+  .nk-track-pill:hover,
+  .nk-track-pill.is-active {
+    background: #0a4a3a;
+    border-color: #0a4a3a;
+    color: #fde047;
   }
 
   .nk-section-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; border-bottom: 1.5px solid #e2e8f0; padding-bottom: 10px; }
@@ -80,6 +88,7 @@
   }
   .nk-card:hover { transform: translateY(-3px); border-color: #0a4a3a; box-shadow: 0 12px 26px rgba(10, 74, 58, 0.11); }
   .nk-card-badge { display: inline-block; background: #ecfdf5; color: #065f46; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.6px; padding: 3px 9px; border-radius: 999px; margin-bottom: 10px; }
+  .nk-card-track { display: inline-block; background: #fffbeb; color: #92400e; border: 1px solid #fde68a; font-size: 0.72rem; font-weight: 700; padding: 2px 9px; border-radius: 999px; margin: 0 0 10px 6px; }
   .nk-card h3 { color: #0f172a; font-size: 1.08rem; font-weight: 700; line-height: 1.38; margin: 0 0 8px; }
   .nk-card-desc { font-size: 0.88rem; color: #475569; line-height: 1.55; margin: 0 0 18px; }
   .nk-read-btn {
@@ -227,11 +236,12 @@
     <a class="nk-read-btn" href="/subjects/language1/h-effect-aspiration-and-minimal-pairs/">Open H-Effect Pairs &rarr;</a>
   </div>
   {% elif subject.slug == 'lang2' %}
-  <div class="nk-tracks-bar">
+  <div class="nk-tracks-bar" id="nk-track-filters" role="group" aria-label="Filter Contemporary Igbo chapters by track">
     <strong>Everyday Usage Tracks:</strong>
-    <span class="nk-track-pill">Word &middot; Orthography &amp; Grammar</span>
-    <span class="nk-track-pill">Number &middot; Counting &amp; Ịgụ Afọ</span>
-    <span class="nk-track-pill">Reference &middot; Dictionary &amp; Glossaries</span>
+    <button type="button" class="nk-track-pill is-active" data-filter="all">All</button>
+    <button type="button" class="nk-track-pill" data-filter="word">Word &middot; Orthography &amp; Grammar</button>
+    <button type="button" class="nk-track-pill" data-filter="number">Number &middot; Counting &amp; Ịgụ Afọ</button>
+    <button type="button" class="nk-track-pill" data-filter="reference">Reference &middot; Dictionary &amp; Glossaries</button>
   </div>
   {% endif %}
 
@@ -240,11 +250,14 @@
     <p>Explore the structured monographs and primary expositions in {{ subject.name }}.</p>
   </div>
 
-  <div class="nk-grid">
+  <div class="nk-grid" id="nk-chapters-grid">
     {% for page in pages %}
-    <article class="nk-card">
+    <article class="nk-card"{% if page.track_key %} data-track="{{ page.track_key }}"{% endif %}>
       <div>
         <span class="nk-card-badge">Chapter {{ page.order|default:forloop.counter }}</span>
+        {% if page.track_label %}
+        <span class="nk-card-track">{{ page.track_label }}</span>
+        {% endif %}
         <h3>{{ page.title }}</h3>
         <p class="nk-card-desc">{{ page.subtitle|default:"Open chapter for the full thesis-level exposition, tables, and visual references."|truncatewords:22 }}</p>
       </div>
@@ -305,6 +318,28 @@
     </nav>
   </div>
 </div>
+
+{% if subject.slug == 'lang2' %}
+<script>
+  (function () {
+    const bar = document.getElementById('nk-track-filters');
+    if (!bar) return;
+    const buttons = bar.querySelectorAll('[data-filter]');
+    const cards = document.querySelectorAll('#nk-chapters-grid .nk-card');
+    buttons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        const filter = btn.getAttribute('data-filter');
+        buttons.forEach(function (b) { b.classList.remove('is-active'); });
+        btn.classList.add('is-active');
+        cards.forEach(function (card) {
+          const track = card.getAttribute('data-track') || 'reference';
+          card.style.display = (filter === 'all' || track === filter) ? '' : 'none';
+        });
+      });
+    });
+  })();
+</script>
+{% endif %}
 
 {% if subject.slug == 'odinala' or subject.slug == 'spirituality' %}
 <section class="nk-cycles-section" aria-label="Ọdịnàlà Core Cycles">

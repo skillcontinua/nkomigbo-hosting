@@ -2,6 +2,12 @@
 
 IGU_AFO_MANIFEST_PATH = "subjects/_manifest_igu_afo.json"
 
+TRACK_LABELS = {
+    "word": "Word · Orthography & Grammar",
+    "number": "Number · Counting & Ịgụ Afọ",
+    "reference": "Reference · Dictionary & Glossaries",
+}
+
 LANGUAGE_PAGES = {
     "language1": [
         {
@@ -26,7 +32,7 @@ LANGUAGE_PAGES = {
     ],
     "lang2": [
         {
-            "slug": "igbo-vowel-harmony-nkwekọrịta-ụdaume",
+            "slug": "igbo-vowel-harmony-nkwekorita-udaume",
             "title": "Nkwekọrịta Ụdaume: The Eight-Vowel Harmony System in Living Speech",
             "subtitle": "Light (ATR-) vs. Heavy (ATR+) vowel sets governing affixes and verb conjugation",
             "track": "word",
@@ -73,3 +79,14 @@ LANGUAGE_PAGES = {
         },
     ],
 }
+
+
+def get_lang2_track_map() -> dict[str, dict[str, str]]:
+    out = {}
+    for item in LANGUAGE_PAGES.get("lang2", []):
+        key = item.get("track", "reference")
+        out[item["slug"]] = {
+            "key": key,
+            "label": TRACK_LABELS.get(key, "Reference"),
+        }
+    return out

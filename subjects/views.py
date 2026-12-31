@@ -212,7 +212,21 @@ def subject_detail(request, subject_slug):
         return alias_resp
 
     subject = get_object_or_404(Subject, slug=subject_slug)
-    pages = subject.pages.filter(is_published=True).order_by('order')
+    pages = list(subject.pages.filter(is_published=True).order_by('order'))
+
+    page_tracks = {}
+    if subject.slug == 'lang2':
+        from subjects.management.commands.seed_data.domain2_language import get_lang2_track_map
+        page_tracks = get_lang2_track_map()
+        for page in pages:
+            meta = page_tracks.get(page.slug)
+            if meta:
+                page.track_key = meta['key']
+                page.track_label = meta['label']
+            else:
+                page.track_key = 'reference'
+                page.track_label = 'Reference'
+
     person_entries = []
     if subject.slug == 'persons':
         from subjects.persons_registry import load_persons_registry
@@ -220,6 +234,7 @@ def subject_detail(request, subject_slug):
     return render(request, 'subjects/subject_detail.html', {
         'subject': subject,
         'pages': pages,
+        'page_tracks': page_tracks,
         'person_entries': person_entries,
         'registry_available': bool(person_entries),
     })
