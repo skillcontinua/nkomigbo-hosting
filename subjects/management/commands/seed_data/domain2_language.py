@@ -72,7 +72,7 @@ LANGUAGE_PAGES = {
             "title": "Nkwekọrịta Ụdaume: The Eight-Vowel Harmony System in Living Speech",
             "subtitle": "Light (ATR-) vs. Heavy (ATR+) vowel sets governing affixes and verb conjugation",
             "track": "word",
-            "order": 1,
+            "order": 5,
             "sources": "Emenanjo, E. N. (1978), Elements of Modern Igbo Grammar; Williamson, K. (1972).",
             "content": """<h2>1. The Two Symmetrical Vowel Sets</h2>
         <p>Modern Igbo divides its eight vowels into two harmony groups based on tongue-root advancement (+ATR vs. -ATR):</p>
@@ -88,7 +88,7 @@ LANGUAGE_PAGES = {
             "title": "Ụdaolu: Tonal Grammar and Meaning Distinction in Contemporary Igbo",
             "subtitle": "High (´), Low (`), and Downstep (ˉ) tones across nouns, verbs, and associative constructions",
             "track": "word",
-            "order": 2,
+            "order": 6,
             "sources": "Green, M. M. &amp; Igwe, G. E. (1963), A Descriptive Grammar of Igbo.",
             "content": """<h2>1. Tone as a Core Lexical Feature</h2>
         <p>Igbo is a register-tone language where pitch pattern distinguishes otherwise identical consonant-vowel sequences:</p>
@@ -106,7 +106,7 @@ LANGUAGE_PAGES = {
             "title": "From Isuama and Union Igbo to Living Central &amp; Standard Igbo",
             "subtitle": "How regional dialects enrich contemporary literature, broadcast, and digital Igbo",
             "track": "reference",
-            "order": 3,
+            "order": 7,
             "sources": "Oraka, L. N. (1983), The Foundations of Igbo Studies; Manfredi, V. (1991).",
             "content": """<h2>1. Historical Standardization Milestones</h2>
         <p>Written Igbo evolved through Crowther's 19th-century <em>Isuama</em> primers, Archdeacon Dennis's <em>Union Igbo</em> Bible (1913), the 1961 <em>Ọnwụ Orthography</em>, and contemporary Central/Standard Igbo.</p>
