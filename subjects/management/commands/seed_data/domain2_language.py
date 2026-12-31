@@ -1,13 +1,17 @@
 # subjects/management/commands/seed_data/domain2_language.py
 
+IGU_AFO_MANIFEST_PATH = "subjects/_manifest_igu_afo.json"
+
 LANGUAGE_PAGES = {
     "language1": [
         {
             "slug": "onu-ogugu-igbo-counting-and-vigecimal-mathematics",
             "title": "Ọnụ Ọgụgụ: Traditional Igbo Counting, Base-20 Arithmetic, and Record Keeping",
             "subtitle": "Otu, Iri, Ogu (20), Nnu (400), and tally systems in commerce and calendar reckoning",
-            "order": 2,
-            "sources": "Zaslavsky, C. (1973), Africa Counts: Number and Pattern in African Cultures.",
+            "track": "number",
+            "manifest_ref": IGU_AFO_MANIFEST_PATH,
+            "order": 3,
+            "sources": "Zaslavsky, C. (1973), Africa Counts: Number and Pattern in African Cultures; Nkomigbo manifest: subjects/_manifest_igu_afo.json.",
             "content": """<h2>1. Vigesimal (Base-20) Architecture</h2>
         <p>Classical Igbo numeration builds on <b>10 (<em>Iri</em>)</b>, <b>20 (<em>Ogu</em>)</b>, and <b>400 (<em>Nnu</em> = 20 × 20)</b>, allowing rapid mental grouping of cowries, yams, and market days without positional zeros:</p>
         <ul>
@@ -15,8 +19,9 @@ LANGUAGE_PAGES = {
           <li><b>20 &amp; 40:</b> Ogu (20), Ogu abụọ (40).</li>
           <li><b>400 &amp; 8,000:</b> Nnu (400), Nnu iri abụọ (8,000).</li>
         </ul>
-        <h2>2. Record Keeping and Adaptive Modernization</h2>
-        <p>Merchants tracked debts with knotted cords, chalk tally strokes (<em>nzu</em>), and cowrie bundles. Modern decimal adaptations (<em>Narị</em> = 100, <em>Puku</em> = 1,000, <em>Nde</em> = 1,000,000) standardized Igbo arithmetic for contemporary banking and education while preserving <em>Ogu</em> in proverb and ritual speech.</p>""",
+        <h2>2. Record Keeping, Calendar Reckoning &amp; Adaptive Modernization</h2>
+        <p>Merchants tracked debts with knotted cords, chalk tally strokes (<em>nzu</em>), and cowrie bundles. Modern decimal adaptations (<em>Narị</em> = 100, <em>Puku</em> = 1,000, <em>Nde</em> = 1,000,000) standardized Igbo arithmetic for contemporary banking and education while preserving <em>Ogu</em> in proverb and ritual speech.</p>
+        <p><strong>Ịgụ Afọ &amp; Calendar Link:</strong> Cross-referenced with <code>subjects/_manifest_igu_afo.json</code>, <a href="/amuzhi/">13-Month Amuzhi Calendar</a>, and <a href="/subjects/odinala/">Ọdịnàlà</a>.</p>""",
         },
     ],
     "lang2": [
@@ -24,6 +29,7 @@ LANGUAGE_PAGES = {
             "slug": "igbo-vowel-harmony-nkwekọrịta-ụdaume",
             "title": "Nkwekọrịta Ụdaume: The Eight-Vowel Harmony System in Living Speech",
             "subtitle": "Light (ATR-) vs. Heavy (ATR+) vowel sets governing affixes and verb conjugation",
+            "track": "word",
             "order": 1,
             "sources": "Emenanjo, E. N. (1978), Elements of Modern Igbo Grammar; Williamson, K. (1972).",
             "content": """<h2>1. The Two Symmetrical Vowel Sets</h2>
@@ -39,6 +45,7 @@ LANGUAGE_PAGES = {
             "slug": "tonal-grammar-and-semantic-precision",
             "title": "Ụdaolu: Tonal Grammar and Meaning Distinction in Contemporary Igbo",
             "subtitle": "High (´), Low (`), and Downstep (ˉ) tones across nouns, verbs, and associative constructions",
+            "track": "word",
             "order": 2,
             "sources": "Green, M. M. &amp; Igwe, G. E. (1963), A Descriptive Grammar of Igbo.",
             "content": """<h2>1. Tone as a Core Lexical Feature</h2>
@@ -56,6 +63,7 @@ LANGUAGE_PAGES = {
             "slug": "dialect-continuum-and-standard-igbo-evolution",
             "title": "From Isuama and Union Igbo to Living Central &amp; Standard Igbo",
             "subtitle": "How regional dialects enrich contemporary literature, broadcast, and digital Igbo",
+            "track": "reference",
             "order": 3,
             "sources": "Oraka, L. N. (1983), The Foundations of Igbo Studies; Manfredi, V. (1991).",
             "content": """<h2>1. Historical Standardization Milestones</h2>

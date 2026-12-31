@@ -37,6 +37,30 @@
   .nk-amuzhi-strip a { color: #fde047; font-weight: 700; text-decoration: none; }
   .nk-amuzhi-strip a:hover { text-decoration: underline; }
 
+  .nk-tracks-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 14px;
+    background: #f4f8f6;
+    border: 1px solid #d1e0da;
+    border-left: 4px solid #d4a017;
+    border-radius: 14px;
+    padding: 14px 18px;
+    margin: 0 0 24px;
+    font-size: 0.9rem;
+    color: #06372b;
+  }
+  .nk-track-pill {
+    background: #ffffff;
+    border: 1px solid #c5d8d0;
+    color: #06372b;
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 700;
+  }
+
   .nk-section-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; border-bottom: 1.5px solid #e2e8f0; padding-bottom: 10px; }
   .nk-section-head h2 { color: #0a4a3a; font-size: 1.4rem; font-weight: 800; margin: 0; }
   .nk-section-head p { color: #64748b; font-size: 0.9rem; margin: 0; }
@@ -193,6 +217,21 @@
     <a href="/amuzhi/calculator/">Find Your Birth Day</a>
     <span>|</span>
     <a href="/awag/">AWAG</a>
+  </div>
+  {% endif %}
+
+  {% if subject.slug == 'language1' or subject.slug == 'language-evolution' %}
+  <div class="nk-tracks-bar">
+    <strong>H-Effect Reference:</strong>
+    <span>The 29+ minimal-pairs table lives in the H-Effect chapter, and cross-references <code>subjects/_manifest_igu_afo.json</code> for calendar reckoning.</span>
+    <a class="nk-read-btn" href="/subjects/language1/h-effect-aspiration-and-minimal-pairs/">Open H-Effect Pairs &rarr;</a>
+  </div>
+  {% elif subject.slug == 'lang2' %}
+  <div class="nk-tracks-bar">
+    <strong>Everyday Usage Tracks:</strong>
+    <span class="nk-track-pill">Word &middot; Orthography &amp; Grammar</span>
+    <span class="nk-track-pill">Number &middot; Counting &amp; Ịgụ Afọ</span>
+    <span class="nk-track-pill">Reference &middot; Dictionary &amp; Glossaries</span>
   </div>
   {% endif %}
 

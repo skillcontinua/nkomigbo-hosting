@@ -11,6 +11,63 @@ from .seed_data import ENRICHED_PAGES
 class Command(BaseCommand):
     help = "Unify the 24 canonical subjects and seed rich reference pages across Nkomigbo."
 
+    def _upsert_page_safe(
+        self,
+        subj: Subject,
+        slug: str,
+        title: str,
+        subtitle: str,
+        content: str,
+        sources: str,
+        order: int,
+        content_enhanced: str | None = None,
+    ) -> str | None:
+        existing = Page.objects.filter(subject=subj, slug=slug).first()
+        target_order = order
+
+        if existing is None:
+            conflict = Page.objects.filter(subject=subj, order=target_order).first()
+            if conflict is not None:
+                self.stdout.write(
+                    self.style.WARNING(
+                        f"Order collision for {subj.slug}:{slug} at order={target_order} "
+                        f"(held by {conflict.slug}); skipping insert to protect DB."
+                    )
+                )
+                return None
+        else:
+            conflict = (
+                Page.objects.filter(subject=subj, order=target_order)
+                .exclude(pk=existing.pk)
+                .first()
+            )
+            if conflict is not None:
+                self.stdout.write(
+                    self.style.WARNING(
+                        f"Order collision for {subj.slug}:{slug} at order={target_order} "
+                        f"(held by {conflict.slug}); keeping order={existing.order}."
+                    )
+                )
+                target_order = existing.order
+
+        defaults = {
+            "title": title,
+            "subtitle": subtitle,
+            "content": content,
+            "sources": sources,
+            "order": target_order,
+            "is_published": True,
+        }
+        if content_enhanced is not None:
+            defaults["content_enhanced"] = content_enhanced
+
+        _, created = Page.objects.update_or_create(
+            subject=subj,
+            slug=slug,
+            defaults=defaults,
+        )
+        return "created" if created else "updated"
+
     def handle(self, *args, **options):
         canonical_slugs = {item["slug"] for item in SUBJECTS_22}
 
@@ -47,21 +104,18 @@ class Command(BaseCommand):
                 )
                 continue
             for pdata in pages:
-                _, created = Page.objects.update_or_create(
-                    subject=subj,
+                status = self._upsert_page_safe(
+                    subj=subj,
                     slug=pdata["slug"],
-                    defaults={
-                        "title": pdata["title"],
-                        "subtitle": pdata["subtitle"],
-                        "content": pdata["content"],
-                        "sources": pdata["sources"],
-                        "order": pdata["order"],
-                        "is_published": True,
-                    },
+                    title=pdata["title"],
+                    subtitle=pdata["subtitle"],
+                    content=pdata["content"],
+                    sources=pdata["sources"],
+                    order=pdata["order"],
                 )
-                if created:
+                if status == "created":
                     created_pages += 1
-                else:
+                elif status == "updated":
                     updated_pages += 1
 
         # 3b. Load exported legacy pages (History, Religion, original Culture & Language Evolution)
@@ -72,22 +126,19 @@ class Command(BaseCommand):
                 subj = subject_map.get(item["subject_slug"])
                 if not subj:
                     continue
-                _, created = Page.objects.update_or_create(
-                    subject=subj,
+                status = self._upsert_page_safe(
+                    subj=subj,
                     slug=item["slug"],
-                    defaults={
-                        "title": item["title"],
-                        "subtitle": item.get("subtitle", ""),
-                        "content": item.get("content", ""),
-                        "content_enhanced": item.get("content_enhanced", ""),
-                        "sources": item.get("sources", ""),
-                        "order": item.get("order", 1),
-                        "is_published": True,
-                    },
+                    title=item["title"],
+                    subtitle=item.get("subtitle", ""),
+                    content=item.get("content", ""),
+                    sources=item.get("sources", ""),
+                    order=item.get("order", 1),
+                    content_enhanced=item.get("content_enhanced", ""),
                 )
-                if created:
+                if status == "created":
                     created_pages += 1
-                else:
+                elif status == "updated":
                     updated_pages += 1
 
         # Ensure removed duplicate stub does not reappear in language1
