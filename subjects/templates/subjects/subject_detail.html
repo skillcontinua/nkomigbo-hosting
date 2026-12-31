@@ -639,6 +639,10 @@
   </section>
   {% endif %}
 
+  {% if lng_manifest %}
+    {% include "subjects/_lng_manifest_tables.html" with manifest=lng_manifest %}
+  {% endif %}
+
   <div class="nk-section-head{% if subject.slug == 'lang2' %} nk-section-head--muted{% endif %}" id="nk-chapters-heading"{% if subject.slug == 'lang2' %} hidden{% endif %}>
     <h2>{% if subject.slug == 'lang2' %}Filtered Track Chapters{% else %}Reference Chapters{% endif %}</h2>
     <p>Explore the structured monographs and primary expositions in {{ subject.name }}.</p>

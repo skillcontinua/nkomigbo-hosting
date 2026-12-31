@@ -1,0 +1,114 @@
+{
+  "entries": [
+    {
+      "topic_key": "alphabet_orthography",
+      "bucket": "words",
+      "description": "Igbo alphabet and orthography",
+      "legacy_source_ref": "igbalfa.php",
+      "json_file": "subjects/data/lng/words/alphabet_orthography.json",
+      "lines": 352,
+      "includes": 2,
+      "table_count": 3
+    },
+    {
+      "topic_key": "vowel_classes",
+      "bucket": "words",
+      "description": "Igbo vowel classes",
+      "legacy_source_ref": "igbvwl.php",
+      "json_file": "subjects/data/lng/words/vowel_classes.json",
+      "lines": 201,
+      "includes": 2,
+      "table_count": 11
+    },
+    {
+      "topic_key": "vowel_word_forms",
+      "bucket": "words",
+      "description": "Vowel-driven word forms",
+      "legacy_source_ref": "vwlwdfrm.php",
+      "json_file": "subjects/data/lng/words/vowel_word_forms.json",
+      "lines": 449,
+      "includes": 2,
+      "table_count": 21
+    },
+    {
+      "topic_key": "consonant_inventory",
+      "bucket": "words",
+      "description": "Igbo consonant inventory",
+      "legacy_source_ref": "igbcnst.php",
+      "json_file": "subjects/data/lng/words/consonant_inventory.json",
+      "lines": 421,
+      "includes": 2,
+      "table_count": 8
+    },
+    {
+      "topic_key": "consonant_word_forms",
+      "bucket": "words",
+      "description": "Consonant-driven word forms",
+      "legacy_source_ref": "cnstwdfrm.php",
+      "json_file": "subjects/data/lng/words/consonant_word_forms.json",
+      "lines": 408,
+      "includes": 2,
+      "table_count": 11
+    },
+    {
+      "topic_key": "word_patterns",
+      "bucket": "words",
+      "description": "Igbo word patterns",
+      "legacy_source_ref": "igbwdptn.php",
+      "json_file": "subjects/data/lng/words/word_patterns.json",
+      "lines": 494,
+      "includes": 2,
+      "table_count": 18
+    },
+    {
+      "topic_key": "grammar_forms_draft",
+      "bucket": "words",
+      "description": "Grammar forms (draft for dedupe)",
+      "legacy_source_ref": "grama_fom.php",
+      "json_file": "subjects/data/lng/words/grammar_forms_draft.json",
+      "lines": 348,
+      "includes": 4,
+      "table_count": 2
+    },
+    {
+      "topic_key": "grammar_forms",
+      "bucket": "words",
+      "description": "Grammar forms (candidate canonical)",
+      "legacy_source_ref": "grammar_form.php",
+      "json_file": "subjects/data/lng/words/grammar_forms.json",
+      "lines": 526,
+      "includes": 4,
+      "table_count": 3
+    },
+    {
+      "topic_key": "counting_overview",
+      "bucket": "numbers",
+      "description": "Counting system overview",
+      "legacy_source_ref": "ogu.php",
+      "json_file": "subjects/data/lng/numbers/counting_overview.json",
+      "lines": 22,
+      "includes": 2,
+      "table_count": 0
+    },
+    {
+      "topic_key": "vigesimal_base20_counting",
+      "bucket": "numbers",
+      "description": "Old Igbo counting system (base-20)",
+      "legacy_source_ref": "ogu_och.php",
+      "json_file": "subjects/data/lng/numbers/vigesimal_base20_counting.json",
+      "lines": 1758,
+      "includes": 2,
+      "table_count": 4
+    },
+    {
+      "topic_key": "decimal_base10_counting",
+      "bucket": "numbers",
+      "description": "Modern Igbo counting system (base-10)",
+      "legacy_source_ref": "ogu_ohr.php",
+      "json_file": "subjects/data/lng/numbers/decimal_base10_counting.json",
+      "lines": 586,
+      "includes": 2,
+      "table_count": 14
+    }
+  ]
+}

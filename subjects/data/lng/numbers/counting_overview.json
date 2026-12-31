@@ -1,0 +1,21 @@
+{
+  "topic_key": "counting_overview",
+  "bucket": "numbers",
+  "description": "Counting system overview",
+  "legacy_source_ref": "media/subjects/lng/ogu.php",
+  "line_count": 22,
+  "include_count": 2,
+  "extracted_lines": [
+    "IGBO COUNTING METHOD",
+    "(ỌNỤ ỌGỤGỤ N'OKWU IGBO)",
+    "The Igbo numbering system is divided into two, the old and the new. The old counts",
+    "from one to twenty, while the new counts from one to ten.",
+    "The old counting system which counts from one to twenty,",
+    "had some difficulties, which led to its change. Among these short comings are",
+    "difficulties when counting beyond a thousand.",
+    "The new counting system which counts from one",
+    "to ten aimed at addressing the difficulties of the old counting system."
+  ],
+  "table_count": 0,
+  "tables": []
+}

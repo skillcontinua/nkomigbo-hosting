@@ -1,0 +1,925 @@
+{
+  "topic_key": "decimal_base10_counting",
+  "bucket": "numbers",
+  "description": "Modern Igbo counting system (base-10)",
+  "legacy_source_ref": "media/subjects/lng/ogu_ohr.php",
+  "line_count": 586,
+  "include_count": 2,
+  "extracted_lines": [
+    "Igbo New Counting System",
+    "(ỌNỤ ỌGỤGỤ ỌHỤỤ N'OKWU IGBO)",
+    "The new counting system is the decimal which ends in ten while the older which ends in twenty.",
+    "The new counting system are as shown below:-",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "ONE",
+    "TWO",
+    "THREE",
+    "FOUR",
+    "FIVE",
+    "OTU",
+    "ABỤỌ",
+    "ATỌ",
+    "ANỌ",
+    "ISE",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "SIX",
+    "SEVEN",
+    "EIGHT",
+    "NINE",
+    "TEN",
+    "ISII",
+    "ASAA",
+    "ASATỌ",
+    "ITOLU",
+    "IRI",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "ELEVEN",
+    "TWELVE",
+    "THIRTEEN",
+    "FOURTEEN",
+    "FIFTEEN",
+    "IRI NA OTU",
+    "IRI NA ABỤỌ",
+    "IRI NA ATỌ",
+    "IRI NA ANỌ",
+    "IRI NA ISE",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "SIXTEEN",
+    "SEVENTEEN",
+    "EIGHTEEN",
+    "NINETEEN",
+    "TWENTY",
+    "IRI NA ISII",
+    "IRI NA ASAA",
+    "IRI NA ASATỌ",
+    "IRI NA ITOLU",
+    "IRI ABỤỌ",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "TWENTY ONE",
+    "TWENTY TWO",
+    "TWENTY THREE",
+    "TWENTY FOUR",
+    "TWENTY FIVE",
+    "IRI ABỤỌ NA OTU",
+    "IRI ABỤỌ NA ABỤỌ",
+    "IRI ABỤỌ NA ATỌ",
+    "IRI ABỤỌ NA ANỌ",
+    "IRI ABỤỌ NA ISE",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "TWENTY SIX",
+    "TWENTY SEVEN",
+    "TWENTY EIGHT",
+    "TWENTY NINE",
+    "THIRTY",
+    "IRI ABỤỌ NA ISII",
+    "IRI ABỤỌ NA ASAA",
+    "IRI ABỤỌ NA ASATỌ",
+    "IRI ABỤỌ NA ITOLU",
+    "IRI ATỌ",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "THIRTY ONE",
+    "THIRTY TWO",
+    "THIRTY THREE",
+    "THIRTY FOUR",
+    "THIRTY FIVE",
+    "IRI ATỌ NA OTU",
+    "IRI ATỌ NA ABỤỌ",
+    "IRI ATỌ NA ATỌ",
+    "IRI ATỌ NA ANỌ",
+    "IRI ATỌ NA ISE",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "THIRTY SIX",
+    "THIRTY SEVEN",
+    "THIRTY EIGHT",
+    "THIRTY NINE",
+    "FORTY",
+    "IRI ATỌ NA ISII",
+    "IRI ATỌ NA ASAA",
+    "IRI ATỌ NA ASATỌ",
+    "IRI ATỌ NA ITOLU",
+    "IRI ANỌ",
+    "10",
+    "20",
+    "30",
+    "40",
+    "50",
+    "TEN",
+    "TWENTY",
+    "THIRTY",
+    "FORTY",
+    "FIFTY",
+    "IRI",
+    "IRI ABỤỌ",
+    "IRI ATỌ",
+    "IRI ANỌ",
+    "IRI ISE",
+    "60",
+    "70",
+    "80",
+    "90",
+    "100",
+    "SIXTY",
+    "SEVENTY",
+    "EIGHTY",
+    "NINETY",
+    "HUNDRED",
+    "IRI ISII",
+    "IRI ASAA",
+    "IRI ASATỌ",
+    "IRI ITOLU",
+    "NARỊ",
+    "100",
+    "200",
+    "300",
+    "400",
+    "500",
+    "ONE HUNDRED",
+    "TWO HUNDRED",
+    "THREE HUNDRED",
+    "FOUR HUNDRED",
+    "FIVE HUNDRED",
+    "OTU NARỊ",
+    "NARỊ ABỤỌ",
+    "NARỊ ATỌ",
+    "NARỊ ANỌ",
+    "NARỊ ISE",
+    "600",
+    "700",
+    "800",
+    "900",
+    "1000",
+    "SIX HUNDRED",
+    "SEVEN HUNDRED",
+    "EIGHT HUNDRED",
+    "NINE HUNDRED",
+    "ONE THOUSAND",
+    "NARỊ ISII",
+    "NARỊ ASAA",
+    "NARỊ ASATỌ",
+    "NARỊ ITOLU",
+    "PUKU",
+    "1,000",
+    "2,000",
+    "3,000",
+    "4,000",
+    "5,000",
+    "ONE THOUSAND",
+    "TWO THOUSAND",
+    "THREE THOUSAND",
+    "FOUR THOUSAND",
+    "FIVE THOUSAND",
+    "PUKU",
+    "PUKU ABỤỌ",
+    "PUKU ATỌ",
+    "PUKU ANỌ",
+    "PUKU ISE",
+    "6,000",
+    "7,000",
+    "8,000",
+    "9,000",
+    "10,000",
+    "SIX THOUSAND",
+    "SEVEN THOUSAND",
+    "EIGHT THOUSAND",
+    "NINE THOUSAND",
+    "TEN THOUSAND",
+    "PUKU ISII",
+    "PUKU ASAA",
+    "PUKU ASATỌ",
+    "PUKU ITOLU",
+    "PUKU IRI",
+    "11,000",
+    "12,000",
+    "13,000",
+    "14,000",
+    "15,000",
+    "ELEVEN THOUSAND",
+    "TWELVE THOUSAND",
+    "THIRTEEN THOUSAND",
+    "FOURTEEN THOUSAND",
+    "FIFTEEN THOUSAND",
+    "PUKU IRI NA OTU",
+    "PUKU IRI NA ABỤỌ",
+    "PUKU IRI NA ATỌ",
+    "PUKU IRI NA ANỌ",
+    "PUKU IRI NA ISE",
+    "16,000",
+    "17,000",
+    "18,000",
+    "19,000",
+    "20,000",
+    "SIX THOUSAND",
+    "SEVENTEEN THOUSAND",
+    "EIGHTEEN THOUSAND",
+    "NINETEEN THOUSAND",
+    "TWENTY THOUSAND",
+    "PUKU IRI NA ISII",
+    "PUKU IRI NA ASAA",
+    "PUKU IRI NA ASATỌ",
+    "PUKU IRI NA ITOLU",
+    "IRI PUKU ABỤỌ",
+    "21,000",
+    "22,000",
+    "23,000",
+    "24,000",
+    "25,000",
+    "TWENTY ONE THOUSAND",
+    "TWENTY TWO THOUSAND",
+    "TWENTY THREE THOUSAND",
+    "TWENTY FOUR THOUSAND",
+    "TWENTY FIVE THOUSAND",
+    "IRI PUKU ABỤỌ NA OTU",
+    "IRI PUKU ABỤỌ NA ABỤỌ",
+    "IRI PUKU ABỤỌ NA ATỌ",
+    "IRI PUKU ABỤỌ NA ANỌ",
+    "IRI PUKU ABỤỌ NA ISE",
+    "26,000",
+    "27,000",
+    "28,000",
+    "29,000",
+    "30,000",
+    "TWENTY SIX THOUSAND",
+    "TWENTY SEVEN THOUSAND",
+    "TWENTY EIGHT THOUSAND",
+    "TWENTY NINE THOUSAND",
+    "THIRTY THOUSAND",
+    "IRI PUKU ABỤỌNA ISII",
+    "IRI PUKU ABỤỌNA ASAA",
+    "IRI PUKU ABỤỌNA ASATỌ",
+    "IRI PUKU ABỤỌNA ITOLU",
+    "IRI PUKU ATỌ",
+    "1",
+    "10",
+    "100",
+    "1,000",
+    "10,000",
+    "100,000",
+    "ONE",
+    "TEN",
+    "HUNDRED",
+    "THOUSAND",
+    "TEN THOUSAND",
+    "ONE HUNDRED THOUSAND",
+    "OTU",
+    "IRI",
+    "NARỊ",
+    "PUKU",
+    "PUKU IRI",
+    "NARỊ PUKU",
+    "1,000,000",
+    "10,000,000",
+    "100,000,000",
+    "1,000,000,000",
+    "ONE MILLION",
+    "TEN MILLION",
+    "ONE HUNDRED MILLION",
+    "ONE BILLION",
+    "OTU NDE",
+    "IRI NDE",
+    "OTU NARỊ NDE",
+    "OTU IJERI",
+    "10,000,000,000",
+    "100,000,000,000",
+    "1,000,000,000,000",
+    "TEN BILLION",
+    "ONE HUNDRED BILLION",
+    "ONE TRILLION",
+    "IRI IJERI",
+    "OTU NARỊ IJERI",
+    "OTU NTARỊ",
+    "10,000,000,000,000",
+    "100,000,000,000,000",
+    "1,000,000,000,000,000",
+    "TEN TRILLION",
+    "ONE HUNDRED TRILLION",
+    "ONE QUADRILLION",
+    "IRI NTARỊ",
+    "OTU NARỊ NTARỊ",
+    "OTU NNANỊ",
+    "10,000,000,000,000,000",
+    "100,000,000,000,000,000",
+    "1,000,000,000,000,000,000",
+    "TEN QUADRILLION",
+    "ONE HUNDRED QUADRILLION",
+    "ONE QUINTILLION",
+    "IRI NNANỊ",
+    "OTU NARỊ NNANỊ",
+    "OTU ISEJI",
+    "10,000,000,000,000,000,000",
+    "100,000,000,000,000,000,000",
+    "TEN QUINTILLION",
+    "ONE HUNDRED QUINTILLION",
+    "1,000,000,000,000,000,000,000",
+    "10,000,000,000,000,000,000,000",
+    "ONE SEXTILLION",
+    "TEN SEXTILLION",
+    "100,000,000,000,000,000,000,000",
+    "1,000,000,000,000,000,000,000,000",
+    "ONE HUNDRED SEXTILLION",
+    "ONE SEPTILLION",
+    "10,000,000,000,000,000,000,000,000",
+    "100,000,000,000,000,000,000,000,000",
+    "TEN SEPTILLION",
+    "ONE HUNDRED SEPTILLION",
+    "1,000,000,000,000,000,000,000,000,000",
+    "10,000,000,000,000,000,000,000,000,000",
+    "ONE OCTILLION",
+    "TEN OCTILLION"
+  ],
+  "table_count": 14,
+  "tables": [
+    {
+      "headers": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "rows": [
+        [
+          "ONE",
+          "TWO",
+          "THREE",
+          "FOUR",
+          "FIVE"
+        ],
+        [
+          "OTU",
+          "ABỤỌ",
+          "ATỌ",
+          "ANỌ",
+          "ISE"
+        ],
+        [
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "SIX",
+          "SEVEN",
+          "EIGHT",
+          "NINE",
+          "TEN"
+        ],
+        [
+          "ISII",
+          "ASAA",
+          "ASATỌ",
+          "ITOLU",
+          "IRI"
+        ],
+        [
+          "11",
+          "12",
+          "13",
+          "14",
+          "15"
+        ],
+        [
+          "ELEVEN",
+          "TWELVE",
+          "THIRTEEN",
+          "FOURTEEN",
+          "FIFTEEN"
+        ],
+        [
+          "IRI NA OTU",
+          "IRI NA ABỤỌ",
+          "IRI NA ATỌ",
+          "IRI NA ANỌ",
+          "IRI NA ISE"
+        ],
+        [
+          "16",
+          "17",
+          "18",
+          "19",
+          "20"
+        ],
+        [
+          "SIXTEEN",
+          "SEVENTEEN",
+          "EIGHTEEN",
+          "NINETEEN",
+          "TWENTY"
+        ],
+        [
+          "IRI NA ISII",
+          "IRI NA ASAA",
+          "IRI NA ASATỌ",
+          "IRI NA ITOLU",
+          "IRI ABỤỌ"
+        ],
+        [
+          "21",
+          "22",
+          "23",
+          "24",
+          "25"
+        ],
+        [
+          "TWENTY ONE",
+          "TWENTY TWO",
+          "TWENTY THREE",
+          "TWENTY FOUR",
+          "TWENTY FIVE"
+        ],
+        [
+          "IRI ABỤỌ NA OTU",
+          "IRI ABỤỌ NA ABỤỌ",
+          "IRI ABỤỌ NA ATỌ",
+          "IRI ABỤỌ NA ANỌ",
+          "IRI ABỤỌ NA ISE"
+        ],
+        [
+          "26",
+          "27",
+          "28",
+          "29",
+          "30"
+        ],
+        [
+          "TWENTY SIX",
+          "TWENTY SEVEN",
+          "TWENTY EIGHT",
+          "TWENTY NINE",
+          "THIRTY"
+        ],
+        [
+          "IRI ABỤỌ NA ISII",
+          "IRI ABỤỌ NA ASAA",
+          "IRI ABỤỌ NA ASATỌ",
+          "IRI ABỤỌ NA ITOLU",
+          "IRI ATỌ"
+        ],
+        [
+          "31",
+          "32",
+          "33",
+          "34",
+          "35"
+        ],
+        [
+          "THIRTY ONE",
+          "THIRTY TWO",
+          "THIRTY THREE",
+          "THIRTY FOUR",
+          "THIRTY FIVE"
+        ],
+        [
+          "IRI ATỌ NA OTU",
+          "IRI ATỌ NA ABỤỌ",
+          "IRI ATỌ NA ATỌ",
+          "IRI ATỌ NA ANỌ",
+          "IRI ATỌ NA ISE"
+        ],
+        [
+          "36",
+          "37",
+          "38",
+          "39",
+          "40"
+        ],
+        [
+          "THIRTY SIX",
+          "THIRTY SEVEN",
+          "THIRTY EIGHT",
+          "THIRTY NINE",
+          "FORTY"
+        ],
+        [
+          "IRI ATỌ NA ISII",
+          "IRI ATỌ NA ASAA",
+          "IRI ATỌ NA ASATỌ",
+          "IRI ATỌ NA ITOLU",
+          "IRI ANỌ"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "10",
+        "20",
+        "30",
+        "40",
+        "50"
+      ],
+      "rows": [
+        [
+          "TEN",
+          "TWENTY",
+          "THIRTY",
+          "FORTY",
+          "FIFTY"
+        ],
+        [
+          "IRI",
+          "IRI ABỤỌ",
+          "IRI ATỌ",
+          "IRI ANỌ",
+          "IRI ISE"
+        ],
+        [
+          "60",
+          "70",
+          "80",
+          "90",
+          "100"
+        ],
+        [
+          "SIXTY",
+          "SEVENTY",
+          "EIGHTY",
+          "NINETY",
+          "HUNDRED"
+        ],
+        [
+          "IRI ISII",
+          "IRI ASAA",
+          "IRI ASATỌ",
+          "IRI ITOLU",
+          "NARỊ"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "100",
+        "200",
+        "300",
+        "400",
+        "500"
+      ],
+      "rows": [
+        [
+          "ONE HUNDRED",
+          "TWO HUNDRED",
+          "THREE HUNDRED",
+          "FOUR HUNDRED",
+          "FIVE HUNDRED"
+        ],
+        [
+          "OTU NARỊ",
+          "NARỊ ABỤỌ",
+          "NARỊ ATỌ",
+          "NARỊ ANỌ",
+          "NARỊ ISE"
+        ],
+        [
+          "600",
+          "700",
+          "800",
+          "900",
+          "1000"
+        ],
+        [
+          "SIX HUNDRED",
+          "SEVEN HUNDRED",
+          "EIGHT HUNDRED",
+          "NINE HUNDRED",
+          "ONE THOUSAND"
+        ],
+        [
+          "NARỊ ISII",
+          "NARỊ ASAA",
+          "NARỊ ASATỌ",
+          "NARỊ ITOLU",
+          "PUKU"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "1,000",
+        "2,000",
+        "3,000",
+        "4,000",
+        "5,000"
+      ],
+      "rows": [
+        [
+          "ONE THOUSAND",
+          "TWO THOUSAND",
+          "THREE THOUSAND",
+          "FOUR THOUSAND",
+          "FIVE THOUSAND"
+        ],
+        [
+          "PUKU",
+          "PUKU ABỤỌ",
+          "PUKU ATỌ",
+          "PUKU ANỌ",
+          "PUKU ISE"
+        ],
+        [
+          "6,000",
+          "7,000",
+          "8,000",
+          "9,000",
+          "10,000"
+        ],
+        [
+          "SIX THOUSAND",
+          "SEVEN THOUSAND",
+          "EIGHT THOUSAND",
+          "NINE THOUSAND",
+          "TEN THOUSAND"
+        ],
+        [
+          "PUKU ISII",
+          "PUKU ASAA",
+          "PUKU ASATỌ",
+          "PUKU ITOLU",
+          "PUKU IRI"
+        ],
+        [
+          "11,000",
+          "12,000",
+          "13,000",
+          "14,000",
+          "15,000"
+        ],
+        [
+          "ELEVEN THOUSAND",
+          "TWELVE THOUSAND",
+          "THIRTEEN THOUSAND",
+          "FOURTEEN THOUSAND",
+          "FIFTEEN THOUSAND"
+        ],
+        [
+          "PUKU IRI NA OTU",
+          "PUKU IRI NA ABỤỌ",
+          "PUKU IRI NA ATỌ",
+          "PUKU IRI NA ANỌ",
+          "PUKU IRI NA ISE"
+        ],
+        [
+          "16,000",
+          "17,000",
+          "18,000",
+          "19,000",
+          "20,000"
+        ],
+        [
+          "SIX THOUSAND",
+          "SEVENTEEN THOUSAND",
+          "EIGHTEEN THOUSAND",
+          "NINETEEN THOUSAND",
+          "TWENTY THOUSAND"
+        ],
+        [
+          "PUKU IRI NA ISII",
+          "PUKU IRI NA ASAA",
+          "PUKU IRI NA ASATỌ",
+          "PUKU IRI NA ITOLU",
+          "IRI PUKU ABỤỌ"
+        ],
+        [
+          "21,000",
+          "22,000",
+          "23,000",
+          "24,000",
+          "25,000"
+        ],
+        [
+          "TWENTY ONE THOUSAND",
+          "TWENTY TWO THOUSAND",
+          "TWENTY THREE THOUSAND",
+          "TWENTY FOUR THOUSAND",
+          "TWENTY FIVE THOUSAND"
+        ],
+        [
+          "IRI PUKU ABỤỌ NA OTU",
+          "IRI PUKU ABỤỌ NA ABỤỌ",
+          "IRI PUKU ABỤỌ NA ATỌ",
+          "IRI PUKU ABỤỌ NA ANỌ",
+          "IRI PUKU ABỤỌ NA ISE"
+        ],
+        [
+          "26,000",
+          "27,000",
+          "28,000",
+          "29,000",
+          "30,000"
+        ],
+        [
+          "TWENTY SIX THOUSAND",
+          "TWENTY SEVEN THOUSAND",
+          "TWENTY EIGHT THOUSAND",
+          "TWENTY NINE THOUSAND",
+          "THIRTY THOUSAND"
+        ],
+        [
+          "IRI PUKU ABỤỌNA ISII",
+          "IRI PUKU ABỤỌNA ASAA",
+          "IRI PUKU ABỤỌNA ASATỌ",
+          "IRI PUKU ABỤỌNA ITOLU",
+          "IRI PUKU ATỌ"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "1",
+        "10",
+        "100",
+        "1,000",
+        "10,000",
+        "100,000"
+      ],
+      "rows": [
+        [
+          "ONE",
+          "TEN",
+          "HUNDRED",
+          "THOUSAND",
+          "TEN THOUSAND",
+          "ONE HUNDRED THOUSAND"
+        ],
+        [
+          "OTU",
+          "IRI",
+          "NARỊ",
+          "PUKU",
+          "PUKU IRI",
+          "NARỊ PUKU"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "1,000,000",
+        "10,000,000",
+        "100,000,000",
+        "1,000,000,000"
+      ],
+      "rows": [
+        [
+          "ONE MILLION",
+          "TEN MILLION",
+          "ONE HUNDRED MILLION",
+          "ONE BILLION"
+        ],
+        [
+          "OTU NDE",
+          "IRI NDE",
+          "OTU NARỊ NDE",
+          "OTU IJERI"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "10,000,000,000",
+        "100,000,000,000",
+        "1,000,000,000,000"
+      ],
+      "rows": [
+        [
+          "TEN BILLION",
+          "ONE HUNDRED BILLION",
+          "ONE TRILLION"
+        ],
+        [
+          "IRI IJERI",
+          "OTU NARỊ IJERI",
+          "OTU NTARỊ"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "10,000,000,000,000",
+        "100,000,000,000,000",
+        "1,000,000,000,000,000"
+      ],
+      "rows": [
+        [
+          "TEN TRILLION",
+          "ONE HUNDRED TRILLION",
+          "ONE QUADRILLION"
+        ],
+        [
+          "IRI NTARỊ",
+          "OTU NARỊ NTARỊ",
+          "OTU NNANỊ"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "10,000,000,000,000,000",
+        "100,000,000,000,000,000",
+        "1,000,000,000,000,000,000"
+      ],
+      "rows": [
+        [
+          "TEN QUADRILLION",
+          "ONE HUNDRED QUADRILLION",
+          "ONE QUINTILLION"
+        ],
+        [
+          "IRI NNANỊ",
+          "OTU NARỊ NNANỊ",
+          "OTU ISEJI"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "10,000,000,000,000,000,000",
+        "100,000,000,000,000,000,000"
+      ],
+      "rows": [
+        [
+          "TEN QUINTILLION",
+          "ONE HUNDRED QUINTILLION"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "1,000,000,000,000,000,000,000",
+        "10,000,000,000,000,000,000,000"
+      ],
+      "rows": [
+        [
+          "ONE SEXTILLION",
+          "TEN SEXTILLION"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "100,000,000,000,000,000,000,000",
+        "1,000,000,000,000,000,000,000,000"
+      ],
+      "rows": [
+        [
+          "ONE HUNDRED SEXTILLION",
+          "ONE SEPTILLION"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "10,000,000,000,000,000,000,000,000",
+        "100,000,000,000,000,000,000,000,000"
+      ],
+      "rows": [
+        [
+          "TEN SEPTILLION",
+          "ONE HUNDRED SEPTILLION"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "1,000,000,000,000,000,000,000,000,000",
+        "10,000,000,000,000,000,000,000,000,000"
+      ],
+      "rows": [
+        [
+          "ONE OCTILLION",
+          "TEN OCTILLION"
+        ]
+      ]
+    }
+  ]
+}

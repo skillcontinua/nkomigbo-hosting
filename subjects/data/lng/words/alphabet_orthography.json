@@ -1,0 +1,551 @@
+{
+  "topic_key": "alphabet_orthography",
+  "bucket": "words",
+  "description": "Igbo alphabet and orthography",
+  "legacy_source_ref": "media/subjects/lng/igbalfa.php",
+  "line_count": 352,
+  "include_count": 2,
+  "extracted_lines": [
+    "ABIDI IGBO",
+    "Igbo languge alphabet has thirty six letters as shown below. The individual letter sounds are shown",
+    "according to the International Phonetic Alphabet rule.",
+    "A a /a/",
+    "B b /b/",
+    "CH ch /ʧ/",
+    "D d /d/",
+    "E e /ɛ/",
+    "F f /f/",
+    "G g /g/",
+    "GB gb /ɓ/",
+    "GH gh /ɤ/",
+    "GW gw /g w /",
+    "H h /h/",
+    "I i /i/",
+    "Ị ị /ɪ/",
+    "J j /ʤ/",
+    "K k /k/",
+    "KP kp /ƥ/",
+    "KW kw /k w /",
+    "L l /l/",
+    "M m /m/",
+    "N n /n/",
+    "NW nw /ŋ w /",
+    "NY ny /ɲ/",
+    "Ṅ ṅ /ŋ/",
+    "O o /o/",
+    "Ọ ọ /ɔ/",
+    "P p /p/",
+    "R r /r/",
+    "S s /s/",
+    "SH sh /ʃ/",
+    "T t /t/",
+    "U u /u/",
+    "Ụ ụ /ʊ/",
+    "V v /v/",
+    "W w /w/",
+    "Y y /j/",
+    "Z z /z/",
+    "Igbo language is a tone language, this is one of the ways it differs from English language.",
+    "Effort has been made to bring out some english words phonetically similar to igbo words.",
+    "IGBO ALPHABET",
+    "PHONETIC",
+    "IGBO DERIVETIVES AND ITS ENGLISH WORD",
+    "THE NEAREST ENGLISH SOUND",
+    "A a",
+    "/a/",
+    "AKA(Hand)",
+    "A pple, A rmy",
+    "B b",
+    "/b/",
+    "BỊA (Come)",
+    "B east, B ee",
+    "CH ch",
+    "/ʧ/",
+    "CHERE (Wait)",
+    "Ch erry, Ch eap",
+    "D d",
+    "/d/",
+    "DOTE (Keep)",
+    "D eep, D ish",
+    "E e",
+    "/ɛ/",
+    "ENWE (Monkey)",
+    "E ight, E lbow",
+    "F f",
+    "/f/",
+    "FỤNYỤỌ(Blow off the light)",
+    "F ear, F eel",
+    "G g",
+    "/g/",
+    "GOZIE (Bless)",
+    "G ive, G ood",
+    "GB gb",
+    "/ɓ/",
+    "GBAWA (Run)",
+    "GH gh",
+    "/ɤ/",
+    "GHEE (Fry)",
+    "GW gw",
+    "/g w /",
+    "GWERIE (Grind)",
+    "An GUI sh, Lan GUI sh, Extin GUI sh",
+    "H h",
+    "/h/",
+    "HAPU YA (Leave/Ignore him)",
+    "H en, H ail",
+    "I i",
+    "/i/",
+    "IGBE (Box)",
+    "I diom, I mmigration",
+    "Ị ị",
+    "/ɪ/",
+    "ỊBỊALA (Welcome)",
+    "I mpact, I mport",
+    "J j",
+    "/ʤ/",
+    "JA YA (Praise Him)",
+    "In J ect, J ustice",
+    "K k",
+    "/k/",
+    "KUTE MMIRI (Fetch Water)",
+    "K ettle, K iosk",
+    "KP kp",
+    "/ƥ/",
+    "KPỌLA YA (Send him back)",
+    "KW kw",
+    "/k w /",
+    "KWERE (Accept)",
+    "Qu ality, Qu estion",
+    "L l",
+    "/l/",
+    "LAWA (Go)",
+    "L ost, L ove",
+    "M m",
+    "/ɱ/",
+    "MMỤỌ (Spirit)",
+    "M ail, M atron",
+    "N n",
+    "/n/",
+    "NATA(Receive)",
+    "N ation, N eck",
+    "NW nw",
+    "/ŋ w /",
+    "NWOKE (Man/Male)",
+    "NY ny",
+    "/ɲ/",
+    "NYEM (Give me)",
+    "Ṅ ṅ;",
+    "/ŋ/",
+    "ṄỤỌ (Drink)",
+    "Ki NG dom, joki NG ly",
+    "O o",
+    "/o/",
+    "OLU (Neck)",
+    "O pen, O ven",
+    "Ọ ọ",
+    "/ɔ/",
+    "ỌZARA (Desert)",
+    "U ncle, AU thority, P AU L, F AU LT",
+    "P p",
+    "/p/",
+    "PUO (Germinate)",
+    "P en, P aint",
+    "R r",
+    "/r/",
+    "RIE (Eat)",
+    "R eap, R ead",
+    "S s",
+    "/s/",
+    "SACHAA (Wash)",
+    "S ister, S leep",
+    "SH sh",
+    "/ʃ/",
+    "Nsha",
+    "SH elter, SH oot",
+    "T t",
+    "/t/",
+    "Taa (Chew)",
+    "T ake, T est",
+    "U u",
+    "/u/",
+    "UDELE (Vulture)",
+    "M OO d, F OO d, B OO k",
+    "Ụ ụ",
+    "/ʊ/",
+    "ỤMỤAKA (Children)",
+    "V v",
+    "/v/",
+    "VỌỌ ISI (Comb the hair)",
+    "V ictory, V oice, V ulture",
+    "W w",
+    "/w/",
+    "WERE (Take)",
+    "W est, W isdom, W indow",
+    "Y y",
+    "/j/",
+    "YA (Him/Her)",
+    "Y ellow, Y east, Y ankee",
+    "Z z",
+    "/z/",
+    "ZAA (Respond/Answer)",
+    "Z ebra, Z erro, Z eal",
+    "However there are still some Igbo tones or sounds that cannot easily be represented, or outrightly",
+    "not presented in English language. Some of such sounds are represented with paired letters, or dotted",
+    "letters. These letters below are their examples:-",
+    "CH",
+    "GB",
+    "GH",
+    "GW",
+    "Ị",
+    "KP",
+    "KW",
+    "NW",
+    "NY",
+    "Ṅ",
+    "Ọ",
+    "SH",
+    "Ụ",
+    "ch",
+    "gb",
+    "gh",
+    "gw",
+    "ị",
+    "kp",
+    "kw",
+    "nw",
+    "ny",
+    "ṅ",
+    "ọ",
+    "sh",
+    "ụ",
+    "There is yet a sizable number of igbo sounds begging to be represented with symbols or letters. Some",
+    "said to be dialectical yet widely spoken, are ignored with the excuse that they are dialectical.",
+    "Their examples among which are the nasalized and aspired word variants and other glotal",
+    "sounds.",
+    "The Igbo alphabet is divided into two, the Vowel and",
+    "the Consonant."
+  ],
+  "table_count": 3,
+  "tables": [
+    {
+      "headers": [
+        "A a /a/",
+        "B b /b/",
+        "CH ch /ʧ/",
+        "D d /d/",
+        "E e /ɛ/"
+      ],
+      "rows": [
+        [
+          "F f /f/",
+          "G g /g/",
+          "GB gb /ɓ/",
+          "GH gh /ɤ/",
+          "GW gw /gw/"
+        ],
+        [
+          "H h /h/",
+          "I i /i/",
+          "Ị ị /ɪ/",
+          "J j /ʤ/",
+          "K k /k/"
+        ],
+        [
+          "KP kp /ƥ/",
+          "KW kw /kw/",
+          "L l /l/",
+          "M m /m/",
+          "N n /n/"
+        ],
+        [
+          "NW nw /ŋw/",
+          "NY ny /ɲ/",
+          "Ṅ ṅ /ŋ/",
+          "O o /o/",
+          "Ọ ọ /ɔ/"
+        ],
+        [
+          "P p /p/",
+          "R r /r/",
+          "S s /s/",
+          "SH sh /ʃ/",
+          "T t /t/"
+        ],
+        [
+          "U u /u/",
+          "Ụ ụ /ʊ/",
+          "V v /v/",
+          "W w /w/",
+          "Y y /j/"
+        ],
+        [
+          "Z z /z/",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "IGBO ALPHABET",
+        "PHONETIC",
+        "IGBO DERIVETIVES AND ITS ENGLISH WORD",
+        "THE NEAREST ENGLISH SOUND"
+      ],
+      "rows": [
+        [
+          "A a",
+          "/a/",
+          "AKA(Hand)",
+          "Apple, Army"
+        ],
+        [
+          "B b",
+          "/b/",
+          "BỊA (Come)",
+          "Beast, Bee"
+        ],
+        [
+          "CH ch",
+          "/ʧ/",
+          "CHERE (Wait)",
+          "Cherry, Cheap"
+        ],
+        [
+          "D d",
+          "/d/",
+          "DOTE (Keep)",
+          "Deep, Dish"
+        ],
+        [
+          "E e",
+          "/ɛ/",
+          "ENWE (Monkey)",
+          "Eight, Elbow"
+        ],
+        [
+          "F f",
+          "/f/",
+          "FỤNYỤỌ(Blow off the light)",
+          "Fear, Feel"
+        ],
+        [
+          "G g",
+          "/g/",
+          "GOZIE (Bless)",
+          "Give, Good"
+        ],
+        [
+          "GB gb",
+          "/ɓ/",
+          "GBAWA (Run)",
+          ""
+        ],
+        [
+          "GH gh",
+          "/ɤ/",
+          "GHEE (Fry)",
+          ""
+        ],
+        [
+          "GW gw",
+          "/gw/",
+          "GWERIE (Grind)",
+          "AnGUIsh, LanGUIsh, ExtinGUIsh"
+        ],
+        [
+          "H h",
+          "/h/",
+          "HAPU YA (Leave/Ignore him)",
+          "Hen, Hail"
+        ],
+        [
+          "I i",
+          "/i/",
+          "IGBE (Box)",
+          "Idiom, Immigration"
+        ],
+        [
+          "Ị ị",
+          "/ɪ/",
+          "ỊBỊALA (Welcome)",
+          "Impact, Import"
+        ],
+        [
+          "J j",
+          "/ʤ/",
+          "JA YA (Praise Him)",
+          "InJect, Justice"
+        ],
+        [
+          "K k",
+          "/k/",
+          "KUTE MMIRI (Fetch Water)",
+          "Kettle, Kiosk"
+        ],
+        [
+          "KP kp",
+          "/ƥ/",
+          "KPỌLA YA (Send him back)",
+          ""
+        ],
+        [
+          "KW kw",
+          "/kw/",
+          "KWERE (Accept)",
+          "Quality, Question"
+        ],
+        [
+          "L l",
+          "/l/",
+          "LAWA (Go)",
+          "Lost, Love"
+        ],
+        [
+          "M m",
+          "/ɱ/",
+          "MMỤỌ (Spirit)",
+          "Mail, Matron"
+        ],
+        [
+          "N n",
+          "/n/",
+          "NATA(Receive)",
+          "Nation, Neck"
+        ],
+        [
+          "NW nw",
+          "/ŋw/",
+          "NWOKE (Man/Male)",
+          ""
+        ],
+        [
+          "NY ny",
+          "/ɲ/",
+          "NYEM (Give me)",
+          ""
+        ],
+        [
+          "Ṅ ṅ;",
+          "/ŋ/",
+          "ṄỤỌ (Drink)",
+          "KiNGdom, jokiNGly"
+        ],
+        [
+          "O o",
+          "/o/",
+          "OLU (Neck)",
+          "Open, Oven"
+        ],
+        [
+          "Ọ ọ",
+          "/ɔ/",
+          "ỌZARA (Desert)",
+          "Uncle, AUthority, PAUL, FAULT"
+        ],
+        [
+          "P p",
+          "/p/",
+          "PUO (Germinate)",
+          "Pen, Paint"
+        ],
+        [
+          "R r",
+          "/r/",
+          "RIE (Eat)",
+          "Reap, Read"
+        ],
+        [
+          "S s",
+          "/s/",
+          "SACHAA (Wash)",
+          "Sister, Sleep"
+        ],
+        [
+          "SH sh",
+          "/ʃ/",
+          "Nsha",
+          "SHelter, SHoot"
+        ],
+        [
+          "T t",
+          "/t/",
+          "Taa (Chew)",
+          "Take, Test"
+        ],
+        [
+          "U u",
+          "/u/",
+          "UDELE (Vulture)",
+          "MOOd, FOOd, BOOk"
+        ],
+        [
+          "Ụ ụ",
+          "/ʊ/",
+          "ỤMỤAKA (Children)",
+          ""
+        ],
+        [
+          "V v",
+          "/v/",
+          "VỌỌ ISI (Comb the hair)",
+          "Victory, Voice, Vulture"
+        ],
+        [
+          "W w",
+          "/w/",
+          "WERE (Take)",
+          "West, Wisdom, Window"
+        ],
+        [
+          "Y y",
+          "/j/",
+          "YA (Him/Her)",
+          "Yellow, Yeast, Yankee"
+        ],
+        [
+          "Z z",
+          "/z/",
+          "ZAA (Respond/Answer)",
+          "Zebra, Zerro, Zeal"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "CH",
+        "GB",
+        "GH",
+        "GW",
+        "Ị",
+        "KP",
+        "KW",
+        "NW",
+        "NY",
+        "Ṅ",
+        "Ọ",
+        "SH",
+        "Ụ"
+      ],
+      "rows": [
+        [
+          "ch",
+          "gb",
+          "gh",
+          "gw",
+          "ị",
+          "kp",
+          "kw",
+          "nw",
+          "ny",
+          "ṅ",
+          "ọ",
+          "sh",
+          "ụ"
+        ]
+      ]
+    }
+  ]
+}

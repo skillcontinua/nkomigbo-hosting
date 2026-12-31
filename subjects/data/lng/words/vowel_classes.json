@@ -1,0 +1,281 @@
+{
+  "topic_key": "vowel_classes",
+  "bucket": "words",
+  "description": "Igbo vowel classes",
+  "legacy_source_ref": "media/subjects/lng/igbvwl.php",
+  "line_count": 201,
+  "include_count": 2,
+  "extracted_lines": [
+    "IGBO VOWEL",
+    "(ỤDAUME OKWU IGBO)",
+    "The vowel sounds(ụdaume) in Igbo Language Alphabet are represented with eight letters.",
+    "They are:-",
+    "A a /a/ E e /ɛ/ I i /i/ ị ị /ɪ/",
+    "O o /o/ ọ ọ /ɔ/",
+    "U u /u/ ụ ụ/ʊ/",
+    "The vowels are grouped into two, each group are four in number:-",
+    "1.The Heavy Vowels",
+    "ụda Ume Arụ (ụda Otu E)",
+    "2.The Light Vowels",
+    "Ụda Ume Mfe (ụda Otu A)",
+    "1. The Heavy Vowels (Ụdaume Arụ/Ụda Otu E) are:-",
+    "E e /ɛ/ I i /i/",
+    "O o /o/ U u /u/",
+    "2. The Light Vowels (ụdaume Mfe/ụda Otu A) are:-",
+    "A a /a/",
+    "ị ị /ɪ/",
+    "ọ ọ /ɔ/",
+    "ụ ụ /ʊ/",
+    "The light vowels all have dot under them except (a) the first letter in the group.",
+    "Igbo words observe the rule of Vowel Harmony, whereby any igbo word must have vowels belonging to any",
+    "one of the two groups. They do not mix.",
+    "The examples are as follows:-",
+    "Heavy Vowels",
+    "Opi Obodo",
+    "Igbe Unere",
+    "Ekwe",
+    "Oche",
+    "Eligwe",
+    "Light Vowels",
+    "ụkwa",
+    "ọkpa",
+    "ọkwa",
+    "ọka",
+    "Akpụ",
+    "ọkụkọ",
+    "ịnyịnya",
+    "However there are exceptions to this rule. These exceptions are names, joined/compound words, or",
+    "burrowed/foreign words adopted from other languages. Such examples are:-",
+    "Amaechi",
+    "Arọchukwu",
+    "Mbaise",
+    "Mbaitolu",
+    "Nneọkwa",
+    "Nwangene",
+    "Ozuabam",
+    "ọkịgwe",
+    "ụmụduru",
+    "ụmụeke",
+    "ụmụnede",
+    "ụmụnne",
+    "Adaobi",
+    "Akachukwu",
+    "Ekwutọsịna",
+    "Ezenwanyị",
+    "Ndụbisi",
+    "Nwaeke",
+    "Nneọma",
+    "Obiọma",
+    "Okoroafọ",
+    "Uchenna",
+    "Ugomma",
+    "Iyiafọ",
+    "ọlaedo",
+    "Consonant letters do not follow each other unless when they are representing a single sound different from their",
+    "individual letter sounds. But vowel letters can combine to give sounds not different from their individual letter",
+    "sounds but rather compound sound derived from the individual letters represented, pronounced but rapidly and they",
+    "are known as diphthong (ụdamkpị)",
+    "About six diphthong letters are shown here in Igbo language word formation. They are:-",
+    "ie",
+    "io",
+    "ịa",
+    "ịọ",
+    "uo",
+    "ụọ",
+    "The diphthong have been grouped into two, the light vowel diphthong and the heavy vowel diphthong",
+    "The light vowel diphthong letters are:-",
+    "ịa",
+    "ịọ",
+    "ụọ",
+    "Their examples are:-",
+    "ịa",
+    "bịa, nyịa, chịa, kpịa, rịa, hịa, pịa, etc",
+    "ịọ",
+    "rịọ, arịrịọ, hịọ, fịọ etc",
+    "ụọ",
+    "bụọ, tụọ, zụọ, lụọ, chụọ,",
+    "fụọ, ghụọ, dụọ etc",
+    "The heavy vowel diphthong letters are:-",
+    "ie",
+    "io uo",
+    "Their examples are:-",
+    "ie",
+    "die, hie, rie, tie, lie, wie, bie, zie, etc",
+    "io",
+    "uriom, mpioghari, etc",
+    "uo",
+    "fuo, gbuo, chuo, buo, gwuo, zuo, duo, kwuo, etc",
+    "Igbo words with diphthong letters are formed with these diphthong letters:-"
+  ],
+  "table_count": 11,
+  "tables": [
+    {
+      "headers": [
+        "A a /a/",
+        "E e /ɛ/",
+        "I i /i/",
+        "ị ị /ɪ/"
+      ],
+      "rows": [
+        [
+          "O o /o/",
+          "ọ ọ /ɔ/",
+          "U u /u/",
+          "ụ ụ/ʊ/"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "1.The Heavy Vowels",
+        "ụda Ume Arụ (ụda Otu E)"
+      ],
+      "rows": [
+        [
+          "2.The Light Vowels",
+          "Ụda Ume Mfe (ụda Otu A)"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "E e /ɛ/",
+        "I i /i/",
+        "O o /o/",
+        "U u /u/"
+      ],
+      "rows": []
+    },
+    {
+      "headers": [
+        "A a /a/",
+        "ị ị /ɪ/",
+        "ọ ọ /ɔ/",
+        "ụ ụ /ʊ/"
+      ],
+      "rows": []
+    },
+    {
+      "headers": [
+        "Heavy Vowels",
+        "Opi",
+        "Obodo",
+        "Igbe",
+        "Unere",
+        "Ekwe",
+        "Oche",
+        "Eligwe"
+      ],
+      "rows": [
+        [
+          "Light Vowels",
+          "ụkwa",
+          "ọkpa",
+          "ọkwa",
+          "ọka",
+          "Akpụ",
+          "ọkụkọ",
+          "ịnyịnya"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Amaechi",
+        "Arọchukwu",
+        "Mbaise",
+        "Mbaitolu",
+        "Nneọkwa"
+      ],
+      "rows": [
+        [
+          "Nwangene",
+          "Ozuabam",
+          "ọkịgwe",
+          "ụmụduru",
+          "ụmụeke"
+        ],
+        [
+          "ụmụnede",
+          "ụmụnne",
+          "Adaobi",
+          "Akachukwu",
+          "Ekwutọsịna"
+        ],
+        [
+          "Ezenwanyị",
+          "Ndụbisi",
+          "Nwaeke",
+          "Nneọma",
+          "Obiọma"
+        ],
+        [
+          "Okoroafọ",
+          "Uchenna",
+          "Ugomma",
+          "Iyiafọ",
+          "ọlaedo"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "ie",
+        "io",
+        "ịa",
+        "ịọ",
+        "uo",
+        "ụọ"
+      ],
+      "rows": []
+    },
+    {
+      "headers": [
+        "ịa",
+        "ịọ",
+        "ụọ"
+      ],
+      "rows": []
+    },
+    {
+      "headers": [
+        "ịa",
+        "bịa, nyịa, chịa, kpịa, rịa, hịa, pịa, etc"
+      ],
+      "rows": [
+        [
+          "ịọ",
+          "rịọ, arịrịọ, hịọ, fịọ etc"
+        ],
+        [
+          "ụọ",
+          "bụọ, tụọ, zụọ, lụọ, chụọ, fụọ, ghụọ, dụọ etc"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "ie",
+        "io",
+        "uo"
+      ],
+      "rows": []
+    },
+    {
+      "headers": [
+        "ie",
+        "die, hie, rie, tie, lie, wie, bie, zie, etc"
+      ],
+      "rows": [
+        [
+          "io",
+          "uriom, mpioghari, etc"
+        ],
+        [
+          "uo",
+          "fuo, gbuo, chuo, buo, gwuo, zuo, duo, kwuo, etc"
+        ]
+      ]
+    }
+  ]
+}

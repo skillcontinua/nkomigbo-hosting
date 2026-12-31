@@ -1,0 +1,596 @@
+{
+  "topic_key": "consonant_word_forms",
+  "bucket": "words",
+  "description": "Consonant-driven word forms",
+  "legacy_source_ref": "media/subjects/lng/cnstwdfrm.php",
+  "line_count": 408,
+  "include_count": 2,
+  "extracted_lines": [
+    "IGBO RULES TO CONSONANT WORDS",
+    "(USORO MGBOCHIUME IGBO)",
+    "Igbo language word formation follow some rules.",
+    "1. Basically igbo words appear in such a way that there is a vowel followed by a consonant VCVC",
+    "(commonly with nouns) or a consonant followed by a vowel CVCV (commonly with verb) e.g.",
+    "VOWEL",
+    "achọlọnụ",
+    "ebubedike",
+    "igwekala",
+    "okporoko",
+    "udele",
+    "CONSONANT",
+    "batawa",
+    "lọta",
+    "kpọla",
+    "chere",
+    "gawa",
+    "2. Vowels can follow one another in some igbo words (in diphthongs). e.g.",
+    "bịa",
+    "chụọ",
+    "gụọ",
+    "lie",
+    "kwụọ",
+    "ghafuo",
+    "zịe",
+    "rituo",
+    "But igbo words do not have two consonants following each other unless when they are representing a",
+    "sound e.g. ch, gb, gh, gw, kp, kw, nw, ny, sh, or in the case whereby letter 'm' or letter 'n'",
+    "appear double in a word. In a case like that, the first is a Syllabic Nasals and serve as pseudo",
+    "vowels, while the other letter is a consonant. Any other instance of two consonant following each other is",
+    "a misspelling.",
+    "3. Syllabic Nasals (Myiriudaume) can be followed by consonants. e.g.",
+    "mgbochiume",
+    "Ndụdịmma",
+    "mkpọrọ",
+    "Nzubechi",
+    "mbediọgụ",
+    "nkwupụta",
+    "There are however some deviations to this VCVC or CVCV rules. In considering these deviations, let us",
+    "look at Vowel harmony as well as Consonant Harmony.",
+    "CONSONANT HARMONY",
+    "There are 28 (twenty eight) consonant letters in igbo alphabet. They are :-",
+    "B b /b/",
+    "CH ch /ʧ/",
+    "D d /d/",
+    "F f /f/",
+    "G g /f/",
+    "GB gb /ɓ/",
+    "GH gh /ɤ/",
+    "GW gw /g w /",
+    "H h /h/",
+    "J j /ʤ/",
+    "K k /k/",
+    "KP kp /ƥ/",
+    "KW kw /k w /",
+    "L l /l/",
+    "P p /p/",
+    "R r /r/",
+    "S s /s/",
+    "SH sh /ʃ/",
+    "T t /t/",
+    "V v /v/",
+    "W w /w/",
+    "Y y /j/",
+    "Z z /z/",
+    "Among them are these two letters 'm' and 'n'. They are syllabic nasals, which are vowels in some cases",
+    "and consonants in others. Any of these two letters can start an igbo word as a vowel followed by a",
+    "consonant.",
+    "When any appears double at the beginning of a word next to each other, the first is the vowel while the",
+    "second is the consonant e.g. :-",
+    "Mmadụ",
+    "Nnedi",
+    "Nnadịkwe",
+    "Mmekọta",
+    "Nnekwu",
+    "Mmụọma",
+    "When any appear before a consonant at the beginning of a word, it is a vowel e.g.:-",
+    "mgbochiume",
+    "Ndụdịmma",
+    "mkpọrọ",
+    "Nzubechi",
+    "mbediọgụ",
+    "nkwupụta",
+    "The two letters 'm' and 'n' cannot appear together in igbo words, unless on a realy very rare occasion",
+    "of compound word. Interestingly the two letters 'm' and 'n' form two consonant groups in igbo words such",
+    "that any igbo language alphabet letter in 'm' word group will never appear in any word belonging to 'n'",
+    "word group.",
+    "The letters in the 'm' word group are:-",
+    "b, f, gb, kp, m, p, v, w, y e.g.",
+    "b",
+    "mbido",
+    "mbata",
+    "abamaba",
+    "f",
+    "mfeghari",
+    "mfanye",
+    "mmefu",
+    "gb",
+    "mgbaghari",
+    "gbam gbam",
+    "agbam ume",
+    "kp",
+    "mkpa",
+    "mkpafu/mkpebi",
+    "mkpezi/ikpem",
+    "m",
+    "mmadu/mmefu",
+    "mmezi/mmecha",
+    "mmekọ/mmetọ",
+    "p",
+    "mputa/mpeghari",
+    "mpanaka",
+    "mpako",
+    "v",
+    "mvọ",
+    "w",
+    "mwepu",
+    "mwunye",
+    "mweli/mwete",
+    "y",
+    "myọcha",
+    "myipu",
+    "myọ/myọghari",
+    "The 'm' word group are all the letters belonging to:-",
+    "The Bilabial (b, gb, kp, m, and p),",
+    "The Labio Dental (f, v), and",
+    "The semi-vowels (w, y).",
+    "Removing the above consonant letters from the twenty eight consonant letters, the remaining letters all",
+    "belong to the 'n' word group. They are:-",
+    "ch, d, g, gh, gw, h, j, k, kw, l, n, ṅ, nw, ny, r, s, sh, t, z. e.g.",
+    "ch",
+    "ncha",
+    "ncheghari/ncheta",
+    "nchọputa/nchọga",
+    "d",
+    "ndidi/ndepute",
+    "ndozi/ndaputa",
+    "ndokwa/ndoghari",
+    "g",
+    "ngọzi",
+    "ngaputa/nguputa",
+    "ngene",
+    "gh",
+    "nghọri",
+    "nghọhie",
+    "nghanye",
+    "gw",
+    "ngweri/ngwu",
+    "ngwetọ",
+    "ngwa bia",
+    "h",
+    "nhapu",
+    "nhazi",
+    "nhoputa",
+    "j",
+    "njem",
+    "njiakpọ/nje",
+    "njikọ ka",
+    "k",
+    "nkata/nkenye",
+    "nkele/nkete",
+    "nkasiobi/nkari",
+    "kw",
+    "nkwutọ/nkwuzi",
+    "nkwapu/nkwaghari",
+    "nkpu/nkwa",
+    "l",
+    "nlọta",
+    "nlafe",
+    "nlezi/nlete",
+    "n",
+    "nnenna/nnenne",
+    "nnanna/nnọta",
+    "nnọchire/nnọnye",
+    "ṅ",
+    "nṅurutu",
+    "nṅuta",
+    "nṅumi",
+    "nw",
+    "nnwata/nwale",
+    "nnwuta",
+    "nnwete",
+    "ny",
+    "nnyocha/nnyote",
+    "nnyefe",
+    "nnyagbu/nnyabi",
+    "r",
+    "nnriọta/nnrefu",
+    "nnrọ/nnregha",
+    "nnrafu/nnrata",
+    "s",
+    "nnsefu/nnsete",
+    "nnsugha",
+    "nnsọ",
+    "sh",
+    "nshikọ",
+    "t",
+    "dinta",
+    "ntule/ntapu",
+    "ntufu/ntuli",
+    "z",
+    "nzuko/nzere",
+    "nzute/nzuta",
+    "nzofu/nzere",
+    "Some igbo words also end with the syllabic nasal 'm'. Some of their examples are:-",
+    "Odum",
+    "njem",
+    "kpomkwem",
+    "gbamgbam",
+    "uriom",
+    "anyim",
+    "But Igbo words neither end with a consonant, nor with the syllabic nasal 'n'. Just like other",
+    "consonant, 'n' can appear in the begining or middle of a word e.g. nnụnụ .",
+    "If letter 'n' follows or is followed by a vowel, it is not playing the role of syllabic nasal, but a",
+    "consonant. But letter 'm' can follow a vowel as syllabic nasal e.g. dim, inyom, anyịm,",
+    "ọdụm, dum, ubom",
+    "Let us consider letters 'm' and 'n' as syllabic nasals and outline their word formation patterns.",
+    "Considering letter 'm', please note the different pattern in the word changes in the two rows.",
+    "bata - mbata",
+    "fepu - mfepu",
+    "mata -mmata",
+    "wete - mwete",
+    "gbada - mgbada",
+    "bido - mbido",
+    "palie - mpali",
+    "gbagbuo - mgbagbu",
+    "gbuo - mgbu",
+    "bugharịa - mbugharị",
+    "megharịa - mmegharị",
+    "kpebie - mkpebi",
+    "Letter 'n', has the same word pattern changes too.",
+    "napụ - nnapụ",
+    "kụwa - nkụwa",
+    "zere - nzere",
+    "kwere - nkwere",
+    "ghanye - nghanye",
+    "gafuo - ngafu",
+    "chabie - nchabi",
+    "gọzie - ngọzi",
+    "garuo - ngaru",
+    "mezie - mmezi"
+  ],
+  "table_count": 11,
+  "tables": [
+    {
+      "headers": [
+        "VOWEL",
+        "achọlọnụ",
+        "ebubedike",
+        "igwekala",
+        "okporoko",
+        "udele"
+      ],
+      "rows": [
+        [
+          "CONSONANT",
+          "batawa",
+          "lọta",
+          "kpọla",
+          "chere",
+          "gawa"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "bịa",
+        "chụọ",
+        "gụọ",
+        "lie"
+      ],
+      "rows": [
+        [
+          "kwụọ",
+          "ghafuo",
+          "zịe",
+          "rituo"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "mgbochiume",
+        "Ndụdịmma",
+        "mkpọrọ"
+      ],
+      "rows": [
+        [
+          "Nzubechi",
+          "mbediọgụ",
+          "nkwupụta"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "B b /b/",
+        "CH ch /ʧ/",
+        "D d /d/",
+        "F f /f/",
+        "G g /f/",
+        "GB gb /ɓ/"
+      ],
+      "rows": [
+        [
+          "GH gh /ɤ/",
+          "GW gw /gw/",
+          "H h /h/",
+          "J j /ʤ/",
+          "K k /k/",
+          "KP kp /ƥ/"
+        ],
+        [
+          "KW kw /kw/",
+          "L l /l/",
+          "P p /p/",
+          "R r /r/",
+          "S s /s/",
+          "SH sh /ʃ/"
+        ],
+        [
+          "T t /t/",
+          "V v /v/",
+          "W w /w/",
+          "Y y /j/",
+          "Z z /z/",
+          ""
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Mmadụ",
+        "Nnedi",
+        "Nnadịkwe"
+      ],
+      "rows": [
+        [
+          "Mmekọta",
+          "Nnekwu",
+          "Mmụọma"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "mgbochiume",
+        "Ndụdịmma",
+        "mkpọrọ"
+      ],
+      "rows": [
+        [
+          "Nzubechi",
+          "mbediọgụ",
+          "nkwupụta"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "b",
+        "mbido",
+        "mbata",
+        "abamaba"
+      ],
+      "rows": [
+        [
+          "f",
+          "mfeghari",
+          "mfanye",
+          "mmefu"
+        ],
+        [
+          "gb",
+          "mgbaghari",
+          "gbam gbam",
+          "agbam ume"
+        ],
+        [
+          "kp",
+          "mkpa",
+          "mkpafu/mkpebi",
+          "mkpezi/ikpem"
+        ],
+        [
+          "m",
+          "mmadu/mmefu",
+          "mmezi/mmecha",
+          "mmekọ/mmetọ"
+        ],
+        [
+          "p",
+          "mputa/mpeghari",
+          "mpanaka",
+          "mpako"
+        ],
+        [
+          "v",
+          "mvọ",
+          "",
+          ""
+        ],
+        [
+          "w",
+          "mwepu",
+          "mwunye",
+          "mweli/mwete"
+        ],
+        [
+          "y",
+          "myọcha",
+          "myipu",
+          "myọ/myọghari"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "ch",
+        "ncha",
+        "ncheghari/ncheta",
+        "nchọputa/nchọga"
+      ],
+      "rows": [
+        [
+          "d",
+          "ndidi/ndepute",
+          "ndozi/ndaputa",
+          "ndokwa/ndoghari"
+        ],
+        [
+          "g",
+          "ngọzi",
+          "ngaputa/nguputa",
+          "ngene"
+        ],
+        [
+          "gh",
+          "nghọri",
+          "nghọhie",
+          "nghanye"
+        ],
+        [
+          "gw",
+          "ngweri/ngwu",
+          "ngwetọ",
+          "ngwa bia"
+        ],
+        [
+          "h",
+          "nhapu",
+          "nhazi",
+          "nhoputa"
+        ],
+        [
+          "j",
+          "njem",
+          "njiakpọ/nje",
+          "njikọ ka"
+        ],
+        [
+          "k",
+          "nkata/nkenye",
+          "nkele/nkete",
+          "nkasiobi/nkari"
+        ],
+        [
+          "kw",
+          "nkwutọ/nkwuzi",
+          "nkwapu/nkwaghari",
+          "nkpu/nkwa"
+        ],
+        [
+          "l",
+          "nlọta",
+          "nlafe",
+          "nlezi/nlete"
+        ],
+        [
+          "n",
+          "nnenna/nnenne",
+          "nnanna/nnọta",
+          "nnọchire/nnọnye"
+        ],
+        [
+          "ṅ",
+          "nṅurutu",
+          "nṅuta",
+          "nṅumi"
+        ],
+        [
+          "nw",
+          "nnwata/nwale",
+          "nnwuta",
+          "nnwete"
+        ],
+        [
+          "ny",
+          "nnyocha/nnyote",
+          "nnyefe",
+          "nnyagbu/nnyabi"
+        ],
+        [
+          "r",
+          "nnriọta/nnrefu",
+          "nnrọ/nnregha",
+          "nnrafu/nnrata"
+        ],
+        [
+          "s",
+          "nnsefu/nnsete",
+          "nnsugha",
+          "nnsọ"
+        ],
+        [
+          "sh",
+          "nshikọ",
+          "",
+          ""
+        ],
+        [
+          "t",
+          "dinta",
+          "ntule/ntapu",
+          "ntufu/ntuli"
+        ],
+        [
+          "z",
+          "nzuko/nzere",
+          "nzute/nzuta",
+          "nzofu/nzere"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "Odum",
+        "njem",
+        "kpomkwem"
+      ],
+      "rows": [
+        [
+          "gbamgbam",
+          "uriom",
+          "anyim"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "bata - mbata",
+        "fepu - mfepu",
+        "mata -mmata",
+        "wete - mwete",
+        "gbada - mgbada",
+        "bido - mbido"
+      ],
+      "rows": [
+        [
+          "palie - mpali",
+          "gbagbuo - mgbagbu",
+          "gbuo - mgbu",
+          "bugharịa - mbugharị",
+          "megharịa - mmegharị",
+          "kpebie - mkpebi"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "napụ - nnapụ",
+        "kụwa - nkụwa",
+        "zere - nzere",
+        "kwere - nkwere",
+        "ghanye - nghanye"
+      ],
+      "rows": [
+        [
+          "gafuo - ngafu",
+          "chabie - nchabi",
+          "gọzie - ngọzi",
+          "garuo - ngaru",
+          "mezie - mmezi"
+        ]
+      ]
+    }
+  ]
+}

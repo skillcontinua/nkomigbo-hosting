@@ -1,6 +1,7 @@
 # C:\hosting\nkomigbo_hosting\subjects\views.py
 import json
 import urllib.request
+from pathlib import Path
 from django.conf import settings
 from django.contrib.staticfiles import finders
 from django.http import Http404, JsonResponse
@@ -19,6 +20,27 @@ from .moon_phases_odinala import (
     MOON_SIGNIFICANCE,
     MOON_VOCATIONS,
 )
+
+LNG_DATA_ROOT = Path(settings.BASE_DIR) / "subjects" / "data" / "lng"
+
+LNG_PAGE_MANIFESTS = {
+    "igbo-alphabet-and-orthography-foundations": ("words", "alphabet_orthography"),
+    "igbo-vowels-and-vowel-classes": ("words", "vowel_classes"),
+    "igbo-consonants-types-and-groupings": ("words", "consonant_inventory"),
+    "igbo-vowel-harmony-nkwekorita-udaume": ("words", "vowel_word_forms"),
+    "tonal-grammar-and-semantic-precision": ("words", "grammar_forms"),
+    "onu-ogugu-igbo-counting-and-vigecimal-mathematics": ("numbers", "vigesimal_base20_counting"),
+}
+
+
+def load_lng_manifest(bucket: str, topic_key: str) -> dict | None:
+    if bucket not in {"words", "numbers"}:
+        return None
+    safe_key = Path(topic_key).name
+    path = LNG_DATA_ROOT / bucket / f"{safe_key}.json"
+    if not path.is_file():
+        return None
+    return json.loads(path.read_text(encoding="utf-8"))
 
 
 def get_renderable_media(enrichment: dict) -> list[dict]:
@@ -247,11 +269,18 @@ def page_detail(request, subject_slug, page_slug):
     idx = pages.index(page) if page in pages else -1
     next_page = pages[idx + 1] if 0 <= idx < len(pages) - 1 else None
     prev_page = pages[idx - 1] if idx > 0 else None
+
+    lng_manifest = None
+    manifest_ref = LNG_PAGE_MANIFESTS.get(page.slug)
+    if manifest_ref:
+        lng_manifest = load_lng_manifest(*manifest_ref)
+
     return render(request, 'subjects/page_detail.html', {
         'subject': subject,
         'page': page,
         'next_page': next_page,
         'prev_page': prev_page,
+        'lng_manifest': lng_manifest,
     })
 
 

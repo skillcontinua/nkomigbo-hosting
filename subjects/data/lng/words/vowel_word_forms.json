@@ -1,0 +1,573 @@
+{
+  "topic_key": "vowel_word_forms",
+  "bucket": "words",
+  "description": "Vowel-driven word forms",
+  "legacy_source_ref": "media/subjects/lng/vwlwdfrm.php",
+  "line_count": 449,
+  "include_count": 2,
+  "extracted_lines": [
+    "IGBO RULES FOR VOWEL WORDS",
+    "(USORO ỤDAUME IGBO)",
+    "There are eight letters in the igbo language vowels. They are:-",
+    "A a /a/",
+    "E e /ɛ/",
+    "I i /i/",
+    "Ị ị /ɪ/",
+    "O o /o/",
+    "Ọ ọ /ɔ/",
+    "U u /u/",
+    "Ụ ụ /ʊ/",
+    "These vowels are grouped into two, The Heavy Vowels and The Light Vowels.",
+    "There is vowel harmony rule such that the two vowel groups (The Light Vowel",
+    "and The Heavy Vowel) strictly do not mix in any Igbo Language word.",
+    "The Heavy Vowels are:-",
+    "E e /ɛ/",
+    "I i /i/",
+    "O o /o/",
+    "U u /u/",
+    "A few of their word examples are:-",
+    "Opi",
+    "Obodo",
+    "Igbe",
+    "Unere",
+    "Ekwe",
+    "Oche",
+    "Eligwe",
+    "The Light Vowels are:-",
+    "A a /a/",
+    "Ị ị /ɪ/",
+    "Ọ ọ /ɔ/",
+    "Ụ ụ /ʊ/",
+    "A few of their word examples are:-",
+    "ụkwa",
+    "ọkpa",
+    "ọkwa",
+    "ọka",
+    "Akpụ",
+    "ọkụkọ",
+    "ịnyịnya",
+    "As already stated, Igbo language words follow a pattern whereby every word has a",
+    "vowel followed by a consonant VCVC or a consonant followed by a vowel CVCV.",
+    "VOWEL",
+    "achọlọnụ",
+    "ebubedike",
+    "igwekala",
+    "okporoko",
+    "udele",
+    "CONSONANT",
+    "batawa",
+    "lọta",
+    "kpọla",
+    "chere",
+    "gawa",
+    "But there are some important deviations in the vowels. The first is when a",
+    "vowel doubles iteslf next to each other in a word (monophthong), and when",
+    "two vowels appear next to each other in a word (diphthong).",
+    "The words with monophthong next to each other are:-",
+    "For the Light Vowels, these are the word examples:-",
+    "aa",
+    "taa - chew, chaa - ripe, zaa - sweep, baa - enter",
+    "ịị",
+    "rịịrịị - too sweet or sugary,",
+    "sịịsịị - very young chick",
+    "ọọ",
+    "kpọọ - call, gbọọ - puke, bọọ - weed,",
+    "chọọ - search",
+    "ụụ",
+    "jụụ - calm/cold, more examples are onomatopoetic",
+    "For the Heavy Vowels, these are the word examples:-",
+    "ee",
+    "bee - slice/cry, dee - write, lee - watch/look, mee - do",
+    "ii",
+    "jii - calm and quiet, more examples are onomatopoetic",
+    "oo",
+    "foo - uproot, nyoo - peep, too - praise, zoo - to rain",
+    "uu",
+    "buu - is carrying, more onomatopic",
+    "The Diphthongs are:-",
+    "bịa",
+    "chụọ gụọ lie",
+    "kwụọ",
+    "ghafuo zịe rituo",
+    "Consonant letters do not follow each other unless when they are representing",
+    "a single sound different from their individaul sounds. But vowel letters can",
+    "combine to give sounds not different from their individaul letter sounds but",
+    "rather compound sound from the individaul letters represented pronounced",
+    "rapidly and they are known as diphthong (ụdamkpị)",
+    "There seem to be about six diphthongs so far in Igbo language word formation. \\",
+    "They are:-",
+    "ie",
+    "io",
+    "ịa",
+    "ịọ",
+    "uo",
+    "ụọ",
+    "The diphthong have been grouped into two,",
+    "The light vowel diphtong which are:-",
+    "ịa",
+    "ịọ",
+    "ụọ",
+    "Their examples are:-",
+    "ịa",
+    "bịa, nyịa, chịa, kpịa,",
+    "rịa, hịa, pịa, etc",
+    "ịọ",
+    "rịọ, arịrịọ,",
+    "hịọ, fịọ etc",
+    "ụọ",
+    "bụọ, tụọ, zụọ, lụọ,",
+    "chụọ, fụọ, ghụọ, dụọ etc",
+    "The heavy vowel diphtongs are:-",
+    "ie",
+    "io",
+    "uo",
+    "Their examples are:-",
+    "ie",
+    "die, hie, rie, tie, lie, wie, bie, zie, etc",
+    "io",
+    "uriom, mpiogharị, etc",
+    "uo",
+    "fuo, gbuo, chuo, buo, gwuo, zuo, duo, kwuo, etc",
+    "Considering first the Light Vowel diphthongs, a few of Igbo words formed",
+    "with these diphthong letters are:-",
+    "ịa",
+    "bịa - come, pịa - press/squeeze, nyịa - bear/push,",
+    "hịa - twist, chịa - laugh, mịa - suck, rịa - climb,",
+    "sịa - lie etc",
+    "ịọ",
+    "rịọ - beg/plead",
+    "ụọ",
+    "bụọ excessive/too much, chụọ - pursue,",
+    "dụọ - swear, tụọ - throw, gụọ - count,",
+    "fụọ - blow/fold, mụọ - born",
+    "Secondly in the Heavy Vowel diphthongs, a few of the Igbo words",
+    "formed with these diphthong letters are:-",
+    "ie",
+    "die - endure, lie - bury, sie - cook, hie - twist/tie, rie - eat,",
+    "tie - shout, zie - send message, bie - slice,",
+    "io",
+    "uo",
+    "fuo - lost, gbuo - slaughter, kwuo - speak, buo - carry, nuo - push,",
+    "zuo - complete, gwuo - swim/play, suo - pound",
+    "In igbo word the simple present tense (verb do) mostly end with",
+    "monophthong or diphthong e.g.",
+    "daa - fall",
+    "taa - chew",
+    "kpee - peel",
+    "gwee - grind",
+    "nyoo - peep",
+    "gwọọ - cure",
+    "bịa - come",
+    "die - endure",
+    "duo - lead",
+    "gbuo - slaughter",
+    "zụọ - buy",
+    "kwuo - speak",
+    "Interestingly verbs in the simple present tense, form their noun by",
+    "adding a vowel or syllabic nasal prefix, while their ending vowel is dropped.",
+    "The ones with monophthong are outlined below.",
+    "daa - ụda",
+    "ghaa - ụgha",
+    "gbaa - mgba",
+    "baa - ụba",
+    "chaa - ụcha",
+    "kpuo - okpu",
+    "chịa - ọchị",
+    "chee - uche",
+    "gbee - igbe",
+    "lee - ule",
+    "kwee - ukwe",
+    "kpee - ikpe",
+    "ree - ure",
+    "kee - ike",
+    "dọọ - ụdọ",
+    "gọọ - agọ",
+    "gbọọ - agbọ",
+    "bọọ - ụbọ",
+    "zọọ - ụzọ",
+    "tọọ - ụtọ",
+    "kọọ - ụkọ",
+    "There are many examples but we will stop so far with words having monophthong",
+    "Let us look at the Igbo words that end with diphthong",
+    "chịa- laugh -- ọchị- laughter",
+    "sịa --- asị",
+    "bụọ- sing -- abụ- song",
+    "nwụọ- die -- ọnwụ- death",
+    "tụọ- pay -- ụtụ- levy",
+    "rụọ- do -- ọrụ- job",
+    "dụọ -- ọdụ- advice",
+    "gụọ- count -- ọgụ- figure",
+    "bie- inhabit -- obi- abode",
+    "jie -- oji",
+    "rọọ- dream -- nrọ- dream",
+    "buo- carry -- ibu- load",
+    "kwou -- speak okwu -- speech",
+    "zie -- ozi",
+    "rie- eat -- nri- food",
+    "Note that each verb drops the last vowel, while adding a vowel or syllabic",
+    "nasal as a prefix to form the noun form of the verb.",
+    "There are these other verbs that double their derivatives to form nouns e.g.",
+    "chịa --rule-- ọchịchị",
+    "pụọ --leave-- ọpụpụ --exodus--",
+    "ṅụọ --drink-- ọṅụṅụ",
+    "lụọ --marry-- ọlụlụ --marriage--",
+    "mụọ --born-- ọmụmụ --offspring--",
+    "rie --eat-- oriri --feeding--",
+    "nye --give-- onyinye --gift--",
+    "mee --act-- omume",
+    "die --endure-- ndidi",
+    "see --draw-- osise --drawing--",
+    "zaa --answer-- aziza",
+    "saa --confess-- asisa",
+    "shie --take-- eshishi --title--",
+    "bụọ --uproot-- ọbụbụ --stump--",
+    "jie --ejiji-- attire",
+    "Let us consider verbs that prefix letters 'm' and 'n' as sylabic nasals",
+    "die --endure-- ndidi",
+    "rịa --sick-- nrịanrịa",
+    "chichaa --erase-- nchicha",
+    "bie --borrow-- mbibi",
+    "mee --do-- mmemme --festival--",
+    "bịa --visit-- mbịarambịa --visitor--"
+  ],
+  "table_count": 21,
+  "tables": [
+    {
+      "headers": [
+        "A a /a/",
+        "E e /ɛ/",
+        "I i /i/",
+        "Ị ị /ɪ/",
+        "O o /o/",
+        "Ọ ọ /ɔ/",
+        "U u /u/",
+        "Ụ ụ /ʊ/"
+      ],
+      "rows": []
+    },
+    {
+      "headers": [
+        "E e /ɛ/",
+        "I i /i/",
+        "O o /o/",
+        "U u /u/"
+      ],
+      "rows": []
+    },
+    {
+      "headers": [
+        "Opi",
+        "Obodo",
+        "Igbe",
+        "Unere",
+        "Ekwe",
+        "Oche",
+        "Eligwe"
+      ],
+      "rows": []
+    },
+    {
+      "headers": [
+        "A a /a/",
+        "Ị ị /ɪ/",
+        "Ọ ọ /ɔ/",
+        "Ụ ụ /ʊ/"
+      ],
+      "rows": []
+    },
+    {
+      "headers": [
+        "ụkwa",
+        "ọkpa",
+        "ọkwa",
+        "ọka",
+        "Akpụ",
+        "ọkụkọ",
+        "ịnyịnya"
+      ],
+      "rows": []
+    },
+    {
+      "headers": [
+        "VOWEL",
+        "achọlọnụ",
+        "ebubedike",
+        "igwekala",
+        "okporoko",
+        "udele"
+      ],
+      "rows": [
+        [
+          "CONSONANT",
+          "batawa",
+          "lọta",
+          "kpọla",
+          "chere",
+          "gawa"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "aa",
+        "taa - chew, chaa - ripe, zaa - sweep, baa - enter"
+      ],
+      "rows": [
+        [
+          "ịị",
+          "rịịrịị - too sweet or sugary, sịịsịị - very young chick"
+        ],
+        [
+          "ọọ",
+          "kpọọ - call, gbọọ - puke, bọọ - weed, chọọ - search"
+        ],
+        [
+          "ụụ",
+          "jụụ - calm/cold, more examples are onomatopoetic"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "ee",
+        "bee - slice/cry, dee - write, lee - watch/look, mee - do"
+      ],
+      "rows": [
+        [
+          "ii",
+          "jii - calm and quiet, more examples are onomatopoetic"
+        ],
+        [
+          "oo",
+          "foo - uproot, nyoo - peep, too - praise, zoo - to rain"
+        ],
+        [
+          "uu",
+          "buu - is carrying, more onomatopic"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "bịa",
+        "chụọ",
+        "gụọ",
+        "lie"
+      ],
+      "rows": [
+        [
+          "kwụọ",
+          "ghafuo",
+          "zịe",
+          "rituo"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "ie",
+        "io",
+        "ịa",
+        "ịọ",
+        "uo",
+        "ụọ"
+      ],
+      "rows": []
+    },
+    {
+      "headers": [
+        "ịa",
+        "ịọ",
+        "ụọ"
+      ],
+      "rows": []
+    },
+    {
+      "headers": [
+        "ịa",
+        "bịa, nyịa, chịa, kpịa, rịa, hịa, pịa, etc"
+      ],
+      "rows": [
+        [
+          "ịọ",
+          "rịọ, arịrịọ, hịọ, fịọ etc"
+        ],
+        [
+          "ụọ",
+          "bụọ, tụọ, zụọ, lụọ, chụọ, fụọ, ghụọ, dụọ etc"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "ie",
+        "io",
+        "uo"
+      ],
+      "rows": []
+    },
+    {
+      "headers": [
+        "ie",
+        "die, hie, rie, tie, lie, wie, bie, zie, etc"
+      ],
+      "rows": [
+        [
+          "io",
+          "uriom, mpiogharị, etc"
+        ],
+        [
+          "uo",
+          "fuo, gbuo, chuo, buo, gwuo, zuo, duo, kwuo, etc"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "ịa",
+        "bịa - come, pịa - press/squeeze, nyịa - bear/push, hịa - twist, chịa - laugh, mịa - suck, rịa - climb, sịa - lie etc"
+      ],
+      "rows": [
+        [
+          "ịọ",
+          "rịọ - beg/plead"
+        ],
+        [
+          "ụọ",
+          "bụọ excessive/too much, chụọ - pursue, dụọ - swear, tụọ - throw, gụọ - count, fụọ - blow/fold, mụọ - born"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "ie",
+        "die - endure, lie - bury, sie - cook, hie - twist/tie, rie - eat, tie - shout, zie - send message, bie - slice,"
+      ],
+      "rows": [
+        [
+          "io",
+          ""
+        ],
+        [
+          "uo",
+          "fuo - lost, gbuo - slaughter, kwuo - speak, buo - carry, nuo - push, zuo - complete, gwuo - swim/play, suo - pound"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "daa - fall",
+        "taa - chew",
+        "kpee - peel",
+        "gwee - grind",
+        "nyoo - peep",
+        "gwọọ - cure"
+      ],
+      "rows": [
+        [
+          "bịa - come",
+          "die - endure",
+          "duo - lead",
+          "gbuo - slaughter",
+          "zụọ - buy",
+          "kwuo - speak"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "daa - ụda",
+        "ghaa - ụgha",
+        "gbaa - mgba",
+        "baa - ụba",
+        "chaa - ụcha",
+        "kpuo - okpu",
+        "chịa - ọchị"
+      ],
+      "rows": [
+        [
+          "chee - uche",
+          "gbee - igbe",
+          "lee - ule",
+          "kwee - ukwe",
+          "kpee - ikpe",
+          "ree - ure",
+          "kee - ike"
+        ],
+        [
+          "dọọ - ụdọ",
+          "gọọ - agọ",
+          "gbọọ - agbọ",
+          "bọọ - ụbọ",
+          "zọọ - ụzọ",
+          "tọọ - ụtọ",
+          "kọọ - ụkọ"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "chịa- laugh -- ọchị- laughter",
+        "sịa --- asị",
+        "bụọ- sing -- abụ- song",
+        "nwụọ- die -- ọnwụ- death",
+        "tụọ- pay -- ụtụ- levy"
+      ],
+      "rows": [
+        [
+          "rụọ- do -- ọrụ- job",
+          "dụọ -- ọdụ- advice",
+          "gụọ- count -- ọgụ- figure",
+          "bie- inhabit -- obi- abode",
+          "jie -- oji"
+        ],
+        [
+          "rọọ- dream -- nrọ- dream",
+          "buo- carry -- ibu- load",
+          "kwou -- speak okwu -- speech",
+          "zie -- ozi",
+          "rie- eat -- nri- food"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "chịa --rule-- ọchịchị",
+        "pụọ --leave-- ọpụpụ --exodus--",
+        "ṅụọ --drink-- ọṅụṅụ",
+        "lụọ --marry-- ọlụlụ --marriage--",
+        "mụọ --born-- ọmụmụ --offspring--"
+      ],
+      "rows": [
+        [
+          "rie --eat-- oriri --feeding--",
+          "nye --give-- onyinye --gift--",
+          "mee --act-- omume",
+          "die --endure-- ndidi",
+          "see --draw-- osise --drawing--"
+        ],
+        [
+          "zaa --answer-- aziza",
+          "saa --confess-- asisa",
+          "shie --take-- eshishi --title--",
+          "bụọ --uproot-- ọbụbụ --stump--",
+          "jie --ejiji-- attire"
+        ]
+      ]
+    },
+    {
+      "headers": [
+        "die --endure-- ndidi",
+        "rịa --sick-- nrịanrịa",
+        "chichaa --erase-- nchicha"
+      ],
+      "rows": [
+        [
+          "bie --borrow-- mbibi",
+          "mee --do-- mmemme --festival--",
+          "bịa --visit-- mbịarambịa --visitor--"
+        ]
+      ]
+    }
+  ]
+}

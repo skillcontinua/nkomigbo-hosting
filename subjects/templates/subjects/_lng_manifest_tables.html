@@ -1,0 +1,31 @@
+<!-- C:\hosting\nkomigbo_hosting\subjects\templates\subjects\_lng_manifest_tables.html -->
+{% if manifest.tables %}
+  {% for tbl in manifest.tables %}
+    <div class="nk-table-wrap">
+      <table class="nk-data-table">
+        {% if tbl.headers %}
+          <thead>
+            <tr>
+              {% for h in tbl.headers %}
+                <th scope="col">{{ h }}</th>
+              {% endfor %}
+            </tr>
+          </thead>
+        {% endif %}
+        <tbody>
+          {% for row in tbl.rows %}
+            <tr>
+              {% for cell in row %}
+                <td>{{ cell }}</td>
+              {% endfor %}
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  {% endfor %}
+{% else %}
+  {% for line in manifest.extracted_lines %}
+    <p>{{ line }}</p>
+  {% endfor %}
+{% endif %}

@@ -161,6 +161,10 @@
       {% include "subjects/_h_effect_pairs.html" %}
     {% endif %}
 
+    {% if lng_manifest %}
+      {% include "subjects/_lng_manifest_tables.html" with manifest=lng_manifest %}
+    {% endif %}
+
     {% if page.slug == "onu-ogugu-igbo-counting-and-vigecimal-mathematics" %}
     <div class="nk-crossref-note">
       <strong>Ịgụ Afọ &amp; Calendar Link:</strong> Cross-indexed with <code>subjects/_manifest_igu_afo.json</code>, <a href="/amuzhi/">13-Month Amuzhi Calendar</a>, and <a href="/subjects/odinala/">Ọdịnàlà</a>.
