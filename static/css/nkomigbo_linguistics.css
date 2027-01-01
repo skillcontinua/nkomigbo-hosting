@@ -404,6 +404,128 @@
   margin-bottom: 0;
 }
 
+/* H-Effect & Minimal Pairs: dual-entry row clarity */
+.nk-h-effect-table {
+  border-collapse: separate;
+  border-spacing: 0 0.55rem;
+  width: 100%;
+}
+
+.nk-pair-row {
+  background: var(--nk-surface, #ffffff);
+  box-shadow: inset 0 0 0 1px var(--nk-border, #d8dee9);
+  border-radius: 10px;
+}
+
+.nk-pair-row > td {
+  vertical-align: top;
+  padding: 0.75rem 0.85rem;
+}
+
+/* Split cell for Base vs +H entries inside the same row */
+.nk-dual-slot {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 0.65rem;
+  align-items: stretch;
+}
+
+.nk-lane {
+  border-radius: 8px;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid transparent;
+}
+
+.nk-lane--base {
+  background: #f4f7fb;
+  border-color: #c7d5e8;
+  border-left: 4px solid #1d4ed8; /* Base / plain */
+}
+
+.nk-lane--h {
+  background: #fdf6ee;
+  border-color: #edd0a8;
+  border-left: 4px solid #b45309; /* +H / aspirated */
+}
+
+.nk-lane-divider {
+  width: 1px;
+  background: repeating-linear-gradient(
+    to bottom,
+    #cbd5e1 0 4px,
+    transparent 4px 8px
+  );
+}
+
+/* Pills / tags for Base vs +H */
+.nk-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.14rem 0.45rem;
+  border-radius: 999px;
+  margin-bottom: 0.35rem;
+}
+
+.nk-tag--base {
+  background: #dbeafe;
+  color: #1e3a8a;
+}
+
+.nk-tag--h {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+/* Orthography & phoneme emphasis */
+.nk-orth-pair {
+  font-weight: 700;
+  font-size: 1rem;
+  line-height: 1.3;
+}
+
+.nk-h-glyph {
+  color: #b45309;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 2px;
+}
+
+.nk-ipa {
+  font-family: "Noto Sans", "Charis SIL", ui-monospace, monospace;
+  font-size: 0.9rem;
+  color: #334155;
+}
+
+.nk-gloss {
+  margin-top: 0.25rem;
+  font-size: 0.9rem;
+  color: #0f172a;
+}
+
+.nk-example {
+  margin-top: 0.35rem;
+  font-size: 0.85rem;
+  font-style: italic;
+  color: #475569;
+}
+
+/* Mobile: stack Base above +H cleanly */
+@media (max-width: 768px) {
+  .nk-dual-slot {
+    grid-template-columns: 1fr;
+    gap: 0.45rem;
+  }
+
+  .nk-lane-divider {
+    display: none;
+  }
+}
+
 @media (max-width: 720px) {
   .nk-manifest-section .h-proof-table,
   .nk-manifest-section .nk-data-table {
@@ -430,4 +552,27 @@
     margin-bottom: 6px;
     padding: 6px 12px;
   }
+}
+/* H-Effect Couplets Polish (28+ couplets, non-conflicting) */
+.h-proof-table tbody.h-pair-group::after {
+  content: "";
+  display: table-row;
+  height: 10px;
+}
+
+.h-proof-table tbody.h-pair-group tr.h-row-base td:nth-child(2) {
+  border-left: 4px solid var(--nk-base-accent);
+}
+
+.h-proof-table tbody.h-pair-group tr.h-row-h td:first-child {
+  border-left: 4px solid var(--nk-shift-accent);
+}
+
+.h-proof-table tbody.h-pair-group tr.h-row-base strong {
+  color: #0f172a;
+}
+
+.h-proof-table tbody.h-pair-group tr.h-row-h strong {
+  color: #14532d;
+  letter-spacing: 0.015em;
 }
