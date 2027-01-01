@@ -10,11 +10,11 @@
   --nk-shift-accent: #15803d;
 
   /* 5 vertical column tints (Col 1..5 in every row) */
-  --nk-triad-1-bg: #f0fdf4; /* Col 1 (1, ONE, OTU): soft mint */
-  --nk-triad-2-bg: #eff6ff; /* Col 2 (2, TWO, ABỤỌ): pale sky */
-  --nk-triad-3-bg: #fefce8; /* Col 3 (3, THREE, ATỌ): warm ivory */
-  --nk-triad-4-bg: #f5f3ff; /* Col 4 (4, FOUR, ANỌ): soft lavender */
-  --nk-triad-5-bg: #fff7ed; /* Col 5 (5, FIVE, ISE): soft peach */
+  --nk-triad-1-bg: #f0fdf4; /* Col 1: soft mint */
+  --nk-triad-2-bg: #eff6ff; /* Col 2: pale sky */
+  --nk-triad-3-bg: #fefce8; /* Col 3: warm ivory */
+  --nk-triad-4-bg: #f5f3ff; /* Col 4: soft lavender */
+  --nk-triad-5-bg: #fff7ed; /* Col 5: soft peach */
   --nk-triad-border: #cbd5e1;
   --nk-col-border: #94a3b8;
 }
@@ -253,7 +253,7 @@
 .h-research-status { font-size: 0.84rem; color: #065f46; font-weight: 600; }
 
 /* ==========================================================================
-   Pattern A: Manifest Shells — 5 Columns, Each Fused Across 3 Stacked Rows
+   Pattern A: Manifest Shells — Explicit <thead> + 5 Fused 3-Row Column Stacks
    ========================================================================== */
 .nk-manifest-section.h-proof-shell {
   margin: 28px 0 26px;
@@ -318,21 +318,30 @@
   line-height: 1.4;
   padding: 10px 0.5rem;
 }
-.nk-manifest-section .h-proof-table thead th,
+
+/* Real <thead> only (never applied to 1–5 data cells) */
 .nk-manifest-section .nk-data-table thead th {
   background-color: var(--nk-pair-frame) !important;
   color: #ffffff !important;
   font-weight: 700;
   padding: 10px 12px;
-  text-align: left;
+  text-align: center;
   border: 1px solid rgba(255, 255, 255, 0.25);
   border-bottom: 2px solid var(--nk-pair-gold) !important;
   border-radius: 8px;
 }
 
+/* Optional spacer rows between 3-row blocks */
+.nk-manifest-section .nk-data-table tbody tr.nk-block-gap td {
+  height: 12px;
+  padding: 0;
+  border: none !important;
+  background: transparent !important;
+}
+
 /* Base cell geometry inside every 3-row vertical stack */
-.nk-manifest-section .nk-data-table tbody td {
-  padding: 7px 11px;
+.nk-manifest-section .nk-data-table tbody tr:not(.nk-block-gap) td {
+  padding: 6px 11px;
   white-space: normal;
   overflow-wrap: anywhere;
   word-break: break-word;
@@ -344,8 +353,8 @@
   border-radius: 0;
 }
 
-/* Row 1 of each 3-row stack: Figure (1, 2, 3, 4, 5) — top rounded cap */
-.nk-manifest-section .nk-data-table tbody tr:nth-child(3n+1) td {
+/* Row 1 of each 3-row stack: Numeral (top rounded cap) */
+.nk-manifest-section .nk-data-table tbody tr:not(.nk-block-gap):nth-child(3n+1) td {
   padding-top: 10px;
   border-top: 1.5px solid var(--nk-col-border);
   border-top-left-radius: 10px;
@@ -354,16 +363,16 @@
   color: #06372b;
 }
 
-/* Row 2 of each 3-row stack: English (ONE, TWO, ...) — seamless middle */
-.nk-manifest-section .nk-data-table tbody tr:nth-child(3n+2) td {
+/* Row 2 of each 3-row stack: English (seamless middle) */
+.nk-manifest-section .nk-data-table tbody tr:not(.nk-block-gap):nth-child(3n+2) td {
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.03em;
   color: #334155;
 }
 
-/* Row 3 of each 3-row stack: Igbo (OTU, ABỤỌ, ...) — bottom rounded cap */
-.nk-manifest-section .nk-data-table tbody tr:nth-child(3n+3) td {
+/* Row 3 of each 3-row stack: Igbo (bottom rounded cap) */
+.nk-manifest-section .nk-data-table tbody tr:not(.nk-block-gap):nth-child(3n+3) td {
   padding-bottom: 10px;
   border-bottom: 1.5px solid var(--nk-col-border);
   border-bottom-left-radius: 10px;
@@ -372,20 +381,12 @@
   color: #0f172a;
 }
 
-/* Vertical separation between consecutive 3-row blocks */
-.nk-manifest-section .nk-data-table tbody tr:nth-child(3n+3) + tr:nth-child(3n+1) td {
-  box-shadow: 0 -10px 0 0 #ffffff;
-}
-.nk-manifest-section .nk-data-table tbody tr:nth-child(3n+3) {
-  padding-bottom: 10px;
-}
-
 /* 5 columns (1..5), each with its own background color down every 3-row stack */
-.nk-manifest-section .nk-data-table tbody tr td:nth-child(5n+1) { background-color: var(--nk-triad-1-bg); }
-.nk-manifest-section .nk-data-table tbody tr td:nth-child(5n+2) { background-color: var(--nk-triad-2-bg); }
-.nk-manifest-section .nk-data-table tbody tr td:nth-child(5n+3) { background-color: var(--nk-triad-3-bg); }
-.nk-manifest-section .nk-data-table tbody tr td:nth-child(5n+4) { background-color: var(--nk-triad-4-bg); }
-.nk-manifest-section .nk-data-table tbody tr td:nth-child(5n+5) { background-color: var(--nk-triad-5-bg); }
+.nk-manifest-section .nk-data-table tbody tr:not(.nk-block-gap) td:nth-child(5n+1) { background-color: var(--nk-triad-1-bg); }
+.nk-manifest-section .nk-data-table tbody tr:not(.nk-block-gap) td:nth-child(5n+2) { background-color: var(--nk-triad-2-bg); }
+.nk-manifest-section .nk-data-table tbody tr:not(.nk-block-gap) td:nth-child(5n+3) { background-color: var(--nk-triad-3-bg); }
+.nk-manifest-section .nk-data-table tbody tr:not(.nk-block-gap) td:nth-child(5n+4) { background-color: var(--nk-triad-4-bg); }
+.nk-manifest-section .nk-data-table tbody tr:not(.nk-block-gap) td:nth-child(5n+5) { background-color: var(--nk-triad-5-bg); }
 
 .nk-manifest-lines {
   background: var(--nk-pair-rail);
