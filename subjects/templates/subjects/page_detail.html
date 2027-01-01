@@ -200,10 +200,10 @@
 
     {% if lng_manifests %}
       {% for m in lng_manifests %}
-        {% include "subjects/_lng_manifest_tables.html" with manifest=m render_css=forloop.first %}
+        {% include "subjects/_lng_manifest_tables.html" with manifest=m %}
       {% endfor %}
     {% elif lng_manifest %}
-      {% include "subjects/_lng_manifest_tables.html" with manifest=lng_manifest render_css=True %}
+      {% include "subjects/_lng_manifest_tables.html" with manifest=lng_manifest %}
     {% endif %}
 
     {% if page.slug == "onu-ogugu-igbo-counting-and-vigecimal-mathematics" %}

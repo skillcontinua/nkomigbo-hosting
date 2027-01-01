@@ -642,10 +642,10 @@
 
   {% if lng_manifests %}
     {% for m in lng_manifests %}
-      {% include "subjects/_lng_manifest_tables.html" with manifest=m render_css=forloop.first %}
+      {% include "subjects/_lng_manifest_tables.html" with manifest=m %}
     {% endfor %}
   {% elif lng_manifest %}
-    {% include "subjects/_lng_manifest_tables.html" with manifest=lng_manifest render_css=True %}
+    {% include "subjects/_lng_manifest_tables.html" with manifest=lng_manifest %}
   {% endif %}
 
   <div class="nk-section-head{% if subject.slug == 'lang2' %} nk-section-head--muted{% endif %}" id="nk-chapters-heading"{% if subject.slug == 'lang2' %} hidden{% endif %}>

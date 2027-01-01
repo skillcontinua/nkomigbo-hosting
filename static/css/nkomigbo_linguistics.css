@@ -1,4 +1,4 @@
-
+/* C:\hosting\nkomigbo_hosting\static\css\nkomigbo_linguistics.css */
 .h-proof-shell {
   margin: 2rem 0 1.5rem;
   border: 1px solid #cbd5e1;
@@ -6,6 +6,7 @@
   background: #ffffff;
   overflow: hidden;
   box-shadow: 0 12px 30px rgba(6, 55, 43, 0.08);
+  max-width: 100%;
 }
 .h-proof-header {
   display: flex;
@@ -35,7 +36,9 @@
   background: #f8fafc;
   border-bottom: 1px solid #e2e8f0;
 }
-@media (max-width: 640px) { .h-proof-kpis { grid-template-columns: 1fr; } }
+@media (max-width: 640px) {
+  .h-proof-kpis { grid-template-columns: 1fr; }
+}
 .h-kpi {
   background: #ffffff;
   border: 1px solid #e2e8f0;
@@ -45,35 +48,92 @@
 }
 .h-kpi__num { font-size: 1.25rem; font-weight: 800; color: #06372b; line-height: 1.1; }
 .h-kpi__lbl { font-size: 0.78rem; color: #475569; margin-top: 0.15rem; }
-.h-proof-table-wrap { max-height: 640px; overflow-y: auto; overflow-x: clip; }
-.h-proof-table { width: 100%; border-collapse: separate; border-spacing: 0 8px; font-size: 0.9rem; padding: 0 0.75rem 0.75rem; }
+
+.h-proof-table-wrap {
+  max-height: 640px;
+  overflow-y: auto;
+  overflow-x: clip;
+  width: 100%;
+  max-width: 100%;
+}
+.h-proof-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 8px;
+  font-size: 0.9rem;
+  padding: 0 0.75rem 0.75rem;
+}
 .h-proof-table thead th {
-  position: sticky; top: 0; z-index: 2; text-align: left;
-  padding: 0.75rem 0.85rem; background: #0f172a !important; color: #f8fafc !important;
-  font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em;
-  border-bottom: 2px solid #d4a017 !important; white-space: normal; overflow-wrap: anywhere;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  text-align: left;
+  padding: 0.75rem 0.85rem;
+  background: #0f172a !important;
+  color: #f8fafc !important;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-bottom: 2px solid #d4a017 !important;
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
 .h-proof-table tbody.h-pair-group td {
-  padding: 0.65rem 0.85rem; border-top: 1px solid #cbd5e1; border-bottom: 1px solid #cbd5e1; vertical-align: top;
+  padding: 0.65rem 0.85rem;
+  border-top: 1px solid #cbd5e1;
+  border-bottom: 1px solid #cbd5e1;
+  vertical-align: top;
 }
-.h-proof-table tbody.h-pair-group td:first-child { border-left: 3px solid #0a4a3a; border-top-left-radius: 10px; border-bottom-left-radius: 10px; }
-.h-proof-table tbody.h-pair-group td:last-child { border-right: 1px solid #cbd5e1; border-top-right-radius: 10px; border-bottom-right-radius: 10px; }
-.h-proof-table tbody.h-pair-group tr.h-row-base { background: #fffbeb; box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06); }
-.h-proof-table tbody.h-pair-group tr.h-row-h { background: #f0fdf4; box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08); }
-.h-proof-table tbody.h-pair-group tr.h-row-h td { border-bottom: 2px solid #0a4a3a; }
+.h-proof-table tbody.h-pair-group td:first-child {
+  border-left: 3px solid #0a4a3a;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+}
+.h-proof-table tbody.h-pair-group td:last-child {
+  border-right: 1px solid #cbd5e1;
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+.h-proof-table tbody.h-pair-group tr.h-row-base {
+  background: #fffbeb;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06);
+}
+.h-proof-table tbody.h-pair-group tr.h-row-h {
+  background: #f0fdf4;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
+}
+.h-proof-table tbody.h-pair-group tr.h-row-h td {
+  border-bottom: 2px solid #0a4a3a;
+}
+
 .h-badge {
-  display: inline-block; padding: 0.15rem 0.5rem; border-radius: 999px;
-  font-size: 0.72rem; font-weight: 800; text-transform: uppercase; white-space: nowrap;
+  display: inline-block;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  white-space: nowrap;
 }
 .h-badge--base { background: #fef3c7; color: #78350f; border: 1px solid #f59e0b; }
 .h-badge--h    { background: #dcfce7; color: #14532d; border: 1px solid #22c55e; }
 .h-ipa {
   font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-  font-size: 0.84rem; color: #0f172a; background: #ffffff;
-  border: 1px solid #cbd5e1; border-radius: 6px; padding: 0.12rem 0.4rem; white-space: normal; overflow-wrap: anywhere;
+  font-size: 0.84rem;
+  color: #0f172a;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 0.12rem 0.4rem;
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
-.h-pair-num { font-weight: 800; color: #06372b; text-align: center; vertical-align: middle !important; }
-
+.h-pair-num {
+  font-weight: 800;
+  color: #06372b;
+  text-align: center;
+  vertical-align: middle !important;
+}
 
 .h-research-note {
   margin: 1.5rem 0 0;
@@ -135,3 +195,137 @@
 }
 .h-btn-copy:hover { background: #06372b; color: #fde047; }
 .h-research-status { font-size: 0.84rem; color: #065f46; font-weight: 600; }
+
+/* Consolidated manifest table styles (shared with _lng_manifest_tables.html) */
+.nk-manifest-section.h-proof-shell {
+  margin: 28px 0 26px;
+  scroll-margin-top: 84px;
+  max-width: 100%;
+}
+.nk-manifest-section + .nk-manifest-section {
+  margin-top: 36px;
+}
+.nk-manifest-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 14px;
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #d4a017;
+}
+.nk-manifest-title-group {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.nk-manifest-title {
+  margin: 0;
+  color: #06372b;
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+.nk-manifest-source {
+  font-size: 0.78rem;
+  color: #64748b;
+}
+.nk-manifest-meta {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #065f46;
+  background: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  padding: 3px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.nk-manifest-section .h-proof-table-wrap,
+.nk-manifest-section .nk-table-wrap {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+  margin: 14px 0 22px;
+  border-radius: 12px;
+  border: 1.5px solid #0a4a3a;
+  background: #ffffff;
+}
+.nk-manifest-section .h-proof-table,
+.nk-manifest-section .nk-data-table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  padding: 0;
+}
+.nk-manifest-section .h-proof-table thead th,
+.nk-manifest-section .nk-data-table thead th {
+  background-color: #0a4a3a !important;
+  color: #ffffff !important;
+  font-weight: 700;
+  padding: 10px 12px;
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  border-bottom: 2px solid #d4a017 !important;
+}
+.nk-manifest-section .h-proof-table tbody td,
+.nk-manifest-section .nk-data-table tbody td {
+  padding: 10px 12px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  vertical-align: top;
+  border-bottom: 1px solid #e2e8f0;
+}
+.nk-manifest-section .h-proof-table tbody tr:nth-child(even) td,
+.nk-manifest-section .nk-data-table tbody tr:nth-child(even) td {
+  background-color: #f4f9f6;
+}
+.nk-manifest-lines {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-left: 4px solid #0a4a3a;
+  border-radius: 10px;
+  padding: 14px 18px;
+  color: #1e293b;
+  font-size: 0.92rem;
+}
+.nk-manifest-lines p {
+  margin: 0 0 8px;
+}
+.nk-manifest-lines p:last-child {
+  margin-bottom: 0;
+}
+@media (max-width: 720px) {
+  .nk-manifest-section .h-proof-table,
+  .nk-manifest-section .nk-data-table {
+    display: block;
+    table-layout: auto;
+  }
+  .nk-manifest-section .h-proof-table thead,
+  .nk-manifest-section .nk-data-table thead {
+    display: none;
+  }
+  .nk-manifest-section .h-proof-table tbody,
+  .nk-manifest-section .nk-data-table tbody,
+  .nk-manifest-section .h-proof-table tr,
+  .nk-manifest-section .nk-data-table tr {
+    display: block;
+    width: 100%;
+  }
+  .nk-manifest-section .h-proof-table tr,
+  .nk-manifest-section .nk-data-table tr {
+    border-bottom: 2px solid #0a4a3a;
+    padding: 6px 0;
+  }
+  .nk-manifest-section .h-proof-table td,
+  .nk-manifest-section .nk-data-table td {
+    display: block;
+    border: none;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 6px 12px;
+  }
+}
