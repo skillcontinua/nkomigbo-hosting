@@ -640,6 +640,10 @@
   </section>
   {% endif %}
 
+  {% if lng_manifests or lng_manifest %}
+  {% load static %}
+  <link rel="stylesheet" href="{% static 'css/nkomigbo_linguistics.css' %}" />
+  {% endif %}
   {% if lng_manifests %}
     {% for m in lng_manifests %}
       {% include "subjects/_lng_manifest_tables.html" with manifest=m %}
