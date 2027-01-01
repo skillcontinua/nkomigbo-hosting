@@ -9,12 +9,12 @@
   --nk-shift-bg: #f0fdf4;
   --nk-shift-accent: #15803d;
 
-  /* 5 calm column tints */
-  --nk-triad-1-bg: #f0fdf4; /* Col 1: soft mint */
-  --nk-triad-2-bg: #eff6ff; /* Col 2: pale sky */
-  --nk-triad-3-bg: #fefce8; /* Col 3: warm ivory */
-  --nk-triad-4-bg: #f5f3ff; /* Col 4: soft lavender */
-  --nk-triad-5-bg: #fff7ed; /* Col 5: soft peach */
+  /* Column-group tints */
+  --nk-triad-1-bg: #f0fdf4; /* Group 1 (1, 6, 11): soft mint */
+  --nk-triad-2-bg: #eff6ff; /* Group 2 (2, 7, 12): pale sky */
+  --nk-triad-3-bg: #fefce8; /* Group 3 (3, 8, 13): warm ivory */
+  --nk-triad-4-bg: #f5f3ff; /* Group 4 (4, 10, 15): soft lavender */
+  --nk-triad-5-bg: #fff7ed; /* Optional 5th tint */
   --nk-triad-border: #cbd5e1;
   --nk-col-border: #94a3b8;
 }
@@ -253,7 +253,7 @@
 .h-research-status { font-size: 0.84rem; color: #065f46; font-weight: 600; }
 
 /* ==========================================================================
-   Pattern A: Manifest Shells & Rounded Separated Column Borders
+   Pattern A: Manifest Shells & Custom Column-Group Tints
    ========================================================================== */
 .nk-manifest-section.h-proof-shell {
   margin: 28px 0 26px;
@@ -313,7 +313,7 @@
   width: 100%;
   table-layout: auto;
   border-collapse: separate;
-  border-spacing: 6px 8px;
+  border-spacing: 8px 8px;
   font-size: 0.9rem;
   line-height: 1.45;
   padding: 0 0.5rem 0.5rem;
@@ -332,8 +332,32 @@
   border-bottom: 2px solid var(--nk-pair-gold) !important;
   border-radius: 8px;
 }
-.nk-manifest-section .h-proof-table tbody td,
-.nk-manifest-section .nk-data-table tbody td {
+
+/* Optional wrapped stack cells */
+.nk-manifest-section .nk-data-table tbody td.nk-stack-cell {
+  padding: 0;
+  border: none;
+  background: transparent !important;
+  vertical-align: top;
+}
+.nk-col-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 9px 11px;
+  border: 1px solid var(--nk-col-border);
+  border-radius: 10px;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+.nk-col-stack--1 { background-color: var(--nk-triad-1-bg); }
+.nk-col-stack--2 { background-color: var(--nk-triad-2-bg); }
+.nk-col-stack--3 { background-color: var(--nk-triad-3-bg); }
+.nk-col-stack--4 { background-color: var(--nk-triad-4-bg); }
+.nk-col-stack--5 { background-color: var(--nk-triad-5-bg); }
+
+/* Individual separated rounded column cells */
+.nk-manifest-section .nk-data-table tbody td:not(.nk-stack-cell) {
   padding: 9px 11px;
   white-space: normal;
   overflow-wrap: anywhere;
@@ -341,23 +365,27 @@
   vertical-align: top;
   border: 1px solid var(--nk-col-border);
   border-radius: 8px;
+  background-color: #ffffff;
 }
 
-/* Each column gets its own background tint */
-.nk-manifest-section .nk-data-table tbody tr > :is(td, th):nth-child(5n+1) {
+/* Group 1: (1, 6, 11) */
+.nk-manifest-section .nk-data-table tbody tr > td:not(.nk-stack-cell):is(:nth-child(1), :nth-child(6), :nth-child(11)) {
   background-color: var(--nk-triad-1-bg);
 }
-.nk-manifest-section .nk-data-table tbody tr > :is(td, th):nth-child(5n+2) {
+
+/* Group 2: (2, 7, 12) */
+.nk-manifest-section .nk-data-table tbody tr > td:not(.nk-stack-cell):is(:nth-child(2), :nth-child(7), :nth-child(12)) {
   background-color: var(--nk-triad-2-bg);
 }
-.nk-manifest-section .nk-data-table tbody tr > :is(td, th):nth-child(5n+3) {
+
+/* Group 3: (3, 8, 13) */
+.nk-manifest-section .nk-data-table tbody tr > td:not(.nk-stack-cell):is(:nth-child(3), :nth-child(8), :nth-child(13)) {
   background-color: var(--nk-triad-3-bg);
 }
-.nk-manifest-section .nk-data-table tbody tr > :is(td, th):nth-child(5n+4) {
+
+/* Group 4: (4, 10, 15) */
+.nk-manifest-section .nk-data-table tbody tr > td:not(.nk-stack-cell):is(:nth-child(4), :nth-child(10), :nth-child(15)) {
   background-color: var(--nk-triad-4-bg);
-}
-.nk-manifest-section .nk-data-table tbody tr > :is(td, th):nth-child(5n+5) {
-  background-color: var(--nk-triad-5-bg);
 }
 
 .nk-manifest-lines {
