@@ -1,5 +1,5 @@
 <!-- C:\hosting\nkomigbo_hosting\subjects\templates\subjects\_lng_manifest_tables.html -->
-{% if not nk_lng_tables_css_loaded %}
+{% if render_css %}
 <style>
   .nk-manifest-section {
     margin: 28px 0 22px;
@@ -8,7 +8,7 @@
   .nk-manifest-section + .nk-manifest-section {
     margin-top: 36px;
     padding-top: 24px;
-    border-top: 1px dashed #cbd5e1;
+    border-top: 2px dashed #cbd5e1;
   }
   .nk-manifest-head {
     display: flex;
@@ -18,7 +18,7 @@
     gap: 8px 14px;
     margin-bottom: 14px;
     padding-bottom: 10px;
-    border-bottom: 2px solid #d4a017;
+    border-bottom: 3px solid #d4a017;
   }
   .nk-manifest-title-group {
     display: flex;
@@ -51,8 +51,8 @@
     overflow-x: auto;
     margin: 14px 0 22px;
     border-radius: 12px;
-    border: 1px solid #cbd5e1;
-    box-shadow: 0 6px 18px rgba(6, 55, 43, 0.07);
+    border: 1.5px solid #0a4a3a;
+    box-shadow: 0 6px 18px rgba(6, 55, 43, 0.08);
     background: #ffffff;
   }
   .nk-article-body .nk-data-table,
@@ -65,7 +65,8 @@
   }
   .nk-article-body .nk-data-table thead th,
   .nk-data-table thead th {
-    background: linear-gradient(180deg, #0a4a3a 0%, #06372b 100%) !important;
+    background-color: #0a4a3a !important;
+    background-image: none !important;
     color: #ffffff !important;
     font-weight: 700;
     text-transform: uppercase;
@@ -80,17 +81,18 @@
   .nk-article-body .nk-data-table tbody td,
   .nk-data-table tbody td {
     padding: 10px 14px;
-    border: 1px solid #e2e8f0 !important;
+    border: 1px solid #cbd5e1 !important;
     color: #0f172a !important;
+    background-color: #ffffff !important;
     vertical-align: top;
   }
   .nk-article-body .nk-data-table tbody tr:nth-child(even) td,
   .nk-data-table tbody tr:nth-child(even) td {
-    background: #f8fafc !important;
+    background-color: #f4f9f6 !important;
   }
   .nk-article-body .nk-data-table tbody tr:hover td,
   .nk-data-table tbody tr:hover td {
-    background: #ecfdf5 !important;
+    background-color: #fef9e7 !important;
   }
   .nk-manifest-lines {
     background: #f8fafc;
