@@ -1,7 +1,18 @@
 /* C:\hosting\nkomigbo_hosting\static\css\nkomigbo_linguistics.css */
+:root {
+  --nk-pair-frame: #0a4a3a;
+  --nk-pair-gold: #d4a017;
+  --nk-pair-rail: #f8fafc;
+  --nk-pair-divider: #cbd5e1;
+  --nk-base-bg: #fffbeb;
+  --nk-base-accent: #d97706;
+  --nk-shift-bg: #f0fdf4;
+  --nk-shift-accent: #15803d;
+}
+
 .h-proof-shell {
   margin: 2rem 0 1.5rem;
-  border: 1px solid #cbd5e1;
+  border: 1px solid var(--nk-pair-divider);
   border-radius: 16px;
   background: #ffffff;
   overflow: hidden;
@@ -17,7 +28,7 @@
   padding: 1.25rem 1.5rem;
   background: linear-gradient(135deg, #06372b 0%, #0a4a3a 100%);
   color: #ffffff;
-  border-bottom: 3px solid #d4a017;
+  border-bottom: 3px solid var(--nk-pair-gold);
 }
 .h-proof-header h2 {
   margin: 0;
@@ -33,7 +44,7 @@
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 0.75rem;
   padding: 1rem 1.5rem;
-  background: #f8fafc;
+  background: var(--nk-pair-rail);
   border-bottom: 1px solid #e2e8f0;
 }
 @media (max-width: 640px) {
@@ -42,13 +53,16 @@
 .h-kpi {
   background: #ffffff;
   border: 1px solid #e2e8f0;
-  border-left: 4px solid #0a4a3a;
+  border-left: 4px solid var(--nk-pair-frame);
   border-radius: 10px;
   padding: 0.65rem 0.9rem;
 }
 .h-kpi__num { font-size: 1.25rem; font-weight: 800; color: #06372b; line-height: 1.1; }
 .h-kpi__lbl { font-size: 0.78rem; color: #475569; margin-top: 0.15rem; }
 
+/* ==========================================================================
+   Linked Couplet Design — Separate Yet Unified Linguistic Pairs
+   ========================================================================== */
 .h-proof-table-wrap {
   max-height: 640px;
   overflow-y: auto;
@@ -74,46 +88,88 @@
   font-size: 0.75rem;
   text-transform: uppercase;
   letter-spacing: 0.04em;
-  border-bottom: 2px solid #d4a017 !important;
+  border-bottom: 2px solid var(--nk-pair-gold) !important;
   white-space: normal;
   overflow-wrap: anywhere;
 }
+
 .h-proof-table tbody.h-pair-group td {
   padding: 0.65rem 0.85rem;
-  border-top: 1px solid #cbd5e1;
-  border-bottom: 1px solid #cbd5e1;
+  border-top: 1px solid var(--nk-pair-divider);
+  border-bottom: 1px solid var(--nk-pair-divider);
   vertical-align: top;
-}
-.h-proof-table tbody.h-pair-group td:first-child {
-  border-left: 3px solid #0a4a3a;
-  border-top-left-radius: 10px;
-  border-bottom-left-radius: 10px;
-}
-.h-proof-table tbody.h-pair-group td:last-child {
-  border-right: 1px solid #cbd5e1;
-  border-top-right-radius: 10px;
-  border-bottom-right-radius: 10px;
-}
-.h-proof-table tbody.h-pair-group tr.h-row-base {
-  background: #fffbeb;
-  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06);
-}
-.h-proof-table tbody.h-pair-group tr.h-row-h {
-  background: #f0fdf4;
-  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
-}
-.h-proof-table tbody.h-pair-group tr.h-row-h td {
-  border-bottom: 2px solid #0a4a3a;
+  overflow-wrap: anywhere;
 }
 
-.h-badge {
-  display: inline-block;
-  padding: 0.15rem 0.5rem;
+/* Neutral bracket rails for # and Mechanism (visually link each couplet) */
+.h-proof-table tbody.h-pair-group td.h-pair-num,
+.h-proof-table tbody.h-pair-group td[rowspan="2"]:last-child {
+  background: var(--nk-pair-rail);
+  color: #0f172a;
+  vertical-align: middle !important;
+  border-bottom: 3px solid var(--nk-pair-frame);
+}
+.h-proof-table tbody.h-pair-group td.h-pair-num {
+  font-weight: 800;
+  color: #06372b;
+  text-align: center;
+  border-left: 4px solid var(--nk-pair-frame);
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+  white-space: nowrap;
+}
+.h-proof-table tbody.h-pair-group td[rowspan="2"]:last-child {
+  border-right: 1px solid var(--nk-pair-divider);
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+  font-size: 0.85rem;
+  color: #334155;
+}
+
+/* Base half (top row): warm cream + amber accent + dashed inner split */
+.h-proof-table tbody.h-pair-group tr.h-row-base td:not([rowspan]) {
+  background: var(--nk-base-bg);
+  border-bottom: 1px dashed var(--nk-pair-divider);
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06);
+}
+.h-proof-table tbody.h-pair-group tr.h-row-base td:nth-child(2) {
+  border-left: 4px solid var(--nk-base-accent);
+}
+
+/* +H / Shift half (bottom row): soft mint + green accent + strong pair close */
+.h-proof-table tbody.h-pair-group tr.h-row-h td {
+  background: var(--nk-shift-bg);
+  border-bottom: 3px solid var(--nk-pair-frame);
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
+}
+.h-proof-table tbody.h-pair-group tr.h-row-h td:first-child {
+  border-left: 4px solid var(--nk-shift-accent);
+}
+
+.h-proof-table tbody.h-pair-group + tbody.h-pair-group tr.h-row-base td,
+.h-proof-table tbody.h-pair-group + tbody.h-pair-group tr.h-row-base th {
+  padding-top: 0.85rem;
+}
+
+.h-proof-table tbody.h-pair-group:hover td {
+  filter: brightness(0.985);
+}
+
+/* Badges, pills, and IPA tokens */
+.h-badge,
+.nk-pair-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.2rem 0.6rem;
   border-radius: 999px;
   font-size: 0.72rem;
   font-weight: 800;
+  letter-spacing: 0.03em;
   text-transform: uppercase;
+  line-height: 1.2;
   white-space: nowrap;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
 }
 .h-badge--base { background: #fef3c7; color: #78350f; border: 1px solid #f59e0b; }
 .h-badge--h    { background: #dcfce7; color: #14532d; border: 1px solid #22c55e; }
@@ -122,26 +178,69 @@
   font-size: 0.84rem;
   color: #0f172a;
   background: #ffffff;
-  border: 1px solid #cbd5e1;
+  border: 1px solid var(--nk-pair-divider);
   border-radius: 6px;
   padding: 0.12rem 0.4rem;
   white-space: normal;
   overflow-wrap: anywhere;
 }
-.h-pair-num {
+
+/* Optional dual-lane fallback for tables needing two items in one cell */
+.nk-pair-lanes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+  align-items: stretch;
+}
+@media (max-width: 720px) {
+  .nk-pair-lanes { grid-template-columns: 1fr; }
+}
+.nk-pair-lane {
+  border: 1px solid var(--nk-pair-divider);
+  border-left: 4px solid var(--nk-pair-frame);
+  border-radius: 10px;
+  padding: 0.6rem 0.75rem;
+  background: #ffffff;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+}
+.nk-pair-lane--base {
+  background: var(--nk-base-bg);
+  border-color: #f59e0b;
+  border-left-color: #b45309;
+}
+.nk-pair-lane--shift {
+  background: var(--nk-shift-bg);
+  border-color: #22c55e;
+  border-left-color: var(--nk-pair-frame);
+}
+.nk-pair-lane__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem;
+  margin-bottom: 0.35rem;
+}
+.nk-pair-lane__code {
   font-weight: 800;
   color: #06372b;
-  text-align: center;
-  vertical-align: middle !important;
+  font-size: 0.92rem;
+}
+.nk-pair-lane__note {
+  margin: 0.35rem 0 0;
+  font-size: 0.84rem;
+  color: #334155;
+  line-height: 1.45;
 }
 
+/* Research submission box */
 .h-research-note {
   margin: 1.5rem 0 0;
   padding: 1.25rem 1.5rem;
-  border: 1px solid #d4a017;
-  border-left: 5px solid #0a4a3a;
+  border: 1px solid var(--nk-pair-gold);
+  border-left: 5px solid var(--nk-pair-frame);
   border-radius: 14px;
-  background: #fffbeb;
+  background: var(--nk-base-bg);
 }
 .h-research-note h3 {
   margin: 0 0 0.45rem;
@@ -171,7 +270,7 @@
 .h-research-form input {
   width: 100%;
   padding: 0.55rem 0.7rem;
-  border: 1px solid #cbd5e1;
+  border: 1px solid var(--nk-pair-divider);
   border-radius: 8px;
   background: #ffffff;
   font-size: 0.9rem;
@@ -184,7 +283,7 @@
   gap: 0.75rem;
 }
 .h-btn-copy {
-  background: #0a4a3a;
+  background: var(--nk-pair-frame);
   color: #ffffff;
   border: none;
   border-radius: 999px;
@@ -213,7 +312,7 @@
   gap: 8px 14px;
   margin-bottom: 14px;
   padding-bottom: 10px;
-  border-bottom: 2px solid #d4a017;
+  border-bottom: 2px solid var(--nk-pair-gold);
 }
 .nk-manifest-title-group {
   display: flex;
@@ -247,7 +346,7 @@
   overflow-x: clip;
   margin: 14px 0 22px;
   border-radius: 12px;
-  border: 1.5px solid #0a4a3a;
+  border: 1.5px solid var(--nk-pair-frame);
   background: #ffffff;
 }
 .nk-manifest-section .h-proof-table,
@@ -261,7 +360,7 @@
 }
 .nk-manifest-section .h-proof-table thead th,
 .nk-manifest-section .nk-data-table thead th {
-  background-color: #0a4a3a !important;
+  background-color: var(--nk-pair-frame) !important;
   color: #ffffff !important;
   font-weight: 700;
   padding: 10px 12px;
@@ -269,7 +368,7 @@
   white-space: normal;
   overflow-wrap: anywhere;
   word-break: break-word;
-  border-bottom: 2px solid #d4a017 !important;
+  border-bottom: 2px solid var(--nk-pair-gold) !important;
 }
 .nk-manifest-section .h-proof-table tbody td,
 .nk-manifest-section .nk-data-table tbody td {
@@ -285,9 +384,9 @@
   background-color: #f4f9f6;
 }
 .nk-manifest-lines {
-  background: #f8fafc;
-  border: 1px solid #cbd5e1;
-  border-left: 4px solid #0a4a3a;
+  background: var(--nk-pair-rail);
+  border: 1px solid var(--nk-pair-divider);
+  border-left: 4px solid var(--nk-pair-frame);
   border-radius: 10px;
   padding: 14px 18px;
   color: #1e293b;
@@ -318,7 +417,7 @@
   }
   .nk-manifest-section .h-proof-table tr,
   .nk-manifest-section .nk-data-table tr {
-    border-bottom: 2px solid #0a4a3a;
+    border-bottom: 2px solid var(--nk-pair-frame);
     padding: 6px 0;
   }
   .nk-manifest-section .h-proof-table td,
