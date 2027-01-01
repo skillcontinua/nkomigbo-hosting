@@ -1,17 +1,16 @@
 <!-- C:\hosting\nkomigbo_hosting\subjects\templates\subjects\_lng_manifest_tables.html -->
+{% load static %}
 {% if render_css %}
+<link rel="stylesheet" href="{% static 'css/nkomigbo_linguistics.css' %}" />
 <style id="nk-lng-manifest-styles">
-  .nk-article-shell .nk-manifest-section {
-    margin: 28px 0 22px;
-    padding-top: 4px;
+  .nk-manifest-section.h-proof-shell {
+    margin: 28px 0 26px;
     scroll-margin-top: 84px;
   }
-  .nk-article-shell .nk-manifest-section + .nk-manifest-section {
+  .nk-manifest-section + .nk-manifest-section {
     margin-top: 36px;
-    padding-top: 24px;
-    border-top: 2px dashed #cbd5e1;
   }
-  .nk-article-shell .nk-manifest-head {
+  .nk-manifest-head {
     display: flex;
     flex-wrap: wrap;
     align-items: baseline;
@@ -19,25 +18,24 @@
     gap: 8px 14px;
     margin-bottom: 14px;
     padding-bottom: 10px;
-    border-bottom: 3px solid #d4a017;
+    border-bottom: 2px solid #d4a017;
   }
-  .nk-article-shell .nk-manifest-title-group {
+  .nk-manifest-title-group {
     display: flex;
     flex-direction: column;
     gap: 2px;
   }
-  .nk-article-shell .nk-manifest-title {
+  .nk-manifest-title {
     margin: 0;
     color: #06372b;
     font-size: 1.2rem;
     font-weight: 800;
-    letter-spacing: -0.01em;
   }
-  .nk-article-shell .nk-manifest-source {
+  .nk-manifest-source {
     font-size: 0.78rem;
     color: #64748b;
   }
-  .nk-article-shell .nk-manifest-meta {
+  .nk-manifest-meta {
     font-size: 0.78rem;
     font-weight: 700;
     color: #065f46;
@@ -47,50 +45,7 @@
     border-radius: 999px;
     white-space: nowrap;
   }
-  .nk-article-shell .nk-table-wrap {
-    width: 100%;
-    overflow-x: auto;
-    margin: 14px 0 22px;
-    border-radius: 12px;
-    border: 1.5px solid #0a4a3a;
-    box-shadow: 0 6px 18px rgba(6, 55, 43, 0.08);
-    background: #ffffff;
-  }
-  .nk-article-shell .nk-data-table {
-    width: 100%;
-    border-collapse: collapse;
-    font-size: 0.92rem;
-    line-height: 1.5;
-    font-variant-numeric: tabular-nums;
-  }
-  .nk-article-shell .nk-data-table thead th {
-    background-color: #0a4a3a !important;
-    background-image: none !important;
-    color: #ffffff !important;
-    font-weight: 700;
-    text-transform: uppercase;
-    font-size: 0.76rem;
-    letter-spacing: 0.05em;
-    padding: 12px 14px;
-    text-align: left;
-    border: 1px solid #06372b !important;
-    border-bottom: 3px solid #d4a017 !important;
-    white-space: nowrap;
-  }
-  .nk-article-shell .nk-data-table tbody td {
-    padding: 10px 14px;
-    border: 1px solid #cbd5e1 !important;
-    color: #0f172a !important;
-    background-color: #ffffff !important;
-    vertical-align: top;
-  }
-  .nk-article-shell .nk-data-table tbody tr:nth-child(even) td {
-    background-color: #f4f9f6 !important;
-  }
-  .nk-article-shell .nk-data-table tbody tr:hover td {
-    background-color: #fef9e7 !important;
-  }
-  .nk-article-shell .nk-manifest-lines {
+  .nk-manifest-lines {
     background: #f8fafc;
     border: 1px solid #cbd5e1;
     border-left: 4px solid #0a4a3a;
@@ -99,10 +54,10 @@
     color: #1e293b;
     font-size: 0.92rem;
   }
-  .nk-article-shell .nk-manifest-lines p {
+  .nk-manifest-lines p {
     margin: 0 0 8px;
   }
-  .nk-article-shell .nk-manifest-lines p:last-child {
+  .nk-manifest-lines p:last-child {
     margin-bottom: 0;
   }
 </style>
@@ -112,7 +67,7 @@
 {% with tbl_count=manifest.table_count|default:manifest.tables|length %}
 <section
   id="{{ manifest.topic_key }}"
-  class="nk-manifest-section"
+  class="nk-manifest-section h-proof-shell"
   aria-label="{{ manifest.description|default:manifest.topic_key }}"
 >
   <div class="nk-manifest-head">
@@ -129,8 +84,8 @@
 
   {% if manifest.tables %}
     {% for tbl in manifest.tables %}
-      <div class="nk-table-wrap">
-        <table class="nk-data-table">
+      <div class="h-proof-table-wrap nk-table-wrap">
+        <table class="h-proof-table nk-data-table">
           {% if tbl.headers %}
             <thead>
               <tr>
