@@ -1,12 +1,15 @@
 <!-- C:\hosting\nkomigbo_hosting\subjects\templates\subjects\_h_effect_pairs.html -->
 {% load static %}
 <link rel="stylesheet" href="{% static 'css/nkomigbo_linguistics.css' %}" />
-<section class="h-proof-shell" aria-label="27 Proven H-Effect Minimal Pairs">
-  <div class="h-proof-header"><h2>27 Proven H-Effect &amp; Orthography Minimal-Pair Contrasts</h2></div>
+<section class="h-proof-shell" aria-label="28 Proven H-Effect Minimal Pairs">
+  <div class="h-proof-header"><h2>28 Proven H-Effect &amp; Orthography Minimal-Pair Contrasts</h2></div>
   <div class="h-proof-kpis">
     <div class="h-kpi"><div class="h-kpi__num">28</div><div class="h-kpi__lbl">2-Row Couplets (08: CUO / CHUO Audit)</div></div>
     <div class="h-kpi"><div class="h-kpi__num">43</div><div class="h-kpi__lbl">Target Orthography Thesis Letters</div></div>
     <div class="h-kpi"><div class="h-kpi__num">15</div><div class="h-kpi__lbl">Reconciled MissingPhoneme DB Rows</div></div>
+  </div>
+    <div class="h-proposal-banner" role="note">
+    <strong>Orthography &amp; Phoneme Proposal (43-Letter Thesis):</strong> Keep each 2-row couplet paired, mark aspirated/shifted forms explicitly with <code>+H</code> contrast, reserve a dedicated palatal/affricate slot for <code>C</code>/<code>CH</code> collisions, and log regional fricative/trigraph variants in the submission box below rather than collapsing them into one spelling.
   </div>
   <div class="h-proof-table-wrap">
     <table class="h-proof-table">
@@ -41,7 +44,7 @@
 </tbody>
 <tbody class="h-pair-group">
   <tr class="h-row-base"><td rowspan="2" class="h-pair-num">08</td><td><span class="h-badge h-badge--base">Base ? CUO</span></td><td><strong>C??</strong></td><td><span class="h-ipa">/c??/ [k??]</span></td><td>chase, pursue, sack</td><td><em>C?p? ya n'?r?.</em></td><td rowspan="2">C?? ? CH?? audit: no C in standard set, yet C refused for /t?/; English CH left /c/ unaccounted (?, ?, ? = dot below).</td></tr>
-  <tr class="h-row-h"><td><span class="h-badge h-badge--h">+H ? CHUO</span></td><td><strong>CH??</strong></td><td><span class="h-ipa">/t???/</span></td><td>sacrifice; drive away</td><td><em>Ch?? aja nye Chi.</em></td></tr>
+  <tr class="h-row-h"><td><span class="h-badge h-badge--h">+H ? CHUO</span></td><td><strong>CH??</strong> <span class="h-phoneme-slot">C-slot</span></td><td><span class="h-ipa">/t???/</span></td><td>sacrifice; drive away</td><td><em>Ch?? aja nye Chi.</em></td></tr>
 </tbody>
 <tbody class="h-pair-group">
   <tr class="h-row-base"><td rowspan="2" class="h-pair-num">09</td><td><span class="h-badge h-badge--base">Base</span></td><td><strong>DAA</strong></td><td><span class="h-ipa">/da?/</span></td><td>fall (base)</td><td><em>Daa ?k? n'?k?.</em></td><td rowspan="2">Alveolar aspiration</td></tr>
@@ -129,7 +132,7 @@
 
 <section class="h-research-note" aria-label="Ongoing Dialect Research and Phoneme Submission">
   <h3>Ongoing Dialectal Phoneme Research (Unfinished Verification)</h3>
-  <p>Dialect fricative / trigraph shift &mdash; digraph-to-trigraph shift (Enugu &amp; Ebonyi fricative notes). Verify vowel-harmony dots per letter before locking final orthography tables. This note sits outside the 27-pair proof columns because field verification is still in progress.</p>
+  <p>Dialect fricative / trigraph shift &mdash; digraph-to-trigraph shift (Enugu &amp; Ebonyi fricative notes). Verify vowel-harmony dots per letter before locking final orthography tables. This note sits outside the 28-pair proof columns because field verification is still in progress.</p>
   <form class="h-research-form" onsubmit="event.preventDefault(); nkCopyPhonemeNote(this);">
     <label for="nk-dialect-area">Dialect / Town / LGA</label>
     <input id="nk-dialect-area" name="dialect_area" type="text" placeholder="e.g., Mbano, Nkwerre, Nsukka, Abakaliki" required />
