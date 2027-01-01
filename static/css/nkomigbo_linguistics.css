@@ -9,14 +9,14 @@
   --nk-shift-bg: #f0fdf4;
   --nk-shift-accent: #15803d;
 
-  /* 5 calm composite-column tints (each = 3 related columns: e.g. Figure · Word · Igbo) */
-  --nk-triad-1-bg: #f0fdf4; /* Triad 1: soft mint */
-  --nk-triad-2-bg: #eff6ff; /* Triad 2: pale sky */
-  --nk-triad-3-bg: #fefce8; /* Triad 3: warm ivory */
-  --nk-triad-4-bg: #f5f3ff; /* Triad 4: soft lavender */
-  --nk-triad-5-bg: #fff7ed; /* Triad 5: soft peach */
+  /* 5 calm column tints */
+  --nk-triad-1-bg: #f0fdf4; /* Col 1: soft mint */
+  --nk-triad-2-bg: #eff6ff; /* Col 2: pale sky */
+  --nk-triad-3-bg: #fefce8; /* Col 3: warm ivory */
+  --nk-triad-4-bg: #f5f3ff; /* Col 4: soft lavender */
+  --nk-triad-5-bg: #fff7ed; /* Col 5: soft peach */
   --nk-triad-border: #cbd5e1;
-  --nk-triad-edge: #64748b;
+  --nk-col-border: #94a3b8;
 }
 
 .h-proof-shell {
@@ -253,7 +253,7 @@
 .h-research-status { font-size: 0.84rem; color: #065f46; font-weight: 600; }
 
 /* ==========================================================================
-   Pattern A: Manifest Shells & Vertical 3-Column Group Borders
+   Pattern A: Manifest Shells & Independent Individual Column Borders
    ========================================================================== */
 .nk-manifest-section.h-proof-shell {
   margin: 28px 0 26px;
@@ -327,11 +327,8 @@
   white-space: normal;
   overflow-wrap: anywhere;
   word-break: break-word;
+  border: 1px solid rgba(255, 255, 255, 0.25);
   border-bottom: 2px solid var(--nk-pair-gold) !important;
-  border-right: 1px solid rgba(255, 255, 255, 0.2);
-}
-.nk-manifest-section .nk-data-table thead th:nth-child(3n) {
-  border-right: 2px solid var(--nk-pair-gold) !important;
 }
 .nk-manifest-section .h-proof-table tbody td,
 .nk-manifest-section .nk-data-table tbody td {
@@ -340,21 +337,10 @@
   overflow-wrap: anywhere;
   word-break: break-word;
   vertical-align: top;
-  border-top: 1px solid var(--nk-triad-border);
-  border-bottom: 1px solid var(--nk-triad-border);
+  border: 1px solid var(--nk-col-border);
 }
 
-/* Vertical column-group borders: each 3-column triad reads as a column */
-.nk-manifest-section .nk-data-table tbody tr > :is(td, th):nth-child(3n+1) {
-  border-left: 2px solid var(--nk-pair-frame);
-  font-weight: 700;
-  color: #06372b;
-}
-.nk-manifest-section .nk-data-table tbody tr > :is(td, th):nth-child(3n) {
-  border-right: 2px solid var(--nk-triad-edge);
-}
-
-/* 5 column-group background tints across 5 unrelated columns per row */
+/* Each column gets its own background tint */
 .nk-manifest-section .nk-data-table tbody tr > :is(td, th):nth-child(5n+1) {
   background-color: var(--nk-triad-1-bg);
 }
@@ -412,8 +398,7 @@
   .nk-manifest-section .h-proof-table td,
   .nk-manifest-section .nk-data-table td {
     display: block;
-    border: none;
-    border-bottom: 1px solid #e2e8f0;
+    border: 1px solid var(--nk-col-border);
     padding: 6px 12px;
   }
 }
