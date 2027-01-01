@@ -45,13 +45,13 @@
 }
 .h-kpi__num { font-size: 1.25rem; font-weight: 800; color: #06372b; line-height: 1.1; }
 .h-kpi__lbl { font-size: 0.78rem; color: #475569; margin-top: 0.15rem; }
-.h-proof-table-wrap { max-height: 640px; overflow: auto; }
+.h-proof-table-wrap { max-height: 640px; overflow-y: auto; overflow-x: clip; }
 .h-proof-table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 0.9rem; }
 .h-proof-table thead th {
   position: sticky; top: 0; z-index: 2; text-align: left;
   padding: 0.75rem 0.85rem; background: #0f172a !important; color: #f8fafc !important;
   font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em;
-  border-bottom: 2px solid #d4a017 !important; white-space: nowrap;
+  border-bottom: 2px solid #d4a017 !important; white-space: normal; overflow-wrap: anywhere;
 }
 .h-proof-table tbody.h-pair-group td {
   padding: 0.6rem 0.85rem; border-bottom: 1px solid #e2e8f0; vertical-align: top;
@@ -68,7 +68,7 @@
 .h-ipa {
   font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   font-size: 0.84rem; color: #0f172a; background: #ffffff;
-  border: 1px solid #cbd5e1; border-radius: 6px; padding: 0.12rem 0.4rem; white-space: nowrap;
+  border: 1px solid #cbd5e1; border-radius: 6px; padding: 0.12rem 0.4rem; white-space: normal; overflow-wrap: anywhere;
 }
 .h-pair-num { font-weight: 800; color: #06372b; text-align: center; vertical-align: middle !important; }
 
