@@ -35,6 +35,13 @@ LNG_PAGE_MANIFESTS = {
     ],
 }
 
+COUNTING_SYSTEM_ALIASES = {
+    "ogu_och": ("ogu_och", "vigesimal_base20_counting"),
+    "vigesimal_base20_counting": ("ogu_och", "vigesimal_base20_counting"),
+    "ogu_ohr": ("ogu_ohr", "decimal_base10_counting"),
+    "decimal_base10_counting": ("ogu_ohr", "decimal_base10_counting"),
+}
+
 
 def load_lng_manifest(bucket: str, topic_key: str) -> dict | None:
     if bucket not in {"words", "numbers"}:
@@ -284,6 +291,13 @@ def page_detail(request, subject_slug, page_slug):
     prev_page = pages[idx - 1] if idx > 0 else None
 
     lng_manifests = load_lng_manifests(page.slug)
+    lng_selected_system = ""
+    if page.slug == "onu-ogugu-igbo-counting-and-vigecimal-mathematics":
+        raw_system = (request.GET.get("system") or "").strip().lower()
+        resolved = COUNTING_SYSTEM_ALIASES.get(raw_system)
+        if resolved:
+            lng_selected_system, selected_key = resolved
+            lng_manifests = [m for m in lng_manifests if m.get("topic_key") == selected_key]
 
     return render(request, 'subjects/page_detail.html', {
         'subject': subject,
@@ -292,6 +306,7 @@ def page_detail(request, subject_slug, page_slug):
         'prev_page': prev_page,
         'lng_manifests': lng_manifests,
         'lng_manifest': lng_manifests[0] if lng_manifests else None,
+        'lng_selected_system': lng_selected_system,
     })
 
 
