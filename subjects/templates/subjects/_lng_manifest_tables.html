@@ -1,4 +1,5 @@
 <!-- C:\hosting\nkomigbo_hosting\subjects\templates\subjects\_lng_manifest_tables.html -->
+{% if not nk_lng_tables_css_loaded %}
 <style>
   .nk-manifest-section {
     margin: 28px 0 22px;
@@ -54,6 +55,7 @@
     box-shadow: 0 6px 18px rgba(6, 55, 43, 0.07);
     background: #ffffff;
   }
+  .nk-article-body .nk-data-table,
   .nk-data-table {
     width: 100%;
     border-collapse: collapse;
@@ -61,36 +63,34 @@
     line-height: 1.5;
     font-variant-numeric: tabular-nums;
   }
+  .nk-article-body .nk-data-table thead th,
   .nk-data-table thead th {
-    position: sticky;
-    top: 0;
-    z-index: 1;
-    background: linear-gradient(180deg, #0a4a3a 0%, #06372b 100%);
-    color: #ffffff;
+    background: linear-gradient(180deg, #0a4a3a 0%, #06372b 100%) !important;
+    color: #ffffff !important;
     font-weight: 700;
     text-transform: uppercase;
     font-size: 0.76rem;
     letter-spacing: 0.05em;
     padding: 12px 14px;
     text-align: left;
-    border-bottom: 3px solid #d4a017;
+    border: 1px solid #06372b !important;
+    border-bottom: 3px solid #d4a017 !important;
     white-space: nowrap;
   }
+  .nk-article-body .nk-data-table tbody td,
   .nk-data-table tbody td {
     padding: 10px 14px;
-    border-bottom: 1px solid #e2e8f0;
-    border-right: 1px solid #f1f5f9;
-    color: #0f172a;
+    border: 1px solid #e2e8f0 !important;
+    color: #0f172a !important;
     vertical-align: top;
   }
-  .nk-data-table tbody td:last-child {
-    border-right: none;
+  .nk-article-body .nk-data-table tbody tr:nth-child(even) td,
+  .nk-data-table tbody tr:nth-child(even) td {
+    background: #f8fafc !important;
   }
-  .nk-data-table tbody tr:nth-child(even) {
-    background: #f8fafc;
-  }
-  .nk-data-table tbody tr:hover {
-    background: #ecfdf5;
+  .nk-article-body .nk-data-table tbody tr:hover td,
+  .nk-data-table tbody tr:hover td {
+    background: #ecfdf5 !important;
   }
   .nk-manifest-lines {
     background: #f8fafc;
@@ -108,6 +108,7 @@
     margin-bottom: 0;
   }
 </style>
+{% endif %}
 
 {% if manifest %}
 {% with tbl_count=manifest.table_count|default:manifest.tables|length %}
