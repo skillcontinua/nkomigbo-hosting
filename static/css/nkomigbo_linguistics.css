@@ -623,3 +623,29 @@
   border-bottom: 2px solid var(--nk-pair-frame, #0a4a3a) !important;
   vertical-align: middle !important;
 }
+/* Sub-row demarcation & overflow lock (post-revert) */
+.h-proof-shell .h-proof-table-wrap {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+  padding: 0.5rem 0.75rem 0.9rem;
+}
+.h-proof-shell .h-proof-table {
+  width: 100%;
+  max-width: 100%;
+  table-layout: fixed;
+  border-collapse: separate;
+  border-spacing: 0;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+.h-proof-shell .h-proof-table tbody.h-pair-group tr.h-row-base > td:not([rowspan]) {
+  background: linear-gradient(90deg, var(--nk-base-tint) 0%, var(--nk-base-bg) 32%) !important;
+  border-top: 1.5px solid var(--nk-base-accent) !important;
+  border-bottom: 2px dashed var(--nk-base-accent) !important;
+}
+.h-proof-shell .h-proof-table tbody.h-pair-group tr.h-row-h > td:not([rowspan]) {
+  background: linear-gradient(90deg, var(--nk-shift-tint) 0%, var(--nk-shift-bg) 32%) !important;
+  border-top: 2px solid #94a3b8 !important;
+  border-bottom: 3px solid var(--nk-pair-frame) !important;
+}
