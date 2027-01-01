@@ -583,12 +583,12 @@
           <h3>Word</h3>
           <p><strong>Sequence:</strong> Alphabet &rarr; Vowels &amp; vowel types &rarr; Consonants, types &amp; groupings &rarr; Vowel harmony (<span lang="ig">nkwekọrịta ụdaume</span>) &rarr; Parts of speech &amp; Igbo grammar proper.</p>
           <div class="nk-hub-topics" aria-label="Word track topics">
-			  <a class="nk-hub-chip" href="/subjects/lang2/igbo-alphabet-and-orthography-foundations/">Alphabet</a>
-			  <a class="nk-hub-chip" href="/subjects/lang2/igbo-vowels-and-vowel-classes/">Vowels &amp; Types</a>
-			  <a class="nk-hub-chip" href="/subjects/lang2/igbo-consonants-types-and-groupings/">Consonants &amp; Groupings</a>
-			  <a class="nk-hub-chip" href="/subjects/lang2/igbo-vowel-harmony-nkwekorita-udaume/">Vowel Harmony</a>
-			  <a class="nk-hub-chip" href="/subjects/lang2/tonal-grammar-and-semantic-precision/">Grammar &amp; Tone</a>
-		  </div>
+            <a class="nk-hub-chip" href="/subjects/lang2/igbo-alphabet-and-orthography-foundations/">Alphabet</a>
+            <a class="nk-hub-chip" href="/subjects/lang2/igbo-vowels-and-vowel-classes/">Vowels &amp; Types</a>
+            <a class="nk-hub-chip" href="/subjects/lang2/igbo-consonants-types-and-groupings/">Consonants &amp; Groupings</a>
+            <a class="nk-hub-chip" href="/subjects/lang2/igbo-vowel-harmony-nkwekorita-udaume/">Vowel Harmony</a>
+            <a class="nk-hub-chip" href="/subjects/lang2/tonal-grammar-and-semantic-precision/">Grammar &amp; Tone</a>
+          </div>
         </div>
         <button type="button" class="nk-hub-btn" data-track-jump="word">Open Word &rarr;</button>
       </article>
@@ -600,12 +600,12 @@
             <span class="nk-hub-count" data-track-count="number">Cross-linked</span>
           </div>
           <h3>Number</h3>
-          <p>Dedicated counting track (scoped separately): vigesimal numerals, market tallies, and <span lang="ig">Ịgụ Afọ</span> calendar reckoning.</p>		  
-		  <div class="nk-hub-topics" aria-label="Number track topics">
-            <a class="nk-hub-chip" href="/subjects/language1/onu-ogugu-igbo-counting-and-vigecimal-mathematics/#vigesimal_base20_counting">Ọnụ Ọgụgụ (Base-20)</a>
-            <a class="nk-hub-chip" href="/subjects/language1/onu-ogugu-igbo-counting-and-vigecimal-mathematics/#decimal_base10_counting">Ọnụ Ọgụgụ (Base-10)</a>
+          <p>Dedicated counting track (scoped separately): vigesimal numerals (<code>ogu_och</code>), decimal numerals (<code>ogu_ohr</code>), and <span lang="ig">Ịgụ Afọ</span> calendar reckoning.</p>
+          <div class="nk-hub-topics" aria-label="Number track topics">
+            <a class="nk-hub-chip" href="/subjects/language1/onu-ogugu-igbo-counting-and-vigecimal-mathematics/?system=ogu_och#vigesimal_base20_counting">Ọnụ Ọgụgụ (Base-20)</a>
+            <a class="nk-hub-chip" href="/subjects/language1/onu-ogugu-igbo-counting-and-vigecimal-mathematics/?system=ogu_ohr#decimal_base10_counting">Ọnụ Ọgụgụ (Base-10)</a>
             <a class="nk-hub-chip" href="/amuzhi/">Ịgụ Afọ / Amuzhi</a>
-          </div>		  
+          </div>
         </div>
         <button type="button" class="nk-hub-btn" data-track-jump="number">Open Number &rarr;</button>
       </article>
@@ -640,8 +640,12 @@
   </section>
   {% endif %}
 
-  {% if lng_manifest %}
-    {% include "subjects/_lng_manifest_tables.html" with manifest=lng_manifest %}
+  {% if lng_manifests %}
+    {% for m in lng_manifests %}
+      {% include "subjects/_lng_manifest_tables.html" with manifest=m render_css=forloop.first %}
+    {% endfor %}
+  {% elif lng_manifest %}
+    {% include "subjects/_lng_manifest_tables.html" with manifest=lng_manifest render_css=True %}
   {% endif %}
 
   <div class="nk-section-head{% if subject.slug == 'lang2' %} nk-section-head--muted{% endif %}" id="nk-chapters-heading"{% if subject.slug == 'lang2' %} hidden{% endif %}>

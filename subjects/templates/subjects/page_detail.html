@@ -86,6 +86,34 @@
   .mkomigbo-content tr:nth-child(even) { background: #f8fafc; }
   .mkomigbo-content tr:hover { background: #ecfdf5; }
 
+  .nk-system-switcher {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 10px;
+    margin: 24px 0 10px;
+    padding: 12px 16px;
+    background: #f4f8f6;
+    border: 1px solid #c5d8d0;
+    border-left: 4px solid #d4a017;
+    border-radius: 12px;
+    font-size: 0.88rem;
+  }
+  .nk-system-switcher a {
+    padding: 5px 12px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 700;
+    color: #06372b;
+    background: #ffffff;
+    border: 1px solid #c5d8d0;
+  }
+  .nk-system-switcher a:hover {
+    background: #0a4a3a;
+    color: #fde047;
+    border-color: #0a4a3a;
+  }
+
   .nk-crossref-note {
     margin-top: 24px;
     padding: 14px 18px;
@@ -160,8 +188,17 @@
     {% if page.slug == "h-effect-aspiration-and-minimal-pairs" and subject.slug == "language1" or page.slug == "h-effect-aspiration-and-minimal-pairs" and subject.slug == "language-evolution" %}
       {% include "subjects/_h_effect_pairs.html" %}
     {% endif %}
-	
-	{% if lng_manifests %}
+
+    {% if page.slug == "onu-ogugu-igbo-counting-and-vigecimal-mathematics" %}
+    <div class="nk-system-switcher" aria-label="Counting system filter">
+      <strong>Counting System:</strong>
+      <a href="{% url 'subjects:page' subject.slug page.slug %}">Both Systems</a>
+      <a href="?system=ogu_och#vigesimal_base20_counting">Ọnụ Ọgụgụ (Base-20 · <code>ogu_och</code>)</a>
+      <a href="?system=ogu_ohr#decimal_base10_counting">Ọnụ Ọgụgụ (Base-10 · <code>ogu_ohr</code>)</a>
+    </div>
+    {% endif %}
+
+    {% if lng_manifests %}
       {% for m in lng_manifests %}
         {% include "subjects/_lng_manifest_tables.html" with manifest=m render_css=forloop.first %}
       {% endfor %}
